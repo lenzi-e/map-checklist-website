@@ -1,0 +1,85 @@
+# Privacy
+
+https://lenzi-e.github.io/map-checklist-website/privacy/
+
+This page is about the Map Checklist app and this website.
+
+Map Checklist is a to-do list for places.
+
+## The app
+
+This part is what the app does with information.
+
+### On this device
+
+Your places and lists stay on this device.
+
+Works without an account.
+
+There is no sync.
+
+A place has a name, coordinates, notes, a status, and whether it is hidden.
+
+Appearance, and which lists you show on the map, stay on this device too.
+
+Deleting the app erases your places and lists.
+
+### Location
+
+Location shows you on the map.
+
+The app asks while you are using it. That is the only use.
+
+### Maps and search
+
+The map uses the device's built-in maps. Map tiles stay with that map provider.
+
+While you type a name or address, Apple Maps may be asked for suggestions for the text so far, together with the map area on screen.
+
+Choosing a suggestion asks Apple Maps once for that place.
+
+Search asks Apple Maps for places near the map you are looking at.
+
+Before the map has an area, that search does not use your location.
+
+If Apple Maps finds nothing, and this copy of the app includes Geoapify search, the same search goes to Geoapify. Geoapify uses OpenStreetMap data.
+
+Geoapify is not asked while you type.
+
+Without a map area, that request asks Geoapify not to rank by country, so it does not place you by your IP address.
+
+Notes, pin lists, status, saved places, and your location stay out of those requests.
+
+Suggestions stay on screen while you are searching. The app does not store them.
+
+### Directions
+
+Get directions opens one place in the maps app you choose: Apple Maps, Google Maps, or Waze.
+
+Apple Maps is given the place name and coordinates. Google Maps and Waze are given the coordinates.
+
+Notes, other places, and your location stay out of that open.
+
+### Share
+
+Share sends one list you choose, or one place as its own list.
+
+The app does not upload the file.
+
+Their copy stays on their device.
+
+## This website
+
+This part is what this website does with information.
+
+This site does not ask for your places, lists, or location.
+
+It does not set cookies.
+
+GitHub Pages hosts this site. [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers the host.
+
+## Contact
+
+Questions: [lenzi.erickson@gmail.com](mailto:lenzi.erickson@gmail.com)
+
+Updated November 29, 2026.

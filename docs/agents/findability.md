@@ -6,14 +6,14 @@ Wording follows `voice.md`. A title, a description, and a heading use those prod
 
 ## On every public page
 
-- One `h1`. Sections go `h2`, then `h3`. The home `h1` stays "A to-do list for places". Make a list says that task in the `h1`.
+- One `h1`. Sections go `h2`, then `h3`. The home `h1` stays "A to-do list for places". Make a list says that task in the `h1`. Heading `id`s stay stable, so a link can cite a section.
 - `title` is unique and names Map Checklist.
 - `meta name="description"` is unique and matches a sentence on the page.
 - `link rel="canonical"` is the public URL on `https://lenzi-e.github.io/map-checklist-website/`, with a trailing slash. A rename of the repository updates every canonical in the same change.
 - `meta name="robots"` asks to be indexed, with long snippets. The missing page is `noindex`.
-- Open Graph: `og:site_name` Map Checklist, `og:type` website, `og:title`, `og:description`, `og:url` equal to the canonical, `og:locale` en_US. `og:image` is `https://lenzi-e.github.io/map-checklist-website/images/map.jpg`. `og:image:alt` is the map caption on the home page.
+- Open Graph: `og:site_name` Map Checklist, `og:type` website, `og:title`, `og:description`, `og:url` equal to the canonical, `og:locale` en_US. `og:image` is `https://lenzi-e.github.io/map-checklist-website/images/map.jpg`. `og:image:alt` is the map caption on the home page. `og:image:type` is `image/jpeg`. `og:image:width` is 800. `og:image:height` is 1739.
 - A Twitter card `summary` with that same title and description.
-- `link rel="alternate"` to `llms.txt`, as a relative link.
+- `link rel="alternate"` with `type="text/markdown"` to that page's `index.md`, as a relative link. `link rel="describedby"` to `llms.txt`, as a relative link. GitHub Pages does not set a `Link` header, so these elements are how a client finds the files.
 - JSON-LD in `script type="application/ld+json"`. It repeats visible facts. It invents no price, rating, review, or person name. This is the only script on the site. It does not run.
 - The same header and footer as the other pages, with `aria-current` on the page you are on.
 - Visible breadcrumb on Make a list. The JSON-LD `BreadcrumbList` matches those links.
@@ -24,15 +24,18 @@ Links between pages stay relative. The site is a project page, so a root-absolut
 
 | File | Job |
 | --- | --- |
-| `llms.txt` | Index for models. The `h1` is Map Checklist. The blockquote is the home line. Each link has a note a model can quote. `## Optional` is for the example file and the full text. |
+| `index.md` beside each public page | The visible sentences of that page. The `h1` matches the page. The line under it is the public URL to cite. `llms.txt` links here. |
+| `llms.txt` | Index for models. The `h1` is Map Checklist. The blockquote is the home line. A line above the pages says the links are markdown and the public URL is the line to cite. Each page link points at that page's `index.md` and has a note a model can quote. `## Optional` is for the example file and the full text. |
 | `llms-full.txt` | The visible sentences of the public pages, in one file, each section headed by its URL. |
-| `sitemap.xml` | Every indexable URL. Not the example file, and not `docs/agents/`. |
-| `robots.txt` | Allows the public pages, points at the sitemap, and keeps `docs/agents/` out of the index. Those files are working notes, not public docs. |
+| `sitemap.xml` | Every indexable URL. `lastmod` is the date that URL's public copy last changed. Not the example file, not the markdown files, and not working notes. |
+| `robots.txt` | Points at the sitemap, and asks crawlers to skip `docs/agents/`, `docs/plans/`, `AGENTS.md`, `TODO.md`, and `README.md`. |
 
-A change to public copy updates `llms.txt` and `llms-full.txt` in the same change. A new public page updates those, `sitemap.xml`, the header, and the footer.
+A change to public copy updates that page's `index.md`, `llms.txt`, and `llms-full.txt` in the same change, and sets `lastmod` on the URLs whose copy changed. A new public page updates those, the page's `index.md`, `sitemap.xml`, the header, and the footer.
 
-The HTML is what a person sees. `llms-full.txt` quotes it. When they disagree, fix the file that drifted.
+The HTML is what a person sees. `index.md` and `llms-full.txt` quote it. When they disagree, fix the file that drifted.
+
+Search engines read `robots.txt` from the host root. On this project page that URL is `https://lenzi-e.github.io/robots.txt`, and it is not this file. The meta robots tag on each HTML page is the instruction they honor. This file takes effect on a custom domain. The same rules at the host root need the `/map-checklist-website/` prefix.
 
 ## Done
 
-The home page can be found from Map Checklist and a to-do list for places. Make a list carries the pin list file fields, one example, and the lines the app shows when it refuses a file. A model can answer from `llms.txt` plus one page, or from `llms-full.txt` alone, and the answer matches the HTML.
+The home page can be found from Map Checklist and a to-do list for places. Make a list carries the pin list file fields, one example, and the lines the app shows when it refuses a file. A model can answer from `llms.txt` plus one `index.md`, or from `llms-full.txt` alone, and the answer matches the HTML.

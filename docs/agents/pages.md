@@ -9,9 +9,12 @@ The only `script` is JSON-LD structured data. It does not run. Titles, descripti
 | Path | Page |
 | --- | --- |
 | `index.html` | Home |
+| `index.md` | Home, for models |
 | `docs/make-a-list/index.html` | Make a list |
+| `docs/make-a-list/index.md` | Make a list, for models |
 | `pin-list/coastal-walks.pinlist` | Example file |
 | `privacy/index.html` | Privacy |
+| `privacy/index.md` | Privacy, for models |
 | `404.html` | Missing page |
 | `llms.txt` | Index for models |
 | `llms-full.txt` | Public pages in one file |
@@ -30,7 +33,7 @@ Header and footer destinations: Make a list, Privacy, Beta. The app icon links h
 
 `.nojekyll` keeps GitHub Pages from running Jekyll, so the HTML is served as written.
 
-Links between pages are relative. The site is a project page, so the public root is `https://lenzi-e.github.io/map-checklist-website/`. Canonical URLs, `llms.txt`, and the sitemap use that host. A rename of the repository updates those in the same change.
+Links between pages are relative. The site is a project page, so the public root is `https://lenzi-e.github.io/map-checklist-website/`. Canonical URLs, `llms.txt`, each `index.md`, and the sitemap use that host. A rename of the repository updates those in the same change.
 
 The install link is `https://testflight.apple.com/join/kmA9HKqn`. That is the public TestFlight beta. Buttons say Join the beta and open in a new tab. The App Store record is `https://apps.apple.com/app/id6821230244`. It does not open a product page yet. Keep it off the public pages until the store page loads. The swap is `docs/plans/website-goes-live.md`.
 

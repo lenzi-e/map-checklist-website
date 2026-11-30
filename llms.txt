@@ -4,11 +4,13 @@
 
 For iPhone and iPad. Your places and lists stay on this device. Works without an account. There is no sync. Public beta. The App Store listing is not up. Join at https://testflight.apple.com/join/kmA9HKqn
 
+The links under Pages are markdown. The first line under each heading is the public page to cite.
+
 ## Pages
 
-- [Home](https://lenzi-e.github.io/map-checklist-website/): what Map Checklist is, the actions on the map, and the public TestFlight beta
-- [Make a list](https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/): write one pin list file, then open it in Map Checklist. Fields, one example, the lines the app shows when it refuses a file, and the beta link
-- [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/): what the Map Checklist app does with places, lists, location, maps, and share, then what this website does
+- [Home](https://lenzi-e.github.io/map-checklist-website/index.md): what Map Checklist is, the actions on the map, and the public TestFlight beta
+- [Make a list](https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/index.md): write one pin list file, then open it in Map Checklist. Fields, one example, the lines the app shows when it refuses a file, and the beta link
+- [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/index.md): what the Map Checklist app does with places, lists, location, maps, and share, then what this website does
 
 ## Optional
 

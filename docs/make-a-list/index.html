@@ -16,7 +16,8 @@
       rel="canonical"
       href="https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/"
     />
-    <link rel="alternate" href="../../llms.txt" type="text/plain" title="llms.txt" />
+    <link rel="alternate" href="index.md" type="text/markdown" />
+    <link rel="describedby" href="../../llms.txt" type="text/plain" />
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="../../images/apple-touch-icon.png" />
     <link rel="stylesheet" href="../../styles.css" />
@@ -37,8 +38,11 @@
     <meta property="og:image" content="https://lenzi-e.github.io/map-checklist-website/images/map.jpg" />
     <meta
       property="og:image:alt"
-      content="The map, with places around San Francisco Bay."
+      content="The map, with beaches, a walk, and coffee."
     />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="1739" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Make a list, Map Checklist" />
     <meta
@@ -125,7 +129,7 @@
       </p>
       <p>The app does not upload the file. The list stays on the device that opens it.</p>
 
-      <h2>File</h2>
+      <h2 id="file">File</h2>
       <dl class="spec">
         <div>
           <dt><code>format</code></dt>
@@ -149,7 +153,7 @@
         </div>
       </dl>
 
-      <h2>Example</h2>
+      <h2 id="example">Example</h2>
       <p>
         <a href="../../pin-list/coastal-walks.pinlist" download="Coastal walks.pinlist"
           >Coastal walks.pinlist</a
@@ -177,7 +181,7 @@
   ]
 }</code></pre>
 
-      <h2>Fields</h2>
+      <h2 id="fields">Fields</h2>
       <ul class="fields">
       <li class="field">
         <h3><code>format</code> <span class="tag">string, required</span></h3>
@@ -220,7 +224,7 @@
       </li>
       </ul>
 
-      <h2>Notes</h2>
+      <h2 id="notes">Notes</h2>
       <p>Notes are a short reminder for the visit. They show on the place and on the pin list.</p>
       <p>
         Write the fact you would want in front of you there: which lot, the tide, what to order.
@@ -231,13 +235,13 @@
         or its address is not a note.
       </p>
 
-      <h2>Coordinates</h2>
+      <h2 id="coordinates">Coordinates</h2>
       <p>
         Use a real place and its real coordinates. If you are not sure of the spot, say so and
         leave that place out.
       </p>
 
-      <h2>Not in the file</h2>
+      <h2 id="not-in-the-file">Not in the file</h2>
       <p>
         The file does not hold ids, the list color, where the list sits among other lists, or
         whether a place is to do or done. The device that keeps the copy chooses those. Omit
@@ -249,7 +253,7 @@
       </p>
       <p>The app shows places by name. Order in the file is not the order on screen.</p>
 
-      <h2>When the app refuses the file</h2>
+      <h2 id="when-the-app-refuses-the-file">When the app refuses the file</h2>
       <ul class="refusals">
       <li class="refusal">
         <h3>This file isn't a pin list.</h3>
@@ -292,7 +296,7 @@
       </li>
       </ul>
 
-      <h2>Write the file</h2>
+      <h2 id="write-the-file">Write the file</h2>
       <p>Output one JSON object that follows every rule on this page.</p>
       <p>Use real coordinates. Leave a place out when you are not sure of the spot.</p>
       <p>Notes follow the notes rule above.</p>

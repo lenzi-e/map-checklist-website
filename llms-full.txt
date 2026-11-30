@@ -25,8 +25,8 @@ On the map:
 - Share one list, or one place as its own list.
 - Pick lists to start, or add your own with New List and Add Place.
 
-The map, with places around San Francisco Bay.
-A place marked done, with a note.
+The map, with beaches, a walk, and coffee.
+A beach marked done, with a note.
 A pin list, and how much of it is done.
 The side menu, with lists and how much of each is done.
 

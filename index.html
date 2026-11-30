@@ -13,7 +13,8 @@
       content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
     />
     <link rel="canonical" href="https://lenzi-e.github.io/map-checklist-website/" />
-    <link rel="alternate" href="llms.txt" type="text/plain" title="llms.txt" />
+    <link rel="alternate" href="index.md" type="text/markdown" />
+    <link rel="describedby" href="llms.txt" type="text/plain" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css" />
@@ -31,8 +32,11 @@
     <meta property="og:image" content="https://lenzi-e.github.io/map-checklist-website/images/map.jpg" />
     <meta
       property="og:image:alt"
-      content="The map, with places around San Francisco Bay."
+      content="The map, with beaches, a walk, and coffee."
     />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="1739" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Map Checklist, a to-do list for places" />
     <meta
@@ -52,6 +56,23 @@
             "inLanguage": "en"
           },
           {
+            "@type": "WebPage",
+            "@id": "https://lenzi-e.github.io/map-checklist-website/#page",
+            "url": "https://lenzi-e.github.io/map-checklist-website/",
+            "name": "Map Checklist, a to-do list for places",
+            "description": "See your places on the map, and check each off once you've been.",
+            "inLanguage": "en",
+            "isPartOf": { "@id": "https://lenzi-e.github.io/map-checklist-website/#website" },
+            "about": { "@id": "https://lenzi-e.github.io/map-checklist-website/#app" },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://lenzi-e.github.io/map-checklist-website/images/map.jpg",
+              "caption": "The map, with beaches, a walk, and coffee.",
+              "width": 800,
+              "height": 1739
+            }
+          },
+          {
             "@type": "MobileApplication",
             "@id": "https://lenzi-e.github.io/map-checklist-website/#app",
             "name": "Map Checklist",
@@ -60,7 +81,36 @@
             "url": "https://lenzi-e.github.io/map-checklist-website/",
             "installUrl": "https://testflight.apple.com/join/kmA9HKqn",
             "downloadUrl": "https://testflight.apple.com/join/kmA9HKqn",
-            "screenshot": "https://lenzi-e.github.io/map-checklist-website/images/map.jpg",
+            "screenshot": [
+              {
+                "@type": "ImageObject",
+                "url": "https://lenzi-e.github.io/map-checklist-website/images/map.jpg",
+                "caption": "The map, with beaches, a walk, and coffee.",
+                "width": 800,
+                "height": 1739
+              },
+              {
+                "@type": "ImageObject",
+                "url": "https://lenzi-e.github.io/map-checklist-website/images/place.jpg",
+                "caption": "A beach marked done, with a note.",
+                "width": 800,
+                "height": 1739
+              },
+              {
+                "@type": "ImageObject",
+                "url": "https://lenzi-e.github.io/map-checklist-website/images/list.jpg",
+                "caption": "A pin list, and how much of it is done.",
+                "width": 800,
+                "height": 1739
+              },
+              {
+                "@type": "ImageObject",
+                "url": "https://lenzi-e.github.io/map-checklist-website/images/menu.jpg",
+                "caption": "The side menu, with lists and how much of each is done.",
+                "width": 800,
+                "height": 1739
+              }
+            ],
             "description": "A to-do list for places. A public beta for iPhone and iPad. Opens TestFlight.",
             "featureList": [
               "Your places sit on the map.",
@@ -115,7 +165,7 @@
       </p>
       <p id="devices" class="quiet">A public beta for iPhone and iPad. Opens TestFlight.</p>
       <p>See your places on the map, and check each off once you've been.</p>
-      <h2>On the map</h2>
+      <h2 id="on-the-map">On the map</h2>
       <ul>
         <li>Your places sit on the map.</li>
         <li>Mark a place to do or done, and see how much of the pin list is done.</li>
@@ -130,18 +180,21 @@
             src="images/map.jpg"
             width="800"
             height="1739"
-            alt="The map, with places around San Francisco Bay."
+            alt="The map, with beaches, a walk, and coffee."
+            fetchpriority="high"
           />
-          <figcaption>The map, with places around San Francisco Bay.</figcaption>
+          <figcaption>The map, with beaches, a walk, and coffee.</figcaption>
         </figure>
         <figure>
           <img
             src="images/place.jpg"
             width="800"
             height="1739"
-            alt="A place marked done, with a note."
+            alt="A beach marked done, with a note."
+            loading="lazy"
+            decoding="async"
           />
-          <figcaption>A place marked done, with a note.</figcaption>
+          <figcaption>A beach marked done, with a note.</figcaption>
         </figure>
         <figure>
           <img
@@ -149,6 +202,8 @@
             width="800"
             height="1739"
             alt="A pin list, and how much of it is done."
+            loading="lazy"
+            decoding="async"
           />
           <figcaption>A pin list, and how much of it is done.</figcaption>
         </figure>
@@ -158,6 +213,8 @@
             width="800"
             height="1739"
             alt="The side menu, with lists and how much of each is done."
+            loading="lazy"
+            decoding="async"
           />
           <figcaption>The side menu, with lists and how much of each is done.</figcaption>
         </figure>
