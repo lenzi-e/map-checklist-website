@@ -71,7 +71,6 @@ Example: https://lenzi-e.github.io/map-checklist-website/pin-list/coastal-walks.
       "latitude": 47.9212,
       "longitude": -124.638,
       "notes": "Check the tide.",
-      "status": "todo",
       "hidden": false
     },
     {
@@ -79,7 +78,6 @@ Example: https://lenzi-e.github.io/map-checklist-website/pin-list/coastal-walks.
       "latitude": 47.7097,
       "longitude": -124.414,
       "notes": "",
-      "status": "done",
       "hidden": true
     }
   ]
@@ -95,7 +93,6 @@ Fields:
 - places[].latitude (number, required). From -90 to 90, not a string.
 - places[].longitude (number, required). From -180 to 180, not a string.
 - places[].notes (string, optional). Omit it, or use "", for no notes.
-- places[].status (string, optional). "todo" or "done". Omit it for to do. Do not write completed.
 - places[].hidden (boolean, optional). true or false. Omit it for visible on the map.
 
 Notes are a short reminder for the visit. They show on the place and on the pin list.
@@ -104,7 +101,7 @@ Leave notes out when there is nothing to remember. A description of the place, i
 
 Use a real place and its real coordinates. If you are not sure of the spot, say so and leave that place out.
 
-The file does not hold ids, the list color, or where the list sits among other lists. The device that keeps the copy chooses those.
+The file does not hold ids, the list color, where the list sits among other lists, or whether a place is to do or done. The device that keeps the copy chooses those. Omit status. Every place starts as to do. A status in the file is ignored.
 
 Unknown keys are ignored. A wrong type, a missing required field, or two places with the same latitude and longitude refuses the whole file. Nothing from that file is saved.
 
@@ -126,7 +123,7 @@ Write the file.
 Output one JSON object that follows every rule on this page.
 Use real coordinates. Leave a place out when you are not sure of the spot.
 Notes follow the notes rule above.
-Omit status, or use "todo", for to do. Use "done" only when that place should already be done.
+Omit status. Every place starts as to do.
 Omit hidden unless that place should stay off the map.
 Hand over one .pinlist file.
 Open that file in Map Checklist.

@@ -32,7 +32,7 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | pin list | A named collection of places |
 | pin list file | One pin list as a `.pinlist` file. The rules are on Make a list. |
 | place | One place on one pin list: a name, coordinates, notes, to do or done, and whether it is hidden |
-| to do, done | Status. The file values are `todo` and `done`. |
+| to do, done | Status in the app. The pin list file does not hold it. Every place starts as to do. |
 | hidden | Off the map. Not a status, and not notes. |
 | notes | The sentences on Make a list. A short reminder for the visit, shown on the place and on the pin list. Not a description, a history, or an address. |
 | side menu | Where the lists are. The control is Open side menu. |

@@ -7,7 +7,7 @@ The app repo owns the behavior in `docs/pin-list-file.md` and `src/data/pin-list
 Keep these identical:
 
 - The example on Make a list and `pin-list/coastal-walks.pinlist`.
-- Field rules: format `map-checklist-pin-list`, version `1`, extension `.pinlist`, MIME type `application/vnd.map-checklist.pin-list+json`, UTI `com.erickson.map-checklist.pin-list`, name and place limits, `todo` / `done`, hidden.
+- Field rules: format `map-checklist-pin-list`, version `1`, extension `.pinlist`, MIME type `application/vnd.map-checklist.pin-list+json`, UTI `com.erickson.map-checklist.pin-list`, name and place limits, and hidden. The file does not hold status. Every place starts as to do. A status in the file is ignored.
 - The sentences the app shows when it refuses a file. Those sentences are quoted, not paraphrased.
 
 Notes on Make a list say what a note is for, and what to write. A note is a short reminder for the visit. It shows on the place and on the pin list. Write the fact you would want in front of you there: which lot, the tide, what to order. One or two sentences. Leave notes out when there is nothing to remember. A description of the place, its history, or its address is not a note. That wording lives on the page.

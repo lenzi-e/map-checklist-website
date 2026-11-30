@@ -165,7 +165,6 @@
       "latitude": 47.9212,
       "longitude": -124.638,
       "notes": "Check the tide.",
-      "status": "todo",
       "hidden": false
     },
     {
@@ -173,7 +172,6 @@
       "latitude": 47.7097,
       "longitude": -124.414,
       "notes": "",
-      "status": "done",
       "hidden": true
     }
   ]
@@ -217,13 +215,6 @@
         <p>Omit it, or use <code>""</code>, for no notes.</p>
       </li>
       <li class="field">
-        <h3><code>places[].status</code> <span class="tag">string, optional</span></h3>
-        <p>
-          <code>"todo"</code> or <code>"done"</code>. Omit it for to do. Do not write
-          <code>completed</code>.
-        </p>
-      </li>
-      <li class="field">
         <h3><code>places[].hidden</code> <span class="tag">boolean, optional</span></h3>
         <p><code>true</code> or <code>false</code>. Omit it for visible on the map.</p>
       </li>
@@ -248,8 +239,9 @@
 
       <h2>Not in the file</h2>
       <p>
-        The file does not hold ids, the list color, or where the list sits among other lists. The
-        device that keeps the copy chooses those.
+        The file does not hold ids, the list color, where the list sits among other lists, or
+        whether a place is to do or done. The device that keeps the copy chooses those. Omit
+        status. Every place starts as to do. A status in the file is ignored.
       </p>
       <p>
         Unknown keys are ignored. A wrong type, a missing required field, or two places with the
@@ -304,10 +296,7 @@
       <p>Output one JSON object that follows every rule on this page.</p>
       <p>Use real coordinates. Leave a place out when you are not sure of the spot.</p>
       <p>Notes follow the notes rule above.</p>
-      <p>
-        Omit <code>status</code>, or use <code>"todo"</code>, for to do. Use <code>"done"</code>
-        only when that place should already be done.
-      </p>
+      <p>Omit <code>status</code>. Every place starts as to do.</p>
       <p>Omit <code>hidden</code> unless that place should stay off the map.</p>
       <p>Hand over one <code>.pinlist</code> file.</p>
       <div class="install">
