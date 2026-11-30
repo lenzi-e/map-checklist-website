@@ -26,22 +26,22 @@ The only `script` is JSON-LD structured data. It does not run. Titles, descripti
 | `images/list.jpg` | A pin list |
 | `images/menu.jpg` | The side menu |
 
-Header and footer destinations: Make a list, Privacy. The app icon links home. Subpage footers also link Home.
+Header and footer destinations: Make a list, Privacy, Beta. The app icon links home. Subpage footers also link Home. Beta is off-site, so it never gets `aria-current`.
 
 `.nojekyll` keeps GitHub Pages from running Jekyll, so the HTML is served as written.
 
 Links between pages are relative. The site is a project page, so the public root is `https://lenzi-e.github.io/map-checklist-website/`. Canonical URLs, `llms.txt`, and the sitemap use that host. A rename of the repository updates those in the same change.
 
-The download link is `https://apps.apple.com/app/id6821230244`. That is the App Store record. Until Apple lists the app, the URL does not open a product page. There is no other store link.
+The install link is `https://testflight.apple.com/join/kmA9HKqn`. That is the public TestFlight beta. Buttons say Join the beta. The App Store record is `https://apps.apple.com/app/id6821230244`. It does not open a product page yet. Keep it off the public pages until the store page loads. The swap is `docs/plans/website-goes-live.md`.
 
 Make a list is the pin list file. Most of the page is the fields, one example, and the lines the app shows when it refuses a file. There is no separate pin list file page. A format change updates that page in the same breath. See `voice.md` and `pin-list.md`.
 
 ## Look
 
-Use the custom properties in `styles.css`. They match the app theme: neutral page, warm secondary, brand coral, system font, 17px body, 13px footnote, 4px brand bar, 26px grouped corner, lifted shadow, 44px touch target. The download control is a capsule in brand with the on-brand label. The two device facts sit on the warm canvas, the way a grouped section sits on a page. Code blocks use that same warm canvas. Appearance follows the system, light and dark.
+Use the custom properties in `styles.css`. They match the app theme: neutral page, warm secondary, brand coral, system font, 17px body, 13px footnote, 4px brand bar, 26px grouped corner, lifted shadow, 44px touch target. The install control is a capsule in brand with the on-brand label. The three device facts sit on the warm canvas, the way a grouped section sits on a page. Code blocks use that same warm canvas. Appearance follows the system, light and dark.
 
 The header mark is the app icon, light or dark with the system. The tab icon is the pin mark. Home screen bookmarks use the light icon. Home shows four screens from the app: the map, a place, a pin list, and the side menu. Those files are the current app icon and store screenshots. When the app icon or those screens change, replace the files here in the same change.
 
-Add a color by extending `styles.css`, matched to the app theme. Add a page by the same header, footer, and column. Preview from the repo root with `python3 -m http.server` and walk home, make a list, and privacy, including the download and the example file.
+Add a color by extending `styles.css`, matched to the app theme. Add a page by the same header, footer, and column. Preview from the repo root with `python3 -m http.server` and walk home, make a list, and privacy, including the beta link and the example file.
 
 Done when the new page uses this column, these tokens, and relative links, and the public pages still reach each other.

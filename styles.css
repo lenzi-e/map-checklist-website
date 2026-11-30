@@ -158,7 +158,7 @@ pre:focus-visible {
 }
 
 main {
-  padding-bottom: var(--space-xl);
+  padding-bottom: var(--space-md);
 }
 
 main:focus {
@@ -223,7 +223,7 @@ p {
 }
 
 .quiet {
-  margin: var(--space-md) 0 0;
+  margin: var(--space-md) 0 var(--space-lg);
   font-size: var(--note);
 }
 
@@ -238,6 +238,18 @@ p {
   color: var(--on-brand);
   font-weight: 600;
   text-decoration: none;
+}
+
+.cta {
+  margin: 0 0 var(--space-md);
+}
+
+.cta .button {
+  margin: 0;
+}
+
+.cta + .quiet {
+  margin-top: 0;
 }
 
 .button:hover,
@@ -291,7 +303,7 @@ address {
 
 .facts {
   list-style: none;
-  margin: 0 0 var(--space-xxl);
+  margin: 0 0 var(--space-xl);
   padding: var(--space-md) var(--space-lg);
   background: var(--warm);
   border-radius: var(--radius);
@@ -323,7 +335,7 @@ address {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--space-xl);
-  margin: var(--space-xl) 0 var(--space-xxl);
+  margin: var(--space-xl) 0 var(--space-xl);
 }
 
 .shots figure {
@@ -420,13 +432,13 @@ pre code {
 }
 
 .site-footer {
-  padding: var(--space-lg) 0 var(--space-xl);
+  padding: var(--space-md) 0 var(--space-xl);
   color: var(--secondary);
   font-size: var(--note);
 }
 
 .site-footer nav {
-  margin-top: var(--space-sm);
+  margin-top: 0;
 }
 
 @media (max-width: 36rem) {

@@ -6,7 +6,7 @@
     <title>Map Checklist, a to-do list for places</title>
     <meta
       name="description"
-      content="Coffee shops, beaches, new restaurants. Check each off once you've been."
+      content="See your places on the map, and check each off once you've been."
     />
     <meta
       name="robots"
@@ -25,7 +25,7 @@
     <meta property="og:title" content="Map Checklist, a to-do list for places" />
     <meta
       property="og:description"
-      content="Coffee shops, beaches, new restaurants. Check each off once you've been."
+      content="See your places on the map, and check each off once you've been."
     />
     <meta property="og:url" content="https://lenzi-e.github.io/map-checklist-website/" />
     <meta property="og:image" content="https://lenzi-e.github.io/map-checklist-website/images/map.jpg" />
@@ -37,7 +37,7 @@
     <meta name="twitter:title" content="Map Checklist, a to-do list for places" />
     <meta
       name="twitter:description"
-      content="Coffee shops, beaches, new restaurants. Check each off once you've been."
+      content="See your places on the map, and check each off once you've been."
     />
     <script type="application/ld+json">
       {
@@ -48,7 +48,7 @@
             "@id": "https://lenzi-e.github.io/map-checklist-website/#website",
             "name": "Map Checklist",
             "url": "https://lenzi-e.github.io/map-checklist-website/",
-            "description": "Coffee shops, beaches, new restaurants. Check each off once you've been.",
+            "description": "See your places on the map, and check each off once you've been.",
             "inLanguage": "en"
           },
           {
@@ -58,10 +58,18 @@
             "operatingSystem": "iOS",
             "applicationCategory": "LifestyleApplication",
             "url": "https://lenzi-e.github.io/map-checklist-website/",
-            "installUrl": "https://apps.apple.com/app/id6821230244",
-            "downloadUrl": "https://apps.apple.com/app/id6821230244",
+            "installUrl": "https://testflight.apple.com/join/kmA9HKqn",
+            "downloadUrl": "https://testflight.apple.com/join/kmA9HKqn",
             "screenshot": "https://lenzi-e.github.io/map-checklist-website/images/map.jpg",
-            "description": "A to-do list for places. Your places and lists stay on this device. Works without an account."
+            "description": "A to-do list for places. A public beta for iPhone and iPad. Opens TestFlight.",
+            "featureList": [
+              "Your places sit on the map.",
+              "Mark a place to do or done, and see how much of the pin list is done.",
+              "A note is a short reminder for the visit.",
+              "Get directions for one place.",
+              "Share one list, or one place as its own list.",
+              "Pick lists to start, or add your own with New List and Add Place."
+            ]
           }
         ]
       }
@@ -80,6 +88,7 @@
       <nav aria-label="Site">
         <a href="docs/make-a-list/">Make a list</a>
         <a href="privacy/">Privacy</a>
+        <a href="https://testflight.apple.com/join/kmA9HKqn">Beta</a>
       </nav>
     </header>
     <main id="content" tabindex="-1">
@@ -87,10 +96,25 @@
       <p class="lede">
         Coffee shops, beaches, new restaurants. Check each off once you've been.
       </p>
-      <a class="button" href="https://apps.apple.com/app/id6821230244" aria-describedby="devices"
-        >Download on the App Store</a
-      >
-      <p id="devices" class="quiet">For iPhone and iPad.</p>
+      <p class="cta">
+        <a
+          class="button"
+          href="https://testflight.apple.com/join/kmA9HKqn"
+          aria-describedby="devices"
+          >Join the beta</a
+        >
+      </p>
+      <p id="devices" class="quiet">A public beta for iPhone and iPad. Opens TestFlight.</p>
+      <p>See your places on the map, and check each off once you've been.</p>
+      <h2>On the map</h2>
+      <ul>
+        <li>Your places sit on the map.</li>
+        <li>Mark a place to do or done, and see how much of the pin list is done.</li>
+        <li>A note is a short reminder for the visit.</li>
+        <li>Get directions for one place.</li>
+        <li>Share one list, or one place as its own list.</li>
+        <li>Pick lists to start, or add your own with New List and Add Place.</li>
+      </ul>
       <section class="shots" aria-label="The map, a place, a pin list, and the side menu">
         <figure>
           <img
@@ -132,16 +156,21 @@
       <ul class="facts">
         <li>Your places and lists stay on this device.</li>
         <li>Works without an account.</li>
+        <li>There is no sync.</li>
       </ul>
-      <ul>
-        <li><a href="docs/make-a-list/">Make a list</a></li>
-        <li><a href="privacy/">Privacy</a></li>
-      </ul>
+      <p class="cta">
+        <a class="button" href="https://testflight.apple.com/join/kmA9HKqn">Join the beta</a>
+      </p>
+      <p>
+        A chat can write the file, and you open it in the app.
+        <a href="docs/make-a-list/">Make a list</a>
+      </p>
     </main>
     <footer class="site-footer">
       <nav aria-label="Footer">
         <a href="docs/make-a-list/">Make a list</a>
         <a href="privacy/">Privacy</a>
+        <a href="https://testflight.apple.com/join/kmA9HKqn">Beta</a>
       </nav>
     </footer>
   </body>

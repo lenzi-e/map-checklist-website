@@ -71,8 +71,8 @@ Anything wider, including maps, search, and directions, is only on the privacy p
 
 | Moment | Write |
 | --- | --- |
-| Home | Headline, short why, one download, four screens of the app (the map, a place, a pin list, the side menu), the two device facts. Then links to Make a list and Privacy. |
-| Make a list | The file rules, to the point. Fields, one example, and the lines the app shows when it refuses a file. Leave the audience off the page. |
+| Home | Headline, short why, one beta link, the action lines, four screens of the app (the map, a place, a pin list, the side menu), the three device facts, a second beta link, then Make a list. Home may name Get directions. It does not name Apple Maps, Google Maps, Waze, or search. |
+| Make a list | The file rules, to the point. Fields, one example, and the lines the app shows when it refuses a file. Then one closing beta link. Leave the audience off the page. |
 | Missing page | "This page is missing." |
 | Refused file | The app's own sentence, quoted. |
 | Privacy | Verifiable fact. Short claims. |
