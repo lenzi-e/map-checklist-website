@@ -12,7 +12,7 @@ Page copy, the missing page, and link labels use the app's words. Before writing
 
 ## Privacy
 
-The privacy page states what the app does. Before changing that page, or anything about storage, location, network, cookies, or contact, read `docs/agents/privacy.md`.
+The privacy page states what the app does, then what this website does. Before changing that page, or anything about storage, location, network, cookies, or contact, read `docs/agents/privacy.md`.
 
 ## Pin list file
 

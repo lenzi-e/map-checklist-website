@@ -75,7 +75,7 @@ Anything wider, including maps, search, and directions, is only on the privacy p
 | Make a list | The file rules, to the point. Fields, one example, and the lines the app shows when it refuses a file. Then one closing beta link. Leave the audience off the page. |
 | Missing page | "This page is missing." |
 | Refused file | The app's own sentence, quoted. |
-| Privacy | Verifiable fact. Short claims. |
+| Privacy | Verifiable fact. Short claims. The page names the app and the website as separate parts. |
 
 ## Done
 

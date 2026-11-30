@@ -8,7 +8,7 @@ For iPhone and iPad. Your places and lists stay on this device. Works without an
 
 - [Home](https://lenzi-e.github.io/map-checklist-website/): what Map Checklist is, the actions on the map, and the public TestFlight beta
 - [Make a list](https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/): write one pin list file, then open it in Map Checklist. Fields, one example, the lines the app shows when it refuses a file, and the beta link
-- [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/): what the app does with places, lists, location, maps, and share
+- [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/): what the Map Checklist app does with places, lists, location, maps, and share, then what this website does
 
 ## Optional
 
