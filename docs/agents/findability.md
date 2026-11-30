@@ -11,7 +11,7 @@ Wording follows `voice.md`. A title, a description, and a heading use those prod
 - `meta name="description"` is unique and matches a sentence on the page.
 - `link rel="canonical"` is the public URL on `https://lenzi-e.github.io/map-checklist-website/`, with a trailing slash. A rename of the repository updates every canonical in the same change.
 - `meta name="robots"` asks to be indexed, with long snippets. The missing page is `noindex`.
-- Open Graph: `og:site_name` Map Checklist, `og:type` website, `og:title`, `og:description`, `og:url` equal to the canonical, `og:locale` en_US.
+- Open Graph: `og:site_name` Map Checklist, `og:type` website, `og:title`, `og:description`, `og:url` equal to the canonical, `og:locale` en_US. `og:image` is `https://lenzi-e.github.io/map-checklist-website/images/map.jpg`. `og:image:alt` is the map caption on the home page.
 - A Twitter card `summary` with that same title and description.
 - `link rel="alternate"` to `llms.txt`, as a relative link.
 - JSON-LD in `script type="application/ld+json"`. It repeats visible facts. It invents no price, rating, review, or person name. This is the only script on the site. It does not run.

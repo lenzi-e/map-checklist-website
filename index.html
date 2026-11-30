@@ -15,6 +15,7 @@
     <link rel="canonical" href="https://lenzi-e.github.io/map-checklist-website/" />
     <link rel="alternate" href="llms.txt" type="text/plain" title="llms.txt" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
@@ -27,6 +28,11 @@
       content="Coffee shops, beaches, new restaurants. Check each off once you've been."
     />
     <meta property="og:url" content="https://lenzi-e.github.io/map-checklist-website/" />
+    <meta property="og:image" content="https://lenzi-e.github.io/map-checklist-website/images/map.jpg" />
+    <meta
+      property="og:image:alt"
+      content="The map, with places around San Francisco Bay."
+    />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Map Checklist, a to-do list for places" />
     <meta
@@ -54,6 +60,7 @@
             "url": "https://lenzi-e.github.io/map-checklist-website/",
             "installUrl": "https://apps.apple.com/app/id6821230244",
             "downloadUrl": "https://apps.apple.com/app/id6821230244",
+            "screenshot": "https://lenzi-e.github.io/map-checklist-website/images/map.jpg",
             "description": "A to-do list for places. Your places and lists stay on this device. Works without an account."
           }
         ]
@@ -64,7 +71,10 @@
     <a class="skip" href="#content">Skip to content</a>
     <header class="site-header">
       <a class="home" href="./">
-        <img src="favicon.svg" width="32" height="32" alt="" />
+        <picture>
+          <source srcset="images/icon-dark.png" media="(prefers-color-scheme: dark)" />
+          <img src="images/icon-light.png" width="44" height="44" alt="" />
+        </picture>
         <span>Map Checklist</span>
       </a>
       <nav aria-label="Site">
@@ -79,6 +89,44 @@
       </p>
       <a class="button" href="https://apps.apple.com/app/id6821230244">Download on the App Store</a>
       <p class="quiet">For iPhone and iPad.</p>
+      <div class="shots">
+        <figure>
+          <img
+            src="images/map.jpg"
+            width="800"
+            height="1739"
+            alt="The map, with places around San Francisco Bay."
+          />
+          <figcaption>The map, with places around San Francisco Bay.</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="images/place.jpg"
+            width="800"
+            height="1739"
+            alt="A place marked done, with a note."
+          />
+          <figcaption>A place marked done, with a note.</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="images/list.jpg"
+            width="800"
+            height="1739"
+            alt="A pin list, and how much of it is done."
+          />
+          <figcaption>A pin list, and how much of it is done.</figcaption>
+        </figure>
+        <figure>
+          <img
+            src="images/menu.jpg"
+            width="800"
+            height="1739"
+            alt="The side menu, with lists and how much of each is done."
+          />
+          <figcaption>The side menu, with lists and how much of each is done.</figcaption>
+        </figure>
+      </div>
       <div class="facts">
         <p>Your places and lists stay on this device.</p>
         <p>Works without an account.</p>

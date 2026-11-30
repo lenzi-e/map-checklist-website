@@ -7,6 +7,7 @@
     <meta name="description" content="This page is missing." />
     <meta name="robots" content="noindex" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png" />
     <link rel="stylesheet" href="styles.css" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
@@ -15,7 +16,10 @@
     <a class="skip" href="#content">Skip to content</a>
     <header class="site-header">
       <a class="home" href="./">
-        <img src="favicon.svg" width="32" height="32" alt="" />
+        <picture>
+          <source srcset="images/icon-dark.png" media="(prefers-color-scheme: dark)" />
+          <img src="images/icon-light.png" width="44" height="44" alt="" />
+        </picture>
         <span>Map Checklist</span>
       </a>
       <nav aria-label="Site">
