@@ -30,11 +30,11 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | Say | For |
 | --- | --- |
 | pin list | A named collection of places |
-| pin list file | One pin list as a `.pinlist` file. The link label is For a chat. |
+| pin list file | One pin list as a `.pinlist` file. The rules are on Make a list. |
 | place | One place on one pin list: a name, coordinates, notes, to do or done, and whether it is hidden |
 | to do, done | Status. The file values are `todo` and `done`. |
 | hidden | Off the map. Not a status, and not notes. |
-| notes | The sentences on For a chat. A short reminder for the visit, shown on the place and on the pin list. Not a description, a history, or an address. |
+| notes | The sentences on Make a list. A short reminder for the visit, shown on the place and on the pin list. Not a description, a history, or an address. |
 | side menu | Where the lists are. The control is Open side menu. |
 | New List | Adds a pin list you name |
 | Add Place | On a pin list, opens New Place for that list |
@@ -49,7 +49,7 @@ The first screen of the app says "A to-do list for places", then "Coffee shops, 
 
 Leave these out of product copy: checklist as the word for a pin list, pin, location, POI, drawer, hamburger, pack, starter pack, export, backup, sync, completed.
 
-The six lists to start, named on How to make a list, are the app's starter pin lists (`SEED_PIN_LISTS` in the app repo). A rename updates that page in the same breath.
+The six lists to start live in the app (`SEED_PIN_LISTS`). Make a list does not name them.
 
 ## Privacy facts
 
@@ -71,9 +71,8 @@ Anything wider, including maps, search, and directions, is only on the privacy p
 
 | Moment | Write |
 | --- | --- |
-| Home | Headline, short why, one download, the two device facts. Then links to Docs, Make a list, and Privacy. |
-| Docs and how to make a list | Plain steps. Name the control the app shows. |
-| For a chat | Rules a person can paste into a chat, and a model can follow. |
+| Home | Headline, short why, one download, the two device facts. Then links to Make a list and Privacy. |
+| Make a list | The file rules, to the point. Fields, one example, and the lines the app shows when it refuses a file. Leave the audience off the page. |
 | Missing page | "This page is missing." |
 | Refused file | The app's own sentence, quoted. |
 | Privacy | Verifiable fact. Short claims. |

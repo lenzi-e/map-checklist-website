@@ -4,12 +4,10 @@
 
 For iPhone and iPad. Your places and lists stay on this device. Works without an account.
 
-## Docs
+## Pages
 
 - [Home](https://lenzi-e.github.io/map-checklist-website/): what Map Checklist is, and the App Store download
-- [Docs](https://lenzi-e.github.io/map-checklist-website/docs/): public docs for the app, for a person and for a model
-- [How to make a list](https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/): pick lists to start, New List, add a place, share, or open a file a chat wrote
-- [For a chat](https://lenzi-e.github.io/map-checklist-website/pin-list/): paste this page into a chat and describe the list you want. The reply is one pin list file Map Checklist can open
+- [Make a list](https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/): write one pin list file, then open it in Map Checklist. Fields, one example, and the lines the app shows when it refuses a file
 - [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/): what the app does with places, lists, location, maps, and share
 
 ## Optional
