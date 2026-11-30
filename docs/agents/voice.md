@@ -2,18 +2,81 @@
 
 How we write anything a person reads on this site. Same voice as the Map Checklist app.
 
+Upstream, in the app repo:
+
+- Voice: `~/repos/map-checklist/docs/agents/voice-and-tone.md`
+- Product words: `~/repos/map-checklist/GLOSSARY.md`
+
+Read both before writing. When they change, update this file in the same breath. This file is the site's copy of the words a page may use. Privacy claims the site may publish live in `privacy.md`, and they stay factual to the app.
+
+## Voice
+
 Voice stays the same. Tone flexes with the moment.
 
 Cheerful friend who respects your time: warm, brief, on your side. Bigger idea, fewer words. Scan first, read second. Playful as a wink, not a bit.
 
 ## Write
 
-- Everyday words and contractions. Lead with the point.
-- Address the person as you. Use we for the product team.
-- Privacy is a fact: one claim per line, only what the product does.
-- Product words: pin list, place, notes, to do, done, hidden, Share, Add List. A collection of places is a pin list. A map pin in product copy is a place.
+- Everyday words and contractions. Lead with the point. One idea per line when you can.
+- Address the person as you. Use we for the product team. The app is not "I". For a generic third person, prefer they, or name the role.
 - Active voice. Buttons name the action and take no period.
-- No dashes as punctuation: no em dash, en dash, or hyphen between words or clauses. A hyphen inside a word stays (to-do, built-in).
+- Sentence-style capitalization. Match titles already on screen: Map, Settings, Appearance, Privacy, New List, Add Place, New Place, Add List, Share, Duplicate, Done, Save, Cancel, Let's go.
+- No dashes as punctuation: no em dash, en dash, or hyphen between words or clauses. A hyphen inside a word stays (to-do, built-in). A period, a comma, or a colon can join a thought. A real name keeps its own punctuation.
+
+## Product words
+
+A collection of places is a pin list. A map pin in product copy is a place. Say make a list, and New List. Do not say create a list.
+
+| Say | For |
+| --- | --- |
+| pin list | A named collection of places |
+| pin list file | One pin list as a `.pinlist` file. The link label is For a chat. |
+| place | One place on one pin list: a name, coordinates, notes, to do or done, and whether it is hidden |
+| to do, done | Status. The file values are `todo` and `done`. |
+| hidden | Off the map. Not a status, and not notes. |
+| notes | The sentences on For a chat. A short reminder for the visit, shown on the place and on the pin list. Not a description, a history, or an address. |
+| side menu | Where the lists are. The control is Open side menu. |
+| New List | Adds a pin list you name |
+| Add Place | On a pin list, opens New Place for that list |
+| New Place | Adds a place. From the map, you choose a list. |
+| Add List | Opens a pin list file as a new list, or adds its places to a list you already have |
+| Share | Sends one list you choose, or one place as its own list |
+| Duplicate | Copies one pin list, including notes, status, and hidden |
+| Get directions | Opens one place in Apple Maps, Google Maps, or Waze |
+| lists to start | The first screen: "Pick one or more lists to start." Then "Let's go". |
+
+The first screen of the app says "A to-do list for places", then "Coffee shops, beaches, new restaurants. Check each off once you've been."
+
+Leave these out of product copy: checklist as the word for a pin list, pin, location, POI, drawer, hamburger, pack, starter pack, export, backup, sync, completed.
+
+The six lists to start, named on How to make a list, are the app's starter pin lists (`SEED_PIN_LISTS` in the app repo). A rename updates that page in the same breath.
+
+## Privacy facts
+
+State what the product does. Invent no guarantee the product does not keep. One claim per line.
+
+Lines any page may use:
+
+- Your places and lists stay on this device.
+- Works without an account.
+- There is no sync.
+- Deleting the app erases your places and lists.
+- The app does not upload the file.
+- Their copy stays on their device.
+- Location shows you on the map.
+
+Anything wider, including maps, search, and directions, is only on the privacy page, and only as `privacy.md` allows.
+
+## Tone
+
+| Moment | Write |
+| --- | --- |
+| Home | Headline, short why, one download, the two device facts. Then links to Docs, Make a list, and Privacy. |
+| Docs and how to make a list | Plain steps. Name the control the app shows. |
+| For a chat | Rules a person can paste into a chat, and a model can follow. |
+| Missing page | "This page is missing." |
+| Refused file | The app's own sentence, quoted. |
+| Privacy | Verifiable fact. Short claims. |
 
 ## Done
 
@@ -23,4 +86,5 @@ Every public sentence:
 2. A missing page or a refused file names what happened.
 3. Privacy lines stay true and specific.
 4. Humor removed still leaves a clear line.
-5. No dashes as punctuation.
+5. The sentence uses the product words above.
+6. No dashes as punctuation.

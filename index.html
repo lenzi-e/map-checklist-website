@@ -3,22 +3,62 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Map Checklist</title>
+    <title>Map Checklist, a to-do list for places</title>
     <meta
       name="description"
-      content="A to-do list for places. Coffee shops, beaches, new restaurants. Check each off once you've been."
+      content="Coffee shops, beaches, new restaurants. Check each off once you've been."
+    />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
     />
     <link rel="canonical" href="https://lenzi-e.github.io/map-checklist-website/" />
+    <link rel="alternate" href="llms.txt" type="text/plain" title="llms.txt" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
-    <meta property="og:title" content="Map Checklist" />
+    <meta property="og:site_name" content="Map Checklist" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Map Checklist, a to-do list for places" />
     <meta
       property="og:description"
-      content="A to-do list for places. Coffee shops, beaches, new restaurants. Check each off once you've been."
+      content="Coffee shops, beaches, new restaurants. Check each off once you've been."
     />
     <meta property="og:url" content="https://lenzi-e.github.io/map-checklist-website/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Map Checklist, a to-do list for places" />
+    <meta
+      name="twitter:description"
+      content="Coffee shops, beaches, new restaurants. Check each off once you've been."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://lenzi-e.github.io/map-checklist-website/#website",
+            "name": "Map Checklist",
+            "url": "https://lenzi-e.github.io/map-checklist-website/",
+            "description": "Coffee shops, beaches, new restaurants. Check each off once you've been.",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "MobileApplication",
+            "@id": "https://lenzi-e.github.io/map-checklist-website/#app",
+            "name": "Map Checklist",
+            "operatingSystem": "iOS",
+            "applicationCategory": "LifestyleApplication",
+            "url": "https://lenzi-e.github.io/map-checklist-website/",
+            "installUrl": "https://apps.apple.com/app/id6821230244",
+            "downloadUrl": "https://apps.apple.com/app/id6821230244",
+            "description": "A to-do list for places. Your places and lists stay on this device. Works without an account."
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
@@ -28,7 +68,8 @@
         <span>Map Checklist</span>
       </a>
       <nav aria-label="Site">
-        <a href="pin-list/">Make a pin list</a>
+        <a href="docs/">Docs</a>
+        <a href="docs/make-a-list/">Make a list</a>
         <a href="privacy/">Privacy</a>
       </nav>
     </header>
@@ -43,10 +84,16 @@
         <p>Your places and lists stay on this device.</p>
         <p>Works without an account.</p>
       </div>
+      <ul>
+        <li><a href="docs/">Docs</a></li>
+        <li><a href="docs/make-a-list/">Make a list</a></li>
+        <li><a href="privacy/">Privacy</a></li>
+      </ul>
     </main>
     <footer class="site-footer">
       <nav aria-label="Footer">
-        <a href="pin-list/">Make a pin list</a>
+        <a href="docs/">Docs</a>
+        <a href="docs/make-a-list/">Make a list</a>
         <a href="privacy/">Privacy</a>
       </nav>
     </footer>

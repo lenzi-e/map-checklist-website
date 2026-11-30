@@ -2,14 +2,17 @@
 
 > A to-do list for places. Coffee shops, beaches, new restaurants. Check each off once you've been.
 
-Your places and lists stay on this device. Works without an account.
+For iPhone and iPad. Your places and lists stay on this device. Works without an account.
 
-## Pages
+## Docs
 
-- [Home](https://lenzi-e.github.io/map-checklist-website/): what the app is, and where to download it
-- [Make a pin list](https://lenzi-e.github.io/map-checklist-website/pin-list/): how a person or a model writes one pin list file the app can open
-- [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/): what the app does with information
+- [Home](https://lenzi-e.github.io/map-checklist-website/): what Map Checklist is, and the App Store download
+- [Docs](https://lenzi-e.github.io/map-checklist-website/docs/): public docs for the app, for a person and for a model
+- [How to make a list](https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/): pick lists to start, New List, add a place, share, or open a file a chat wrote
+- [For a chat](https://lenzi-e.github.io/map-checklist-website/pin-list/): paste this page into a chat and describe the list you want. The reply is one pin list file Map Checklist can open
+- [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/): what the app does with places, lists, location, maps, and share
 
 ## Optional
 
-- [Example pin list](https://lenzi-e.github.io/map-checklist-website/pin-list/coastal-walks.pinlist): one valid file
+- [Example pin list](https://lenzi-e.github.io/map-checklist-website/pin-list/coastal-walks.pinlist): one valid `.pinlist` file
+- [Full text for models](https://lenzi-e.github.io/map-checklist-website/llms-full.txt): the same pages in one file

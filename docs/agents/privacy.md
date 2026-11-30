@@ -1,12 +1,12 @@
 # Privacy
 
-The privacy page is the public wording of what Map Checklist does with information. Behavior lives in the app repo: `docs/agents/privacy-and-security.md`. This page stays the same shape of fact, in site copy.
+The privacy page is the public wording of what Map Checklist does with information: [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/). Sentences follow `voice.md`. The title and the description follow `findability.md`. The app repo (`map-checklist`, beside this one) owns the Privacy screen in `src/components/privacy-content.tsx`. Behavior lives in `docs/agents/privacy-and-security.md`. This page stays in line with that screen: the same facts, in site copy. A change on the screen updates this page in the same breath.
 
 The site is static. It does not receive a list, a place, or a location. It does not set cookies. Do not add analytics, a form, or an account.
 
 ## Claims the page may make
 
-Only claims the app actually keeps:
+Only claims the app actually keeps. The Privacy screen's facts belong on this list. A new fact on that screen joins this list in the same change.
 
 - Places, lists, appearance, and which lists show on the map stay on the device. There is no account and no sync. Deleting the app erases places and lists.
 - Location is while the app is in use, to show the person on the map.
@@ -19,4 +19,4 @@ Invent no guarantee the product does not keep. A wider location use, a new searc
 
 The contact address on the page is the one Apple has for the app. Change it only when the human names a new address.
 
-Done when the page still matches the list above and still names GitHub Pages as the host.
+Done when the page is still in line with the Privacy screen, still matches the list above, and still names GitHub Pages as the host.

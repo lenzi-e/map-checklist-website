@@ -1,0 +1,7 @@
+# People, search engines, and models may read the public pages.
+# docs/agents/ is working notes for this repo, not a public doc.
+
+User-agent: *
+Disallow: /docs/agents/
+
+Sitemap: https://lenzi-e.github.io/map-checklist-website/sitemap.xml

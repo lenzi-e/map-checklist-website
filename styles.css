@@ -107,6 +107,12 @@ nav {
   gap: var(--space-md);
 }
 
+.site-header nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--touch);
+}
+
 a {
   color: var(--brand);
   text-decoration: none;
@@ -189,6 +195,29 @@ p {
   opacity: 0.7;
 }
 
+.crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 var(--space-sm);
+  color: var(--secondary);
+  font-size: 0.8rem;
+}
+
+main ul {
+  margin: 0 0 var(--space-md);
+  padding-left: 1.25rem;
+}
+
+main li + li {
+  margin-top: var(--space-xs);
+}
+
+address {
+  font-style: normal;
+}
+
 .facts {
   margin-top: var(--space-lg);
 }
@@ -211,6 +240,36 @@ p {
 
 .field .tag {
   font-size: 0.8rem;
+  margin-left: var(--space-sm);
+}
+
+.spec {
+  margin: 0 0 var(--space-md);
+}
+
+.spec div {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: var(--space-md);
+  align-items: baseline;
+  padding: var(--space-sm) 0;
+  border-top: 1px solid var(--separator);
+}
+
+.spec dt,
+.spec dd {
+  margin: 0;
+}
+
+.spec code {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 36rem) {
+  .spec div {
+    grid-template-columns: 1fr;
+    gap: var(--space-xs);
+  }
 }
 
 .field p,
