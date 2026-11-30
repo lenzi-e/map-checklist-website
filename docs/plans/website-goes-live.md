@@ -24,6 +24,7 @@ All of this is in this repo, in one change:
 
 - Buttons say **Download on the App Store**. Header and footer say **Download**, not Beta.
 - Every install `href`, plus JSON-LD `installUrl` and `downloadUrl`, becomes `https://apps.apple.com/app/id6821230244`.
+- Download keeps the `external` class, the new tab, and the open-in-new mark. The store is still off this site.
 - The quiet line returns to “For iPhone and iPad.” Drop “public beta”, “Opens TestFlight.”, and the “listing is not up” line from the pages and from `llms.txt`.
 - `llms.txt` and `llms-full.txt` quote the store URL and drop the TestFlight URL.
 - `docs/agents/pages.md` records the store URL as the only install link. The Home row in `docs/agents/voice.md` matches the live button.
