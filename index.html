@@ -70,7 +70,7 @@
   <body>
     <a class="skip" href="#content">Skip to content</a>
     <header class="site-header">
-      <a class="home" href="./">
+      <a class="home" href="./" aria-current="page">
         <picture>
           <source srcset="images/icon-dark.png" media="(prefers-color-scheme: dark)" />
           <img src="images/icon-light.png" width="44" height="44" alt="" />
@@ -82,14 +82,16 @@
         <a href="privacy/">Privacy</a>
       </nav>
     </header>
-    <main id="content">
+    <main id="content" tabindex="-1">
       <h1>A to-do list for places</h1>
       <p class="lede">
         Coffee shops, beaches, new restaurants. Check each off once you've been.
       </p>
-      <a class="button" href="https://apps.apple.com/app/id6821230244">Download on the App Store</a>
-      <p class="quiet">For iPhone and iPad.</p>
-      <div class="shots">
+      <a class="button" href="https://apps.apple.com/app/id6821230244" aria-describedby="devices"
+        >Download on the App Store</a
+      >
+      <p id="devices" class="quiet">For iPhone and iPad.</p>
+      <section class="shots" aria-label="The map, a place, a pin list, and the side menu">
         <figure>
           <img
             src="images/map.jpg"
@@ -126,11 +128,11 @@
           />
           <figcaption>The side menu, with lists and how much of each is done.</figcaption>
         </figure>
-      </div>
-      <div class="facts">
-        <p>Your places and lists stay on this device.</p>
-        <p>Works without an account.</p>
-      </div>
+      </section>
+      <ul class="facts">
+        <li>Your places and lists stay on this device.</li>
+        <li>Works without an account.</li>
+      </ul>
       <ul>
         <li><a href="docs/make-a-list/">Make a list</a></li>
         <li><a href="privacy/">Privacy</a></li>

@@ -98,11 +98,15 @@
         <a href="../../privacy/">Privacy</a>
       </nav>
     </header>
-    <main id="content">
+    <main id="content" tabindex="-1">
       <nav class="crumbs" aria-label="Breadcrumb">
-        <a href="../../">Home</a>
-        <span aria-hidden="true">/</span>
-        <span aria-current="page">Make a list</span>
+        <ol>
+          <li>
+            <a href="../../">Home</a>
+            <span aria-hidden="true">/</span>
+          </li>
+          <li aria-current="page">Make a list</li>
+        </ol>
       </nav>
       <h1>Make a list</h1>
       <p class="lede">Write one pin list file, then open it in Map Checklist.</p>
@@ -132,7 +136,7 @@
           <dd><code>application/vnd.map-checklist.pin-list+json</code></dd>
         </div>
         <div>
-          <dt>UTI</dt>
+          <dt><abbr title="Uniform Type Identifier">UTI</abbr></dt>
           <dd><code>com.erickson.map-checklist.pin-list</code></dd>
         </div>
       </dl>
@@ -143,7 +147,7 @@
           >Coastal walks.pinlist</a
         >
       </p>
-      <pre><code>{
+      <pre tabindex="0" role="region" aria-label="Coastal walks.pinlist"><code>{
   "format": "map-checklist-pin-list",
   "version": 1,
   "name": "Coastal walks",
@@ -168,52 +172,54 @@
 }</code></pre>
 
       <h2>Fields</h2>
-      <article class="field">
+      <ul class="fields">
+      <li class="field">
         <h3><code>format</code> <span class="tag">string, required</span></h3>
         <p>The string <code>map-checklist-pin-list</code>.</p>
-      </article>
-      <article class="field">
+      </li>
+      <li class="field">
         <h3><code>version</code> <span class="tag">number, required</span></h3>
         <p>
           The number <code>1</code>. A higher number is refused so an older app does not drop
           fields it does not know.
         </p>
-      </article>
-      <article class="field">
+      </li>
+      <li class="field">
         <h3><code>name</code> <span class="tag">string, required</span></h3>
         <p>Text. Trimmed. Empty is refused. At most 200 characters.</p>
-      </article>
-      <article class="field">
+      </li>
+      <li class="field">
         <h3><code>places</code> <span class="tag">array, required</span></h3>
         <p>It may be empty. At most 2000 places.</p>
-      </article>
-      <article class="field">
+      </li>
+      <li class="field">
         <h3><code>places[].name</code> <span class="tag">string, required</span></h3>
         <p>Text. Trimmed. Empty is refused. At most 200 characters.</p>
-      </article>
-      <article class="field">
+      </li>
+      <li class="field">
         <h3><code>places[].latitude</code> <span class="tag">number, required</span></h3>
         <p>From -90 to 90, not a string.</p>
-      </article>
-      <article class="field">
+      </li>
+      <li class="field">
         <h3><code>places[].longitude</code> <span class="tag">number, required</span></h3>
         <p>From -180 to 180, not a string.</p>
-      </article>
-      <article class="field">
+      </li>
+      <li class="field">
         <h3><code>places[].notes</code> <span class="tag">string, optional</span></h3>
         <p>Omit it, or use <code>""</code>, for no notes.</p>
-      </article>
-      <article class="field">
+      </li>
+      <li class="field">
         <h3><code>places[].status</code> <span class="tag">string, optional</span></h3>
         <p>
           <code>"todo"</code> or <code>"done"</code>. Omit it for to do. Do not write
           <code>completed</code>.
         </p>
-      </article>
-      <article class="field">
+      </li>
+      <li class="field">
         <h3><code>places[].hidden</code> <span class="tag">boolean, optional</span></h3>
         <p><code>true</code> or <code>false</code>. Omit it for visible on the map.</p>
-      </article>
+      </li>
+      </ul>
 
       <h2>Notes</h2>
       <p>Notes are a short reminder for the visit. They show on the place and on the pin list.</p>
@@ -244,45 +250,47 @@
       <p>The app shows places by name. Order in the file is not the order on screen.</p>
 
       <h2>When the app refuses the file</h2>
-      <article class="refusal">
+      <ul class="refusals">
+      <li class="refusal">
         <h3>This file isn't a pin list.</h3>
         <p>
           Not this format, not JSON, places is not an array, or version is not the number 1 and is
           not a higher number.
         </p>
-      </article>
-      <article class="refusal">
+      </li>
+      <li class="refusal">
         <h3>This list needs a newer Map Checklist.</h3>
         <p><code>version</code> is a number above 1.</p>
-      </article>
-      <article class="refusal">
+      </li>
+      <li class="refusal">
         <h3>This list needs a name.</h3>
         <p>The list name is missing or blank.</p>
-      </article>
-      <article class="refusal">
+      </li>
+      <li class="refusal">
         <h3>This list's name is too long.</h3>
         <p>The list name is longer than 200 characters.</p>
-      </article>
-      <article class="refusal">
+      </li>
+      <li class="refusal">
         <h3>This list has too many places.</h3>
         <p>More than 2000 places.</p>
-      </article>
-      <article class="refusal">
+      </li>
+      <li class="refusal">
         <h3>A place needs a name and a spot on the map.</h3>
         <p>A place is missing a name or a spot, or a field has the wrong type.</p>
-      </article>
-      <article class="refusal">
+      </li>
+      <li class="refusal">
         <h3>A place name is too long.</h3>
         <p>A place name is longer than 200 characters.</p>
-      </article>
-      <article class="refusal">
+      </li>
+      <li class="refusal">
         <h3>Two places share the same spot.</h3>
         <p>Two places share one latitude and longitude.</p>
-      </article>
-      <article class="refusal">
+      </li>
+      <li class="refusal">
         <h3>Couldn't open this list.</h3>
         <p>The file could not be read.</p>
-      </article>
+      </li>
+      </ul>
 
       <h2>Write the file</h2>
       <p>Output one JSON object that follows every rule on this page.</p>
