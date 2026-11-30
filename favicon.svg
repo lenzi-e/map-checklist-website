@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <style>
+    .pin { fill: #f56e66; }
+    .check { stroke: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .pin { fill: #ff8e80; }
+      .check { stroke: #0e0c0a; }
+    }
+  </style>
+  <path
+    class="pin"
+    d="M512 220c-118 0-214 96-214 214 0 148 214 370 214 370s214-222 214-370c0-118-96-214-214-214z"
+  />
+  <path
+    class="check"
+    d="M404 430 L478 504 L630 352"
+    fill="none"
+    stroke-width="72"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

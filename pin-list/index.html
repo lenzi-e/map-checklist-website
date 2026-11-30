@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Make a pin list, Map Checklist</title>
+    <meta
+      name="description"
+      content="How a person or a model writes one pin list file Map Checklist can open."
+    />
+    <link
+      rel="canonical"
+      href="https://lenzi-e.github.io/map-checklist-website/pin-list/"
+    />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../styles.css" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="site-header">
+      <a class="home" href="../">
+        <img src="../favicon.svg" width="32" height="32" alt="" />
+        <span>Map Checklist</span>
+      </a>
+      <nav aria-label="Site">
+        <a href="./" aria-current="page">Make a pin list</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+    </header>
+    <main id="content">
+      <h1>Make a pin list</h1>
+      <p>
+        Paste this page into a chat and describe the list you want. The reply should be one file
+        you can open in Map Checklist. You can edit that file first, or write it yourself.
+      </p>
+      <p>
+        Open the file in the app. Add List keeps it as a new list, or adds its places to a list you
+        already have. Editing the file and opening it again makes another new list.
+      </p>
+      <p>The app does not upload the file. The list stays on the device that opens it.</p>
+
+      <h2>Write one file</h2>
+      <p>UTF-8 JSON. The extension is <code>.pinlist</code>. A text editor can open it.</p>
+      <p>
+        <code>format</code> is <code>map-checklist-pin-list</code>. <code>version</code> is the
+        number <code>1</code>.
+      </p>
+
+      <h2>Example</h2>
+      <p>
+        <a href="coastal-walks.pinlist" download="Coastal walks.pinlist">Coastal walks.pinlist</a>
+      </p>
+      <pre><code>{
+  "format": "map-checklist-pin-list",
+  "version": 1,
+  "name": "Coastal walks",
+  "places": [
+    {
+      "name": "Rialto Beach",
+      "latitude": 47.9212,
+      "longitude": -124.638,
+      "notes": "Check the tide.",
+      "status": "todo",
+      "hidden": false
+    },
+    {
+      "name": "Ruby Beach",
+      "latitude": 47.7097,
+      "longitude": -124.414,
+      "notes": "",
+      "status": "done",
+      "hidden": true
+    }
+  ]
+}</code></pre>
+
+      <h2>Fields</h2>
+      <article class="field">
+        <h3><code>format</code> <span class="tag">Required</span></h3>
+        <p>The string <code>map-checklist-pin-list</code>.</p>
+      </article>
+      <article class="field">
+        <h3><code>version</code> <span class="tag">Required</span></h3>
+        <p>
+          The number <code>1</code>. A higher number is refused so an older app does not drop
+          fields it does not know.
+        </p>
+      </article>
+      <article class="field">
+        <h3><code>name</code> <span class="tag">Required</span></h3>
+        <p>Text. Trimmed. Empty is refused. At most 200 characters.</p>
+      </article>
+      <article class="field">
+        <h3><code>places</code> <span class="tag">Required</span></h3>
+        <p>An array. It may be empty. At most 2000 places.</p>
+      </article>
+      <article class="field">
+        <h3><code>places[].name</code> <span class="tag">Required</span></h3>
+        <p>Text. Trimmed. Empty is refused. At most 200 characters.</p>
+      </article>
+      <article class="field">
+        <h3><code>places[].latitude</code> <span class="tag">Required</span></h3>
+        <p>A number from -90 to 90, not a string.</p>
+      </article>
+      <article class="field">
+        <h3><code>places[].longitude</code> <span class="tag">Required</span></h3>
+        <p>A number from -180 to 180, not a string.</p>
+      </article>
+      <article class="field">
+        <h3><code>places[].notes</code> <span class="tag">Optional</span></h3>
+        <p>Text. Omit it, or use <code>""</code>, for no notes.</p>
+      </article>
+      <article class="field">
+        <h3><code>places[].status</code> <span class="tag">Optional</span></h3>
+        <p>
+          <code>"todo"</code> or <code>"done"</code>. Omit it for to do. Do not write
+          <code>completed</code>.
+        </p>
+      </article>
+      <article class="field">
+        <h3><code>places[].hidden</code> <span class="tag">Optional</span></h3>
+        <p><code>true</code> or <code>false</code>. Omit it for visible on the map.</p>
+      </article>
+
+      <h2>Notes</h2>
+      <p>
+        Notes are a short reminder for the visit: which lot, the tide, what to order. One or two
+        sentences. Leave notes out when there is nothing to remember.
+      </p>
+
+      <h2>Coordinates</h2>
+      <p>Use a real place and its real coordinates. If you are not sure of the spot, say so and leave that place out.</p>
+
+      <h2>Leave these out</h2>
+      <p>
+        The file does not hold ids, the list color, or where the list sits among other lists. The
+        device that keeps the copy chooses those.
+      </p>
+      <p>Unknown keys are ignored. A wrong type, a missing required field, or two places with the same latitude and longitude refuses the whole file. Nothing from that file is saved.</p>
+      <p>The app shows places by name. Order in the file is not the order on screen.</p>
+
+      <h2>Opening the file</h2>
+      <p>
+        On a pin list, Share writes <code>Name.pinlist</code>. On a place, Share writes that place
+        as its own list, named for that place. Send it with Messages, Mail, AirDrop, or Files.
+      </p>
+      <p>
+        The other person opens the file with Map Checklist. New list is selected first. The name
+        starts as the file's name. When that name is already taken, it starts as the next free
+        name: <code>Coastal walks copy</code>, then <code>Coastal walks copy 2</code>.
+      </p>
+      <p>
+        Existing list adds every place in the file to a list they already have, and keeps each
+        place's notes, status, and whether it is hidden. A spot that list already has refuses the
+        whole file. With no lists yet, Save creates the new list.
+      </p>
+      <p>Save keeps the places on that device. Cancel keeps nothing.</p>
+
+      <h2>When the app refuses the file</h2>
+      <article class="refusal">
+        <h3>This file isn't a pin list.</h3>
+        <p>Not this format, not JSON, places is not an array, or version is not the number 1 and is not a higher number.</p>
+      </article>
+      <article class="refusal">
+        <h3>This list needs a newer Map Checklist.</h3>
+        <p><code>version</code> is a number above 1.</p>
+      </article>
+      <article class="refusal">
+        <h3>This list needs a name.</h3>
+        <p>The list name is missing or blank.</p>
+      </article>
+      <article class="refusal">
+        <h3>This list's name is too long.</h3>
+        <p>The list name is longer than 200 characters.</p>
+      </article>
+      <article class="refusal">
+        <h3>This list has too many places.</h3>
+        <p>More than 2000 places.</p>
+      </article>
+      <article class="refusal">
+        <h3>A place needs a name and a spot on the map.</h3>
+        <p>A place is missing a name or a spot, or a field has the wrong type.</p>
+      </article>
+      <article class="refusal">
+        <h3>A place name is too long.</h3>
+        <p>A place name is longer than 200 characters.</p>
+      </article>
+      <article class="refusal">
+        <h3>Two places share the same spot.</h3>
+        <p>Two places share one latitude and longitude.</p>
+      </article>
+      <article class="refusal">
+        <h3>Couldn't open this list.</h3>
+        <p>The file could not be read.</p>
+      </article>
+
+      <h2>If you are writing the file</h2>
+      <p>Output one JSON object that follows every rule on this page.</p>
+      <p>Use real coordinates. Leave a place out when you are not sure of the spot.</p>
+      <p>Notes follow the notes rule above.</p>
+      <p>Omit <code>status</code>, or use <code>"todo"</code>, for to do. Use <code>"done"</code> only when that place should already be done.</p>
+      <p>Omit <code>hidden</code> unless that place should stay off the map.</p>
+      <p>Hand over one <code>.pinlist</code> file.</p>
+    </main>
+    <footer class="site-footer">
+      <nav aria-label="Footer">
+        <a href="../">Home</a>
+        <a href="./" aria-current="page">Make a pin list</a>
+        <a href="../privacy/">Privacy</a>
+      </nav>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "format": "map-checklist-pin-list",
+  "version": 1,
+  "name": "Coastal walks",
+  "places": [
+    {
+      "name": "Rialto Beach",
+      "latitude": 47.9212,
+      "longitude": -124.638,
+      "notes": "Check the tide.",
+      "status": "todo",
+      "hidden": false
+    },
+    {
+      "name": "Ruby Beach",
+      "latitude": 47.7097,
+      "longitude": -124.414,
+      "notes": "",
+      "status": "done",
+      "hidden": true
+    }
+  ]
+}
