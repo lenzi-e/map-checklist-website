@@ -10,7 +10,7 @@ The links under Pages are markdown. The first line under each heading is the pub
 
 - [Home](https://lenzi-e.github.io/map-checklist-website/index.md): what Map Checklist is, the actions on the map, and the public TestFlight beta
 - [Make a list](https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/index.md): write one pin list file, then open it in Map Checklist. Fields, one example, the lines the app shows when it refuses a file, and the beta link
-- [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/index.md): what the Map Checklist app does with places, lists, location, maps, and share, then what this website does
+- [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/index.md): what the Map Checklist app does with places, lists, location, maps, and share, who receives that information, then what this website does
 
 ## Optional
 
