@@ -20,6 +20,6 @@ Only claims the app actually keeps. The Privacy screen's facts belong on this li
 
 Invent no guarantee the product does not keep. A wider location use, a new search provider, backup, or sync changes this page in the same breath as the app, and the human approves the wording before it ships.
 
-The contact address on the page is the one Apple has for the app. Change it only when the human names a new address.
+The contact address on the page is the app-only address, `mapchecklistapp@gmail.com`. Support shows the same one. Change it only when the human names a new address.
 
 Done when the page still names the app and the website as separate parts, the app part is still in line with the Privacy screen and the list above, and the website part still names GitHub Pages as the host.

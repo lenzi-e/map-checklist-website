@@ -12,10 +12,9 @@ Mark each item with a t-shirt size for effort and size of change: XS, S, M, L, o
 
 ### Before launch
 
-Both have to be done before the January 4 submission.
+This has to be done before the January 4 submission.
 
 - **XS. Match the new icon.** Before the January 4 submission, after the app gets its human-designed icon, replace the favicon, the touch icon, and the header icon to match. Waits on the app's human-created icon item: `~/repos/map-checklist/TODO.md`.
-- **S. Support page.** Live before the January 4 submission, because App Store Connect needs the Support URL. Waits on the human naming the address (the app's Create the support address item). A static page at `support/` with a few answers and one mailto link with a subject line filled in. The address is a free email account or alias used only for the app, the same address as Privacy's contact line, and it replaces the personal address there in the same change. No form, help desk, or chat widget. The person's own mail app sends the note. The site stays static. The page promises no reply. Support joins the header, the footer, the sitemap, and the model index. Plan: `~/repos/map-checklist/docs/plans/support.md`.
 
 ### Launch day
 

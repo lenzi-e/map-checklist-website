@@ -98,6 +98,6 @@ GitHub Pages hosts this site. [GitHub's privacy statement](https://docs.github.c
 
 ## Contact
 
-Questions: [lenzi.erickson@gmail.com](mailto:lenzi.erickson@gmail.com)
+Questions: [mapchecklistapp@gmail.com](mailto:mapchecklistapp@gmail.com)
 
-Updated December 4, 2026.
+Updated December 12, 2026.

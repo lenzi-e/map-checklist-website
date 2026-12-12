@@ -15,6 +15,8 @@ The only `script` is JSON-LD structured data. It does not run. Titles, descripti
 | `pin-list/coastal-walks.pinlist` | Example file |
 | `privacy/index.html` | Privacy |
 | `privacy/index.md` | Privacy, for models |
+| `support/index.html` | Support |
+| `support/index.md` | Support, for models |
 | `404.html` | Missing page |
 | `llms.txt` | Index for models |
 | `llms-full.txt` | Public pages in one file |
@@ -29,7 +31,7 @@ The only `script` is JSON-LD structured data. It does not run. Titles, descripti
 | `images/list.jpg` | A pin list |
 | `images/menu.jpg` | The side menu |
 
-Header and footer destinations: Make a list, Privacy, Beta. The app icon links home. Subpage footers also link Home. Beta is off-site, so it never gets `aria-current`. It uses the `external` class, opens in a new tab, and shows an open-in-new mark.
+Header and footer destinations: Make a list, Privacy, Support, Beta. The app icon links home. Subpage footers also link Home. Beta is off-site, so it never gets `aria-current`. It uses the `external` class, opens in a new tab, and shows an open-in-new mark.
 
 `.nojekyll` keeps GitHub Pages from running Jekyll, so the HTML is served as written.
 
