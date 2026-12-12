@@ -50,3 +50,5 @@ The header mark is the app icon, light or dark with the system. The tab icon is 
 Add a color by extending `styles.css`, matched to the app theme. Add a page by the same header, footer, and column. Preview from the repo root with `python3 -m http.server` and walk home, make a list, and privacy, including the beta link and the example file.
 
 Done when the new page uses this column, these tokens, and relative links, and the public pages still reach each other.
+
+The missing page is served at whatever address was not found, so its relative links would break on a nested path. `404.html` sets `<base href="/map-checklist-website/">` to keep the styles, images, and links working. A rename of the repository updates it with the other URLs.
