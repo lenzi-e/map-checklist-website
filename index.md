@@ -36,3 +36,5 @@ Join the beta.
 A chat can write the file, and you open it in the app. [Make a list](https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/index.md)
 
 [Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/index.md)
+
+[Support](https://lenzi-e.github.io/map-checklist-website/support/index.md)

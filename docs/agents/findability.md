@@ -1,6 +1,6 @@
 # Findability
 
-Search engines and models are part of the audience. The pages they should find and quote are the home page, Make a list, and Privacy.
+Search engines and models are part of the audience. The pages they should find and quote are the home page, Make a list, Privacy, and Support.
 
 Wording follows `voice.md`. A title, a description, and a heading use those product words, and they match a sentence a person can see on the page.
 
