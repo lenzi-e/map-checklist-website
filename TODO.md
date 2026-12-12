@@ -22,9 +22,6 @@ These have to be done before the January 4 submission.
 
 - **S. Website goes live.** On the morning of Tuesday, January 12, 2027 (US Pacific), once the App Store product page loads, swap every install link from TestFlight to the store. If the store page is late, wait. Plan: `docs/plans/website-goes-live.md`.
 
-### Site
-
-- **S. Ready prompt on Make a list.** Make a list offers a prompt a person copies into an AI chat they already use, such as a list of coffee in Seattle, so the chat writes a pin list file. The app's Copy a prompt uses the same words, so write them together. Item: `~/repos/map-checklist/TODO.md`.
 
 ### After launch ideas
 

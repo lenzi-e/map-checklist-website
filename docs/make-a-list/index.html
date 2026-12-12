@@ -130,6 +130,87 @@
       </p>
       <p>The app does not upload the file. The list stays on the device that opens it.</p>
 
+      <h2 id="ai-chat">Make a list with an AI chat</h2>
+      <p>
+        No AI experience needed. An AI chat app, such as ChatGPT, Claude, or Gemini, can write the
+        file for you.
+      </p>
+      <ol>
+        <li>In Map Checklist, tap the plus beside Lists in the side menu.</li>
+        <li>Under Ask an AI chat, tap Copy Prompt.</li>
+        <li>Open your AI chat app and start a new chat. Paste the prompt.</li>
+        <li>
+          Replace the words in [brackets] with the places you want and where, such as coffee shops
+          in Seattle. Then send it.
+        </li>
+        <li>
+          The chat makes a file that ends in <code>.pinlist</code>. Tap it, tap Share, then choose
+          Map Checklist.
+        </li>
+        <li>Add List opens. Choose New list, then tap Save.</li>
+      </ol>
+      <p>
+        Your new list is in the side menu. Chats can get a spot wrong, so check the places on the
+        map.
+      </p>
+
+      <h3 id="the-prompt">The prompt</h3>
+      <p>Copy Prompt copies this. On a computer, you can copy it from here.</p>
+      <pre class="prompt" tabindex="0" role="region" aria-label="The prompt"><code>Make me a pin list file for the Map Checklist app.
+
+List: [Replace this with the places you want and where, such as coffee shops in Seattle]
+
+Follow these rules. They come from https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/
+
+1. Give me one downloadable file named for the list, ending in .pinlist, so I can tap it and open it in Map Checklist. Make it a file, not only text in the chat.
+2. The file is one UTF-8 JSON object with "format": "map-checklist-pin-list", "version": 1, "name" (the list name), and "places" (an array).
+3. Each place has "name", "latitude", and "longitude". Coordinates are numbers, not strings: latitude from -90 to 90, longitude from -180 to 180.
+4. Use real places that exist now, at their own coordinates, not the center of the town. If you are not sure of a spot, leave that place out.
+5. No two places share the same latitude and longitude.
+6. The list name and each place name are at most 200 characters. At most 2000 places.
+7. "notes" is optional: a short reminder for the visit, one or two sentences, such as which lot, the tide, or what to order. Leave it out when there is nothing to remember. A description, history, or address is not a note.
+8. Leave out "status". Every place starts as to do. "hidden" is false unless that place should stay off the map.
+
+Example:
+
+{
+  "format": "map-checklist-pin-list",
+  "version": 1,
+  "name": "Coastal walks",
+  "places": [
+    {
+      "name": "Rialto Beach",
+      "latitude": 47.9212,
+      "longitude": -124.638,
+      "notes": "Check the tide.",
+      "hidden": false
+    }
+  ]
+}</code></pre>
+
+      <h3 id="the-chat-shows-text">The chat shows text, not a file</h3>
+      <p>Send it this: Please give me that as a downloadable .pinlist file.</p>
+
+      <h3 id="map-checklist-is-not-in-share">Map Checklist isn't in Share</h3>
+      <p>
+        Swipe the row of apps to the end and tap More. Or tap Save to Files, then open the Files
+        app and tap the file.
+      </p>
+
+      <h3 id="the-app-refuses-the-file">The app refuses the file</h3>
+      <p>
+        Tell the chat what the app said, word for word, and ask for a fixed file. The messages are
+        under <a href="#when-the-app-refuses-the-file">When the app refuses the file</a>.
+      </p>
+
+      <h3 id="a-place-is-in-the-wrong-spot">A place is in the wrong spot</h3>
+      <p>
+        On the pin list, tap that place to open Edit Place, then tap Change location. Or delete it.
+      </p>
+
+      <h3 id="the-file-is-on-a-computer">The file is on a computer</h3>
+      <p>AirDrop it to your iPhone or iPad, or save it to iCloud Drive and open it from Files.</p>
+
       <h2 id="file">File</h2>
       <dl class="spec">
         <div>

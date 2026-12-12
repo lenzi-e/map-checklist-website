@@ -326,7 +326,8 @@ a.external::after {
   font-weight: 600;
 }
 
-main ul {
+main ul,
+main ol {
   margin: 0 0 var(--space-md);
   padding-left: 1.25rem;
 }
@@ -468,6 +469,12 @@ pre {
 
 pre code {
   font-size: 0.82rem;
+}
+
+/* A prompt is prose: wrap it so a phone reads it without side scrolling. */
+.prompt {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .site-footer {

@@ -39,7 +39,7 @@ Links between pages are relative. The site is a project page, so the public root
 
 The install link is `https://testflight.apple.com/join/kmA9HKqn`. That is the public TestFlight beta. Buttons say Join the beta and open in a new tab. The App Store record is `https://apps.apple.com/app/id6821230244`. It does not open a product page yet. Keep it off the public pages until the store page loads. The swap is `docs/plans/website-goes-live.md`.
 
-Make a list is the pin list file. Most of the page is the fields, one example, and the lines the app shows when it refuses a file. There is no separate pin list file page. A format change updates that page in the same breath. See `voice.md` and `pin-list.md`.
+Make a list is the pin list file. It opens with Make a list with an AI chat, the beginner steps and the prompt. Most of the rest is the fields, one example, and the lines the app shows when it refuses a file. There is no separate pin list file page. A format change updates that page in the same breath. See `voice.md` and `pin-list.md`.
 
 ## Look
 

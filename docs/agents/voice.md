@@ -40,6 +40,7 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | Add Place | On a pin list, opens New Place for that list |
 | New Place | Adds a place. From the map, you choose a list. |
 | Add List | Opens a pin list file as a new list, or adds its places to a list you already have |
+| Copy Prompt | On New List, under Ask an AI chat. Copies the prompt for an AI chat. |
 | Share | Sends one list you choose, or one place as its own list |
 | Duplicate | Copies one pin list, including notes, status, and hidden |
 | Get directions | Opens one place in Apple Maps, Google Maps, or Waze |
@@ -72,7 +73,7 @@ Anything wider, including maps, search, and directions, is only on the privacy p
 | Moment | Write |
 | --- | --- |
 | Home | Headline, short why, one beta link, the action lines, four screens of the app (the map, a place, a pin list, the side menu), the three device facts, a second beta link, then Make a list. Home may name Get directions. It does not name Apple Maps, Google Maps, Waze, or search. |
-| Make a list | The file rules, to the point. Fields, one example, and the lines the app shows when it refuses a file. Then one closing beta link. Leave the audience off the page. |
+| Make a list | First, Make a list with an AI chat: numbered steps for someone who has never used one, the prompt, and a fix for each common snag, written to you. Then the file rules, to the point: fields, one example, and the lines the app shows when it refuses a file. Then one closing beta link. |
 | Missing page | "This page is missing." |
 | Refused file | The app's own sentence, quoted. |
 | Privacy | Verifiable fact. Short claims. The page names the app and the website as separate parts. |
