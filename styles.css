@@ -471,6 +471,14 @@ pre code {
   font-size: 0.82rem;
 }
 
+summary {
+  display: list-item;
+  min-height: var(--touch);
+  padding: 0.625rem 0;
+  color: var(--brand);
+  cursor: pointer;
+}
+
 /* A prompt is prose: wrap it so a phone reads it without side scrolling. */
 .prompt {
   white-space: pre-wrap;

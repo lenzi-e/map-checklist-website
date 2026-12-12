@@ -12,25 +12,19 @@ The app does not upload the file. The list stays on the device that opens it.
 
 ## Make a list with an AI chat
 
-No AI experience needed. An AI chat app, such as ChatGPT, Claude, or Gemini, can write the file for you.
+An AI chat can write a list for you.
 
-1. In Map Checklist, tap the plus beside Lists in the side menu.
-2. Under Ask an AI chat, tap Copy Prompt.
-3. Open your AI chat app and start a new chat. Paste the prompt.
-4. Replace the words in [brackets] with the places you want and where, such as coffee shops in Seattle. Then send it.
-5. The chat makes a file that ends in `.pinlist`. Tap it, tap Share, then choose Map Checklist.
-6. Add List opens. Choose New list, then tap Save.
+1. In Map Checklist, tap the plus beside Lists, then Copy Prompt.
+2. Paste it into ChatGPT, Claude, or Gemini. Fill in the [brackets] and send.
+3. Tap the file it sends. Share it to Map Checklist.
+4. Tap Save. Your list is on the map.
 
-Your new list is in the side menu. Chats can get a spot wrong, so check the places on the map.
-
-### The prompt
-
-Copy Prompt copies this. On a computer, you can copy it from here.
+### See the prompt
 
 ```text
 Make me a pin list file for the Map Checklist app.
 
-List: [Replace this with the places you want and where, such as coffee shops in Seattle]
+List: [Your places and where, like coffee shops in Seattle]
 
 Follow these rules. They come from https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/
 
@@ -61,25 +55,13 @@ Example:
 }
 ```
 
-### The chat shows text, not a file
+### Stuck?
 
-Send it this: Please give me that as a downloadable .pinlist file.
-
-### Map Checklist isn't in Share
-
-Swipe the row of apps to the end and tap More. Or tap Save to Files, then open the Files app and tap the file.
-
-### The app refuses the file
-
-Tell the chat what the app said, word for word, and ask for a fixed file. The messages are under When the app refuses the file.
-
-### A place is in the wrong spot
-
-On the pin list, tap that place to open Edit Place, then tap Change location. Or delete it.
-
-### The file is on a computer
-
-AirDrop it to your iPhone or iPad, or save it to iCloud Drive and open it from Files.
+- **Got text, not a file?** Reply: Please send that as a .pinlist file.
+- **No Map Checklist in Share?** Tap More, or save it to Files and open it there.
+- **The app refused it?** Tell the chat what the app said.
+- **A spot looks wrong?** Tap the place on the pin list, then Change location.
+- **On a computer?** AirDrop the file to your iPhone or iPad.
 
 ## File
 
