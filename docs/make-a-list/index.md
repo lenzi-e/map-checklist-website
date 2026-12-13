@@ -15,7 +15,7 @@ The app does not upload the file. The list stays on the device that opens it.
 An AI chat can write a list for you.
 
 1. In Map Checklist, tap the plus beside Lists, then Copy Prompt.
-2. Paste it into ChatGPT, Claude, or Gemini. Fill in the [brackets] and send.
+2. Paste it into ChatGPT, Claude, or Gemini and send. Tell it what list you want.
 3. Tap the file it sends. Share it to Map Checklist.
 4. Tap Save. Your list is on the map.
 
@@ -24,7 +24,15 @@ An AI chat can write a list for you.
 ```text
 Make me a pin list file for the Map Checklist app.
 
-List: [Your places and where, like coffee shops in Seattle]
+First, ask me what the list should be: what kind of places, and where. Give me these ideas to pick from, or I can say my own:
+
+- Seattle coffee shops
+- Paris bakeries
+- Tokyo ramen spots
+- Mexico City taco stands
+- Iceland waterfalls
+
+Wait for my answer before you make the file. Name the list from my answer, like "Seattle coffee shops".
 
 Follow these rules. They come from https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/
 
