@@ -15,6 +15,18 @@ Voice stays the same. Tone flexes with the moment.
 
 Cheerful friend who respects your time: warm, brief, on your side. Bigger idea, fewer words. Scan first, read second. Playful as a wink, not a bit.
 
+## Who we picture
+
+Someone out exploring. They might be:
+
+- On vacation, with a few days and a list of things to see.
+- New to a town, finding their coffee shop, park, and grocery store.
+- Re-exploring their own town: the trail they never walked, the restaurant everyone mentions.
+
+Page copy, examples, list names, notes, alt text, the missing page, and ideas for the site start from one of these people. Lists sound like theirs ("Lisbon in 3 days", "New neighborhood", "Saturday hikes near home"), and notes sound like a tip from a friend ("Go at sunset.", "Cash only."). Leave out errands, work, and generic data ("Place 1", "Test list"). Vary the towns and cities around the world, not only one country.
+
+The example file, the prompt, and the four screens come from the app. A change to them starts there.
+
 ## Write
 
 - Everyday words and contractions. Lead with the point. One idea per line when you can.
@@ -88,3 +100,4 @@ Every public sentence:
 4. Humor removed still leaves a clear line.
 5. The sentence uses the product words above.
 6. No dashes as punctuation.
+7. Any example pictures someone exploring (Who we picture).

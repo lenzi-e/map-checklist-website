@@ -6,6 +6,10 @@ Public pages: home (`index.html`), Make a list (`docs/make-a-list/index.html`), 
 
 Search engines and models should find and quote the site, especially the home page and Make a list. Before changing a public page, a title, a description, a heading, `llms.txt`, `llms-full.txt`, a page `index.md`, `sitemap.xml`, or `robots.txt`, read `docs/agents/findability.md`.
 
+## Audience
+
+Picture someone exploring: on vacation, new to a town, or seeing their own town again. Page copy, examples, and ideas for the site start from that person (`docs/agents/voice.md`).
+
 ## Voice
 
 Page copy, the missing page, and link labels use the app's words. Before writing them, read `docs/agents/voice.md`.
