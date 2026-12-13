@@ -1,6 +1,6 @@
 # Map Checklist website
 
-Public site for [Map Checklist](https://lenzi-e.github.io/map-checklist-website/). GitHub Pages serves the repository root on `main`.
+Public site for [Map Checklist](https://mapchecklist.app/). GitHub Pages serves the repository root on `main`.
 
 ## Preview
 

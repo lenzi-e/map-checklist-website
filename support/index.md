@@ -1,6 +1,6 @@
 # Support
 
-https://lenzi-e.github.io/map-checklist-website/support/
+https://mapchecklist.app/support/
 
 Send a note, feedback, or a feature request for Map Checklist.
 

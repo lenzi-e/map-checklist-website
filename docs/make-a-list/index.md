@@ -1,6 +1,6 @@
 # Make a list
 
-https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/
+https://mapchecklist.app/docs/make-a-list/
 
 Write one pin list file, then open it in Map Checklist.
 
@@ -34,7 +34,7 @@ First, ask me what the list should be: what kind of places, and where. Give me t
 
 Wait for my answer before you make the file. Name the list from my answer, like "Seattle coffee shops".
 
-Follow these rules. They come from https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/
+Follow these rules. They come from https://mapchecklist.app/docs/make-a-list/
 
 1. Give me one downloadable file named for the list, ending in .pinlist, so I can tap it and open it in Map Checklist. Make it a file, not only text in the chat.
 2. The file is one UTF-8 JSON object with "format": "map-checklist-pin-list", "version": 1, "name" (the list name), and "places" (an array).
@@ -81,7 +81,7 @@ Example:
 
 ## Example
 
-[Coastal walks.pinlist](https://lenzi-e.github.io/map-checklist-website/pin-list/coastal-walks.pinlist)
+[Coastal walks.pinlist](https://mapchecklist.app/pin-list/coastal-walks.pinlist)
 
 ```json
 {

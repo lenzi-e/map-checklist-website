@@ -1,6 +1,6 @@
 # Privacy
 
-https://lenzi-e.github.io/map-checklist-website/privacy/
+https://mapchecklist.app/privacy/
 
 This page is about the Map Checklist app and this website.
 

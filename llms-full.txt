@@ -6,7 +6,7 @@ Download: https://testflight.apple.com/join/kmA9HKqn
 
 ## Home
 
-https://lenzi-e.github.io/map-checklist-website/
+https://mapchecklist.app/
 
 A to-do list for places.
 
@@ -36,13 +36,13 @@ There is no sync.
 
 Join the beta.
 
-A chat can write the file, and you open it in the app. Make a list: https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/
-Privacy: https://lenzi-e.github.io/map-checklist-website/privacy/
-Support: https://lenzi-e.github.io/map-checklist-website/support/
+A chat can write the file, and you open it in the app. Make a list: https://mapchecklist.app/docs/make-a-list/
+Privacy: https://mapchecklist.app/privacy/
+Support: https://mapchecklist.app/support/
 
 ## Make a list
 
-https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/
+https://mapchecklist.app/docs/make-a-list/
 
 Write one pin list file, then open it in Map Checklist.
 
@@ -76,7 +76,7 @@ First, ask me what the list should be: what kind of places, and where. Give me t
 
 Wait for my answer before you make the file. Name the list from my answer, like "Seattle coffee shops".
 
-Follow these rules. They come from https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/
+Follow these rules. They come from https://mapchecklist.app/docs/make-a-list/
 
 1. Give me one downloadable file named for the list, ending in .pinlist, so I can tap it and open it in Map Checklist. Make it a file, not only text in the chat.
 2. The file is one UTF-8 JSON object with "format": "map-checklist-pin-list", "version": 1, "name" (the list name), and "places" (an array).
@@ -121,7 +121,7 @@ File:
 - MIME type: application/vnd.map-checklist.pin-list+json
 - UTI: com.erickson.map-checklist.pin-list
 
-Example: https://lenzi-e.github.io/map-checklist-website/pin-list/coastal-walks.pinlist
+Example: https://mapchecklist.app/pin-list/coastal-walks.pinlist
 
 {
   "format": "map-checklist-pin-list",
@@ -193,7 +193,7 @@ Join the beta.
 
 ## Privacy
 
-https://lenzi-e.github.io/map-checklist-website/privacy/
+https://mapchecklist.app/privacy/
 
 This page is about the Map Checklist app and this website.
 Map Checklist is a to-do list for places.
@@ -256,7 +256,7 @@ Updated December 12, 2026.
 
 ## Support
 
-https://lenzi-e.github.io/map-checklist-website/support/
+https://mapchecklist.app/support/
 
 Send a note, feedback, or a feature request for Map Checklist.
 

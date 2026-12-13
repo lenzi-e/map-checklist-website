@@ -1,9 +1,6 @@
 # People, search engines, and models may read the public pages.
 # Working notes are not public docs.
-# Search engines read robots.txt at the host root. On lenzi-e.github.io
-# that file is https://lenzi-e.github.io/robots.txt, not this one.
-# This file applies on a custom domain. The same rules at the host root
-# need the /map-checklist-website/ prefix.
+# This is the host-root robots.txt for https://mapchecklist.app/.
 
 User-agent: *
 Disallow: /docs/agents/
@@ -12,4 +9,4 @@ Disallow: /AGENTS.md
 Disallow: /TODO.md
 Disallow: /README.md
 
-Sitemap: https://lenzi-e.github.io/map-checklist-website/sitemap.xml
+Sitemap: https://mapchecklist.app/sitemap.xml

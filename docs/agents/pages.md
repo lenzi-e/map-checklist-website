@@ -35,7 +35,7 @@ Header and footer destinations: Make a list, Privacy, Support, Beta. The app ico
 
 `.nojekyll` keeps GitHub Pages from running Jekyll, so the HTML is served as written.
 
-Links between pages are relative. The site is a project page, so the public root is `https://lenzi-e.github.io/map-checklist-website/`. Canonical URLs, `llms.txt`, each `index.md`, and the sitemap use that host. A rename of the repository updates those in the same change.
+Links between pages are relative. The public root is the custom domain `https://mapchecklist.app/`, set in the Pages settings and in `CNAME`. Canonical URLs, JSON-LD, `llms.txt`, each `index.md`, and the sitemap use that host. A change of domain updates those and `CNAME` in the same change.
 
 The install link is `https://testflight.apple.com/join/kmA9HKqn`. That is the public TestFlight beta. Buttons say Join the beta and open in a new tab. The App Store record is `https://apps.apple.com/app/id6821230244`. It does not open a product page yet. Keep it off the public pages until the store page loads. The swap is `docs/plans/website-goes-live.md`.
 
@@ -51,4 +51,4 @@ Add a color by extending `styles.css`, matched to the app theme. Add a page by t
 
 Done when the new page uses this column, these tokens, and relative links, and the public pages still reach each other.
 
-The missing page is served at whatever address was not found, so its relative links would break on a nested path. `404.html` sets `<base href="/map-checklist-website/">` to keep the styles, images, and links working. A rename of the repository updates it with the other URLs.
+The missing page is served at whatever address was not found, so its relative links would break on a nested path. `404.html` sets `<base href="/">` to keep the styles, images, and links working, because the site sits at the root of its domain.

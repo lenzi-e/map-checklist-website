@@ -1,6 +1,6 @@
 # A to-do list for places
 
-https://lenzi-e.github.io/map-checklist-website/
+https://mapchecklist.app/
 
 Coffee shops, beaches, new restaurants. Check each off once you've been.
 
@@ -33,8 +33,8 @@ There is no sync.
 
 Join the beta.
 
-A chat can write the file, and you open it in the app. [Make a list](https://lenzi-e.github.io/map-checklist-website/docs/make-a-list/index.md)
+A chat can write the file, and you open it in the app. [Make a list](https://mapchecklist.app/docs/make-a-list/index.md)
 
-[Privacy](https://lenzi-e.github.io/map-checklist-website/privacy/index.md)
+[Privacy](https://mapchecklist.app/privacy/index.md)
 
-[Support](https://lenzi-e.github.io/map-checklist-website/support/index.md)
+[Support](https://mapchecklist.app/support/index.md)

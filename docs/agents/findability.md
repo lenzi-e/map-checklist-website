@@ -9,16 +9,16 @@ Wording follows `voice.md`. A title, a description, and a heading use those prod
 - One `h1`. Sections go `h2`, then `h3`. The home `h1` stays "A to-do list for places". Make a list says that task in the `h1`. Heading `id`s stay stable, so a link can cite a section.
 - `title` is unique and names Map Checklist.
 - `meta name="description"` is unique and matches a sentence on the page.
-- `link rel="canonical"` is the public URL on `https://lenzi-e.github.io/map-checklist-website/`, with a trailing slash. A rename of the repository updates every canonical in the same change.
+- `link rel="canonical"` is the public URL on `https://mapchecklist.app/`, with a trailing slash. A change of domain updates every canonical in the same change.
 - `meta name="robots"` asks to be indexed, with long snippets. The missing page is `noindex`.
-- Open Graph: `og:site_name` Map Checklist, `og:type` website, `og:title`, `og:description`, `og:url` equal to the canonical, `og:locale` en_US. `og:image` is `https://lenzi-e.github.io/map-checklist-website/images/map.jpg`. `og:image:alt` is the map caption on the home page. `og:image:type` is `image/jpeg`. `og:image:width` is 800. `og:image:height` is 1739.
+- Open Graph: `og:site_name` Map Checklist, `og:type` website, `og:title`, `og:description`, `og:url` equal to the canonical, `og:locale` en_US. `og:image` is `https://mapchecklist.app/images/map.jpg`. `og:image:alt` is the map caption on the home page. `og:image:type` is `image/jpeg`. `og:image:width` is 800. `og:image:height` is 1739.
 - A Twitter card `summary` with that same title and description.
 - `link rel="alternate"` with `type="text/markdown"` to that page's `index.md`, as a relative link. `link rel="describedby"` to `llms.txt`, as a relative link. GitHub Pages does not set a `Link` header, so these elements are how a client finds the files.
 - JSON-LD in `script type="application/ld+json"`. It repeats visible facts. It invents no price, rating, review, or person name. This is the only script on the site. It does not run.
 - The same header and footer as the other pages, with `aria-current` on the page you are on.
 - Visible breadcrumb on Make a list. The JSON-LD `BreadcrumbList` matches those links.
 
-Links between pages stay relative. The site is a project page, so a root-absolute path (`/docs/`) would leave this site.
+Links between pages stay relative, so a page reads the same from a local preview and from the domain. The missing page is the exception: it sets `<base href="/">`.
 
 ## Files models and crawlers read
 
@@ -34,7 +34,7 @@ A change to public copy updates that page's `index.md`, `llms.txt`, and `llms-fu
 
 The HTML is what a person sees. `index.md` and `llms-full.txt` quote it. When they disagree, fix the file that drifted.
 
-Search engines read `robots.txt` from the host root. On this project page that URL is `https://lenzi-e.github.io/robots.txt`, and it is not this file. The meta robots tag on each HTML page is the instruction they honor. This file takes effect on a custom domain. The same rules at the host root need the `/map-checklist-website/` prefix.
+Search engines read `robots.txt` from the host root. The site sits at the root of `https://mapchecklist.app/`, so `https://mapchecklist.app/robots.txt` is this file, and its Disallow paths are written from that root. The old GitHub Pages address redirects to the domain.
 
 ## Done
 
