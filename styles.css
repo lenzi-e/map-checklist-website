@@ -46,7 +46,6 @@ html {
 
 body {
   margin: 0;
-  background: var(--canvas);
   color: var(--label);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 17px;
@@ -127,12 +126,6 @@ nav {
   gap: var(--space-md);
 }
 
-.site-header nav a {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--touch);
-}
-
 a {
   color: var(--brand);
   text-decoration: none;
@@ -170,12 +163,10 @@ main a:not(.button) {
 }
 
 nav a[aria-current="page"] {
-  font-weight: 600;
   text-decoration: underline;
 }
 
-.site-footer nav a,
-.crumbs a,
+nav a,
 main > ul a,
 main p > a:only-child {
   display: inline-flex;
@@ -246,12 +237,17 @@ p {
   text-decoration: none;
 }
 
-.cta {
-  margin: 0 0 var(--space-md);
+.button:hover,
+.button:focus-visible {
+  text-decoration: none;
 }
 
-.cta .button {
-  margin: 0;
+.button:active {
+  opacity: 0.7;
+}
+
+.cta {
+  margin: 0 0 var(--space-md);
 }
 
 .cta + .quiet {
@@ -262,15 +258,12 @@ p {
   margin-top: var(--space-lg);
 }
 
-.install p {
-  margin-bottom: var(--space-md);
-}
-
 main > :last-child {
   margin-bottom: 0;
 }
 
 a.external {
+  --external-mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23000' d='M9 2h5v5h-1.25V4.13L7.44 9.44 6.56 8.56 11.87 3.25H9V2zM3 3h4v1.25H4.25v7.5h7.5V9H13v4H3V3z'/%3E%3C/svg%3E");
   display: inline-flex;
   align-items: center;
   gap: 0.35em;
@@ -285,19 +278,8 @@ a.external::after {
   background: currentColor;
   /* Arrow sits high in the mark, so a small nudge matches the word. */
   transform: translateY(0.06em);
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23000' d='M9 2h5v5h-1.25V4.13L7.44 9.44 6.56 8.56 11.87 3.25H9V2zM3 3h4v1.25H4.25v7.5h7.5V9H13v4H3V3z'/%3E%3C/svg%3E")
-    center / contain no-repeat;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23000' d='M9 2h5v5h-1.25V4.13L7.44 9.44 6.56 8.56 11.87 3.25H9V2zM3 3h4v1.25H4.25v7.5h7.5V9H13v4H3V3z'/%3E%3C/svg%3E")
-    center / contain no-repeat;
-}
-
-.button:hover,
-.button:focus-visible {
-  text-decoration: none;
-}
-
-.button:active {
-  opacity: 0.7;
+  -webkit-mask: var(--external-mark) center / contain no-repeat;
+  mask: var(--external-mark) center / contain no-repeat;
 }
 
 .crumbs {
@@ -338,7 +320,6 @@ main li + li {
 
 address {
   font-style: normal;
-  margin: 0;
 }
 
 .facts {
@@ -357,25 +338,16 @@ address {
 }
 
 .crumbs li + li,
-.facts li + li,
 .fields li + li,
 .refusals li + li {
   margin-top: 0;
-}
-
-.facts li {
-  margin: 0 0 var(--space-xs);
-}
-
-.facts li:last-child {
-  margin-bottom: 0;
 }
 
 .shots {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: var(--space-xl);
-  margin: var(--space-xl) 0 var(--space-xl);
+  margin: var(--space-xl) 0;
 }
 
 .shots figure {
@@ -438,10 +410,6 @@ address {
   margin: 0;
 }
 
-.spec code {
-  overflow-wrap: anywhere;
-}
-
 code,
 pre {
   font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -489,10 +457,6 @@ summary {
   padding: var(--space-md) 0 var(--space-xl);
   color: var(--secondary);
   font-size: var(--note);
-}
-
-.site-footer nav {
-  margin-top: 0;
 }
 
 @media (max-width: 36rem) {
