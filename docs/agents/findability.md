@@ -20,6 +20,8 @@ Wording follows `voice.md`. A title, a description, and a heading use those prod
 
 Links between pages stay relative, so a page reads the same from a local preview and from the domain. The missing page is the exception: it sets `<base href="/">`.
 
+Language: `<html lang="en">`, `og:locale` `en_US`, and JSON-LD `inLanguage` `en` on every page. No `hreflang` until a second language ships (`language-and-region.md`).
+
 ## Files models and crawlers read
 
 | File | Job |

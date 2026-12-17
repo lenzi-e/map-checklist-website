@@ -26,6 +26,10 @@ The file rules are on Make a list. Before changing fields, the example, notes, o
 
 Before adding a page, a color, or a typeface, read `docs/agents/pages.md`.
 
+## Language and region
+
+Copy is US English and the site is not translated yet. Pages stay plain, whole-sentence English, with logical CSS, so another language can come later. Before adding copy, a rule in `styles.css`, or a language: `docs/agents/language-and-region.md`.
+
 ## Maintenance
 
 Recurring checks (links, agent docs, findability, privacy, accessibility, and yearly domain and account checks): `docs/agents/maintenance.md`. Staying in sync with the app is not one of them. That happens in every change.

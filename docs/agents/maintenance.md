@@ -60,6 +60,12 @@ Check the public pages, light and dark, against WCAG 2.2 AA: contrast of the tok
 
 Done when every page passes, or the gap is a `TODO.md` item.
 
+### Language and region
+
+Compare `language-and-region.md` with the app's `~/repos/map-checklist/docs/agents/language-and-region.md`, and check that every page still sets `lang="en"`, `og:locale`, and `inLanguage`, that `styles.css` has no `left` or `right`, and that examples still vary places around the world.
+
+Done when the two docs agree and the pages pass.
+
 ### Agent docs practice
 
 Compare `AGENTS.md` and `docs/agents/` with current agent guidance: Anthropic's Claude Code docs and the AGENTS.md convention. `AGENTS.md` stays short and routes to docs instead of repeating them. Each doc ends with a "Done when" a reader can check.

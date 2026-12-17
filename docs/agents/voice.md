@@ -64,6 +64,18 @@ Leave these out of product copy: checklist as the word for a pin list, pin, loca
 
 The six lists to start live in the app (`SEED_PIN_LISTS`). Make a list does not name them.
 
+## Writing for translation
+
+Copy is US English for now. Write it so a second-language reader gets it on the first read and a translator can carry it over. These match the app's `docs/agents/voice-and-tone.md`.
+
+- US spelling ("color", "favorite").
+- Plain words over idioms, sports metaphors, and puns that only work in English. A wink still works when it is plain.
+- One whole sentence per idea. Do not glue fragments together.
+- Spell the month in a date ("January 12"), never `1/12`.
+- Do not bake a unit into copy, because readers use miles or kilometers.
+
+The rest: `language-and-region.md`.
+
 ## Privacy facts
 
 State what the product does. Invent no guarantee the product does not keep. One claim per line.

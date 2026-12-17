@@ -26,4 +26,6 @@ These have to be done before the January 4 submission.
 
 ### After launch ideas
 
+- **L. Translate the site.** Waits on the app's Translate the app item: `~/repos/map-checklist/TODO.md`. Pick the first language with the app, then write a plan first. What it covers: `docs/agents/language-and-region.md`.
+
 - **XS. Google Play link.** After the app ships on Android, add a Google Play install link next to the iPhone install link. Waits on the app's Ship on Android item: `~/repos/map-checklist/TODO.md`.

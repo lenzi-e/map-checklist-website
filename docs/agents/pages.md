@@ -47,6 +47,8 @@ Use the custom properties in `styles.css`. They match the app theme: neutral pag
 
 The header mark is the app icon, light or dark with the system. The tab icon is the pin mark. Home screen bookmarks use the light icon. Home shows four screens from the app: the map, a place, a pin list, and the side menu. Those files are the current app icon and store screenshots. When the app icon or those screens change, replace the files here in the same change.
 
+Use `start` and `end` in `styles.css`, never `left` and `right`, and set no fixed text width, so a right-to-left language mirrors and longer text wraps (`language-and-region.md`). Every page sets `<html lang="en">`.
+
 Add a color by extending `styles.css`, matched to the app theme. Add a page by the same header, footer, and column. Preview from the repo root with `python3 -m http.server` and walk home, make a list, and privacy, including the beta link and the example file.
 
 Done when the new page uses this column, these tokens, and relative links, and the public pages still reach each other.

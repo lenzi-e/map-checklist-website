@@ -66,7 +66,7 @@ body::before {
 
 .skip {
   position: absolute;
-  left: var(--space-md);
+  inset-inline-start: var(--space-md);
   top: var(--space-md);
   transform: translateY(-200%);
   display: inline-flex;
@@ -311,7 +311,7 @@ a.external::after {
 main ul,
 main ol {
   margin: 0 0 var(--space-md);
-  padding-left: 1.25rem;
+  padding-inline-start: 1.25rem;
 }
 
 main li + li {
@@ -388,7 +388,7 @@ address {
 }
 
 .field .tag {
-  margin-left: var(--space-sm);
+  margin-inline-start: var(--space-sm);
   font-size: var(--note);
 }
 
