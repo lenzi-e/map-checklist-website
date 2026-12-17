@@ -1,6 +1,6 @@
 Static site on GitHub Pages for Map Checklist. Vanilla HTML and CSS. No build and no framework. The repository root on `main` is the site.
 
-Public pages: home (`index.html`), Make a list (`docs/make-a-list/index.html`), privacy policy (`privacy/index.html`). The example pin list file is `pin-list/coastal-walks.pinlist`. `llms.txt` links each page's `index.md`. `llms-full.txt` is those pages in one file. Agent docs under `docs/agents/` are for working in this repo.
+Public pages: home (`index.html`), Make a list (`docs/make-a-list/index.html`), privacy policy (`privacy/index.html`), Support (`support/index.html`). The example pin list file is `pin-list/coastal-walks.pinlist`. `llms.txt` links each page's `index.md`. `llms-full.txt` is those pages in one file. Agent docs under `docs/agents/` are for working in this repo.
 
 ## Findability
 
@@ -25,6 +25,10 @@ The file rules are on Make a list. Before changing fields, the example, notes, o
 ## Pages
 
 Before adding a page, a color, or a typeface, read `docs/agents/pages.md`.
+
+## Maintenance
+
+Recurring checks (links, agent docs, findability, privacy, accessibility, and yearly domain and account checks): `docs/agents/maintenance.md`. Staying in sync with the app is not one of them. That happens in every change.
 
 ## TODO
 

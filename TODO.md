@@ -4,6 +4,8 @@ Work still to build. A design that spans the app lives in the app repo.
 
 Mark each item with a t-shirt size for effort and size of change: XS, S, M, L, or XL. Keep each section in that order, smallest first.
 
+Recurring checks (links, agent docs, findability, privacy, accessibility, and yearly domain and account checks) live in one place: `docs/agents/maintenance.md`.
+
 ## Bugs or pain points
 
 -
