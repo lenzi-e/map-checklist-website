@@ -28,7 +28,7 @@ Deleting the app erases your places and lists.
 
 ### Location
 
-Location shows you on the map.
+Location shows you on the map and how far each place is.
 
 The app asks while you are using it. That is the only use.
 

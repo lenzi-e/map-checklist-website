@@ -11,7 +11,7 @@ The site is static. It does not receive a list, a place, or a location. It does 
 Only claims the app actually keeps. The Privacy screen's facts belong on this list. A new fact on that screen joins this list in the same change.
 
 - Places, lists, appearance, and which lists show on the map stay on the device. There is no account and no sync. Delete a place or a list in the app to erase it from this device. Deleting the app erases places and lists.
-- Location is while the app is in use, to show the person on the map. Turn location off in the Settings app. The map still works.
+- Location is while the app is in use, to show the person on the map and how far each place is. Turn location off in the Settings app. The map still works.
 - Map tiles stay with the map provider.
 - A search the person starts may ask Apple Maps, including suggestions while typing, and Go to on the Map, with the map area. Go to does not save a place. When the map is centered on the person, that map area is a view of where they are. Geoapify runs only when Apple finds nothing and that copy of the app includes Geoapify search. Geoapify is not asked while typing. Notes, pin lists, status, and saved places stay out of the request. The location fix is not its own field. Without a map area, Geoapify is asked not to rank by country.
 - Get directions opens one place in Apple Maps, Google Maps, or Waze. Apple Maps gets the name and coordinates. Google Maps and Waze get the coordinates.

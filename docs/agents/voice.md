@@ -76,7 +76,7 @@ Lines any page may use:
 - Deleting the app erases your places and lists.
 - The app does not upload the file.
 - Their copy stays on their device.
-- Location shows you on the map.
+- Location shows you on the map and how far each place is.
 
 Anything wider, including maps, search, and directions, is only on the privacy page, and only as `privacy.md` allows.
 

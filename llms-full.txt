@@ -211,7 +211,7 @@ Delete a place or a list in the app to erase it from this device.
 Deleting the app erases your places and lists.
 
 Location
-Location shows you on the map.
+Location shows you on the map and how far each place is.
 The app asks while you are using it. That is the only use.
 Turn location off in the Settings app. The map still works.
 
