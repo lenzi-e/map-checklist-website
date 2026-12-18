@@ -57,31 +57,30 @@ Make a list with an AI chat:
 An AI chat can write a list for you.
 
 1. In Map Checklist, tap the plus beside Lists, then Copy Prompt.
-2. Paste it into ChatGPT, Claude, or Gemini and send. Tell it what list you want.
+2. Paste it into ChatGPT, Claude, or Gemini and send. Answer its questions.
 3. Tap the file it sends. Share it to Map Checklist.
 4. Tap Save. Your list is on the map.
 
 The prompt:
 
 ```text
-Make me a pin list file for the Map Checklist app.
+Help me make a list of places for the Map Checklist app. I'll open the file in Map Checklist, then save its places as a new list or add them to a list I already have.
 
-First, ask me what the list should be: what kind of places, and where. Give me these ideas to pick from, or I can say my own:
+Before you make the file, ask me what you need to know. Ask one or two questions at a time, wait for my answers, and skip any my answers already cover. Ask about:
 
-- Seattle coffee shops
-- Paris bakeries
-- Tokyo ramen spots
-- Mexico City taco stands
-- Iceland waterfalls
+1. Which list: a new list, or one I already have. For one I have, ask its name and what's on it, so you don't repeat those places.
+2. What kind of places, and where. Offer ideas like "Lisbon in 3 days", "Coffee shops near my new place", or "Saturday hikes near home", or I can say my own.
+3. What it's for: a trip, a new neighborhood, or my own town, how much time I have, who's coming, and what I like or want to skip.
+4. How many places I want.
 
-Wait for my answer before you make the file. Name the list from my answer, like "Seattle coffee shops".
+When you know enough, make the file. For a list I already have, name it after that list. Otherwise, name it from my answers, like "Lisbon in 3 days".
 
 Follow these rules. They come from https://mapchecklist.app/docs/make-a-list/
 
-1. Give me one downloadable file named for the list, ending in .pinlist, so I can tap it and open it in Map Checklist. Make it a file, not only text in the chat.
-2. The file is one UTF-8 JSON object with "format": "map-checklist-pin-list", "version": 1, "name" (the list name), and "places" (an array).
+1. Give me one downloadable file with the name above, ending in .pinlist, so I can tap it and open it in Map Checklist. Make it a file, not only text in the chat.
+2. The file is one UTF-8 JSON object with "format": "map-checklist-pin-list", "version": 1, "name" (the name above), and "places" (an array).
 3. Each place has "name", "latitude", and "longitude". Coordinates are numbers, not strings: latitude from -90 to 90, longitude from -180 to 180.
-4. Use real places that exist now, at their own coordinates, not the center of the town. If you are not sure of a spot, leave that place out.
+4. Use real places that exist now, at their own coordinates, not the center of the town. If you are not sure of a spot, leave that place out and tell me which.
 5. No two places share the same latitude and longitude.
 6. The list name and each place name are at most 200 characters. At most 2000 places.
 7. "notes" is optional: a short reminder for the visit, one or two sentences, such as which lot, the tide, or what to order. Leave it out when there is nothing to remember. A description, history, or address is not a note.
