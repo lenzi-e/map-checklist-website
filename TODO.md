@@ -21,7 +21,7 @@ These have to be done before the January 4 submission.
 
 ### Launch day
 
-- **S. Website goes live.** On the morning of Tuesday, January 12, 2027 (US Pacific), once the App Store product page loads, swap every install link from TestFlight to the store. If the store page is late, wait. Plan: `docs/plans/website-goes-live.md`.
+- **S. Website goes live.** On the morning of Tuesday, February 2, 2027 (US Pacific), once the App Store product page loads, swap every install link from TestFlight to the store. If the store page is late, wait. Plan: `docs/plans/website-goes-live.md`.
 
 
 ### After launch ideas
