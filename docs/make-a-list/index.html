@@ -123,40 +123,8 @@
       </nav>
       <h1>Make a list</h1>
       <p class="lede">Write one pin list file, then open it in Map Checklist.</p>
-      <p>UTF-8 JSON. A text editor can open it.</p>
-      <p>
-        Open the file in Map Checklist. Add List keeps it as a new list, or adds its places to a
-        list you already have. Editing the file and opening it again makes another new list.
-      </p>
-      <p>The app does not upload the file. The list stays on the device that opens it.</p>
-
-      <h2 id="ai-chat">Make a list with an AI chat</h2>
-      <p>An AI chat can write a list for you.</p>
-      <ol>
-        <li>In Map Checklist, tap the plus beside Lists, then Copy Prompt.</li>
-        <li>Paste it into ChatGPT, Claude, or Gemini and send. Answer what it asks.</li>
-        <li>Tap the file it sends. Share it to Map Checklist.</li>
-        <li>Tap Save. Your list is on the map.</li>
-      </ol>
-      <details>
-        <summary>See the prompt</summary>
-        <pre class="prompt" tabindex="0" role="region" aria-label="The prompt"><code>Help me make a list of places for the Map Checklist app.
-
-First, ask me one question: what list do I want, and what should you look for? I might name places, or give a kind of place, where, and what I like or want to skip. Offer ideas like "New Orleans in 3 days", "Coffee shops near my new place", or "Saturday hikes near home". Wait for my answer.
-
-Then pick the places yourself. Ask me something else only if you can't tell where.
-
-Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and send it to me as a .pinlist file. If you can't open that page, tell me instead of guessing. When I open the file, the app lets me keep it as a new list or add its places to a list I already have, so don't ask me which.</code></pre>
-      </details>
-
-      <h3 id="stuck">Stuck?</h3>
-      <ul>
-        <li><strong>Got text, not a file?</strong> Reply: Please send that as a .pinlist file.</li>
-        <li><strong>No Map Checklist in Share?</strong> Tap More, or save it to Files and open it there.</li>
-        <li><strong>The app refused it?</strong> Tell the chat what the app said.</li>
-        <li><strong>A spot looks wrong?</strong> Tap the place on the pin list, then Change location.</li>
-        <li><strong>On a computer?</strong> AirDrop the file to your iPhone or iPad.</li>
-      </ul>
+      <p>This page is the reference for that file. You can write one by hand from it alone.</p>
+      <p>Rather have an AI chat write it? <a href="#ai-chat">See the steps</a>.</p>
 
       <h2 id="file">File</h2>
       <dl class="spec">
@@ -167,6 +135,14 @@ Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and sen
         <div>
           <dt><code>version</code></dt>
           <dd><code>1</code></dd>
+        </div>
+        <div>
+          <dt>Encoding</dt>
+          <dd>UTF-8 JSON. A text editor can open it.</dd>
+        </div>
+        <div>
+          <dt>Size</dt>
+          <dd>At most 2 MiB</dd>
         </div>
         <div>
           <dt>Extension</dt>
@@ -181,6 +157,30 @@ Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and sen
           <dd><code>com.erickson.map-checklist.pin-list</code></dd>
         </div>
       </dl>
+      <p>
+        Open the file in Map Checklist. Add List keeps it as a new list, or adds its places to a
+        list you already have. Editing the file and opening it again makes another new list.
+      </p>
+      <p>The app does not upload the file. The list stays on the device that opens it.</p>
+
+      <h2 id="write-the-file">Write the file</h2>
+      <p>The checklist for a model or a person writing the file.</p>
+      <ol>
+        <li>Output one JSON object that follows every rule on this page.</li>
+        <li>
+          Name the list for what is on it, like "New Orleans in 3 days". A file of one place takes
+          that place's name.
+        </li>
+        <li>Use real coordinates. Leave a place out when you are not sure of the spot, and say which one.</li>
+        <li>List each place once.</li>
+        <li>
+          Write notes by the rules under <a href="#notes">Notes</a>. A note never repeats the list
+          name or what the list is for.
+        </li>
+        <li>Omit <code>status</code>. Every place starts as to do.</li>
+        <li>Omit <code>hidden</code> unless that place should stay off the map.</li>
+        <li>Hand over one <code>.pinlist</code> file, not only text in the chat.</li>
+      </ol>
 
       <h2 id="example">Example</h2>
       <p>
@@ -257,7 +257,12 @@ Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and sen
       <p>Notes are a short reminder for the visit. They show on the place and on the pin list.</p>
       <p>
         Write the fact you would want in front of you there: which lot, the tide, what to order.
-        One or two sentences.
+        One or two sentences, the way a friend who has been there would say it.
+      </p>
+      <p>
+        The person already knows the list name and why they made it, so a note does not repeat
+        them. On "Lisbon in 3 days", "A must-see stop on your Lisbon trip." is not a note. "Sit
+        inside. The line out front is for takeout." is. Skip praise like must-see or hidden gem.
       </p>
       <p>
         Leave notes out when there is nothing to remember. A description of the place, its history,
@@ -321,20 +326,43 @@ Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and sen
           <p>Two places have the same name at the same latitude and longitude.</p>
         </li>
         <li class="refusal">
+          <h3>This file is too large to be a pin list.</h3>
+          <p>The file is over 2 MiB.</p>
+        </li>
+        <li class="refusal">
           <h3>Couldn't open this list.</h3>
           <p>The file could not be read.</p>
         </li>
       </ul>
 
-      <h2 id="write-the-file">Write the file</h2>
-      <p>Output one JSON object that follows every rule on this page.</p>
-      <p>Name the list for what is on it, like "New Orleans in 3 days". A file of one place takes that place's name.</p>
-      <p>Use real coordinates. Leave a place out when you are not sure of the spot, and say which one.</p>
-      <p>List each place once.</p>
-      <p>Notes follow the notes rule above.</p>
-      <p>Omit <code>status</code>. Every place starts as to do.</p>
-      <p>Omit <code>hidden</code> unless that place should stay off the map.</p>
-      <p>Hand over one <code>.pinlist</code> file, not only text in the chat.</p>
+      <h2 id="ai-chat">Make a list with an AI chat</h2>
+      <p>An AI chat can write a list for you.</p>
+      <ol>
+        <li>In Map Checklist, tap the plus beside Lists, then Copy Prompt.</li>
+        <li>Paste it into ChatGPT, Claude, or Gemini and send. Answer what it asks.</li>
+        <li>Tap the file it sends. Share it to Map Checklist.</li>
+        <li>Tap Save. Your list is on the map.</li>
+      </ol>
+      <details>
+        <summary>See the prompt</summary>
+        <pre class="prompt" tabindex="0" role="region" aria-label="The prompt"><code>Help me make a list of places for the Map Checklist app.
+
+First, ask me one question: what list do I want, and what should you look for? I might name places, or give a kind of place, where, and what I like or want to skip. Offer ideas like "New Orleans in 3 days", "Coffee shops near my new place", or "Saturday hikes near home". Wait for my answer.
+
+Then pick the places yourself. Ask me something else only if you can't tell where.
+
+Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and send it to me as a .pinlist file. If you can't open that page, tell me instead of guessing. When I open the file, the app lets me keep it as a new list or add its places to a list I already have, so don't ask me which.</code></pre>
+      </details>
+
+      <h3 id="stuck">Stuck?</h3>
+      <ul>
+        <li><strong>Got text, not a file?</strong> Reply: Please send that as a .pinlist file.</li>
+        <li><strong>No Map Checklist in Share?</strong> Tap More, or save it to Files and open it there.</li>
+        <li><strong>The app refused it?</strong> Tell the chat what the app said.</li>
+        <li><strong>A spot looks wrong?</strong> Tap the place on the pin list, then Change location.</li>
+        <li><strong>On a computer?</strong> AirDrop the file to your iPhone or iPad.</li>
+      </ul>
+
       <div class="install">
         <p>Open that file in Map Checklist.</p>
         <a

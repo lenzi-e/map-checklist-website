@@ -46,7 +46,7 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | place | One place on one pin list: a name, coordinates, notes, to do or done, and whether it is hidden |
 | to do, done | Status in the app. The pin list file does not hold it. Every place starts as to do. |
 | hidden | Off the map. Not a status, and not notes. |
-| notes | The sentences on Make a list. A short reminder for the visit, shown on the place and on the pin list. Not a description, a history, or an address. |
+| notes | The sentences on Make a list. A short reminder for the visit, shown on the place and on the pin list. Not a description, a history, an address, or the list name again. |
 | side menu | Where the lists are. The control is Open side menu. |
 | New List | Adds a pin list you name |
 | Add Place | On a pin list, opens New Place for that list |
@@ -97,7 +97,7 @@ Anything wider, including maps, search, and directions, is only on the privacy p
 | Moment | Write |
 | --- | --- |
 | Home | Headline, short why, one beta link, the action lines, four screens of the app (the map, a place, a pin list, the side menu), the three device facts, a second beta link, then Make a list. Home may name Get directions. It does not name Apple Maps, Google Maps, Waze, or search. |
-| Make a list | First, Make a list with an AI chat, written to you and short enough to read at a glance: four steps, the prompt folded under See the prompt, and one line per snag under Stuck?. Then the file rules, to the point: fields, one example, and the lines the app shows when it refuses a file. Then one closing beta link. |
+| Make a list | A reference page, read first by a model and second by a person making a list. The file rules come first, to the point: the file facts, Write the file, one example, fields, notes, and the lines the app shows when it refuses a file. A person may write the file by hand, often someone who codes, so the page reads as a reference for them too. One light line under the lede offers the AI chat steps and never pushes a chat. Make a list with an AI chat comes last, written to you and short enough to read at a glance: four steps, the prompt folded under See the prompt, and one line per snag under Stuck?. Then one closing beta link. |
 | Missing page | "This page is missing." |
 | Refused file | The app's own sentence, quoted. |
 | Privacy | Verifiable fact. Short claims. The page names the app and the website as separate parts. |
