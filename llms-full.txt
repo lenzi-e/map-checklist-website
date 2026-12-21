@@ -81,7 +81,7 @@ Follow these rules. They come from https://mapchecklist.app/docs/make-a-list/
 2. The file is one UTF-8 JSON object with "format": "map-checklist-pin-list", "version": 1, "name" (the name above), and "places" (an array).
 3. Each place has "name", "latitude", and "longitude". Coordinates are numbers, not strings: latitude from -90 to 90, longitude from -180 to 180.
 4. Use real places that exist now, at their own coordinates, not the center of the town. If you are not sure of a spot, leave that place out and tell me which.
-5. No two places share the same latitude and longitude.
+5. List each place once. Places in one building or plaza can share coordinates.
 6. The list name and each place name are at most 200 characters. At most 2000 places.
 7. "notes" is optional: a short reminder for the visit, one or two sentences, such as which lot, the tide, or what to order. Leave it out when there is nothing to remember. A description, history, or address is not a note.
 8. Leave out "status". Every place starts as to do. "hidden" is false unless that place should stay off the map.
@@ -164,7 +164,7 @@ Use a real place and its real coordinates. If you are not sure of the spot, say 
 
 The file does not hold ids, the list color, where the list sits among other lists, or whether a place is to do or done. The device that keeps the copy chooses those. Omit status. Every place starts as to do. A status in the file is ignored.
 
-Unknown keys are ignored. A wrong type, a missing required field, or two places with the same latitude and longitude refuses the whole file. Nothing from that file is saved.
+Unknown keys are ignored. A wrong type, a missing required field, or the same place twice refuses the whole file. The same place is the same name, ignoring case and outer spaces, at the same latitude and longitude. Places in one building can share a spot when their names differ. Nothing from that file is saved.
 
 The app shows places by name. Order in the file is not the order on screen.
 
@@ -177,7 +177,7 @@ When the app refuses the file, it says one of these:
 - This list has too many places. More than 2000 places.
 - A place needs a name and a spot on the map. A place is missing a name or a spot, or a field has the wrong type.
 - A place name is too long. A place name is longer than 200 characters.
-- Two places share the same spot. Two places share one latitude and longitude.
+- This list has the same place twice. Two places have the same name at the same latitude and longitude.
 - Couldn't open this list. The file could not be read.
 
 Write the file.

@@ -157,7 +157,7 @@ Follow these rules. They come from https://mapchecklist.app/docs/make-a-list/
 2. The file is one UTF-8 JSON object with "format": "map-checklist-pin-list", "version": 1, "name" (the name above), and "places" (an array).
 3. Each place has "name", "latitude", and "longitude". Coordinates are numbers, not strings: latitude from -90 to 90, longitude from -180 to 180.
 4. Use real places that exist now, at their own coordinates, not the center of the town. If you are not sure of a spot, leave that place out and tell me which.
-5. No two places share the same latitude and longitude.
+5. List each place once. Places in one building or plaza can share coordinates.
 6. The list name and each place name are at most 200 characters. At most 2000 places.
 7. "notes" is optional: a short reminder for the visit, one or two sentences, such as which lot, the tide, or what to order. Leave it out when there is nothing to remember. A description, history, or address is not a note.
 8. Leave out "status". Every place starts as to do. "hidden" is false unless that place should stay off the map.
@@ -308,8 +308,10 @@ Example:
         status. Every place starts as to do. A status in the file is ignored.
       </p>
       <p>
-        Unknown keys are ignored. A wrong type, a missing required field, or two places with the
-        same latitude and longitude refuses the whole file. Nothing from that file is saved.
+        Unknown keys are ignored. A wrong type, a missing required field, or the same place twice
+        refuses the whole file. The same place is the same name, ignoring case and outer spaces, at
+        the same latitude and longitude. Places in one building can share a spot when their names
+        differ. Nothing from that file is saved.
       </p>
       <p>The app shows places by name. Order in the file is not the order on screen.</p>
 
@@ -347,8 +349,8 @@ Example:
           <p>A place name is longer than 200 characters.</p>
         </li>
         <li class="refusal">
-          <h3>Two places share the same spot.</h3>
-          <p>Two places share one latitude and longitude.</p>
+          <h3>This list has the same place twice.</h3>
+          <p>Two places have the same name at the same latitude and longitude.</p>
         </li>
         <li class="refusal">
           <h3>Couldn't open this list.</h3>
