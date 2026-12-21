@@ -52,7 +52,7 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | Add Place | On a pin list, opens New Place for that list |
 | New Place | Adds a place. From the map, you choose a list. |
 | Add List | Opens a pin list file as a new list, or adds its places to a list you already have |
-| Copy Prompt | On New List, under Ask an AI chat. Copies the prompt for an AI chat. |
+| Copy Prompt | On New List and New Place, under Ask an AI chat. Copies the prompt for an AI chat. |
 | Share | Sends one list you choose, or one place as its own list |
 | Duplicate | Copies one pin list, including notes, status, and hidden |
 | Get directions | Opens one place in Apple Maps, Google Maps, or Waze |

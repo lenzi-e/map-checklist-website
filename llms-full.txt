@@ -70,7 +70,7 @@ First, ask me one question: what list do I want, and what should you look for? I
 
 Then pick the places yourself. Ask me something else only if you can't tell where.
 
-Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and send it to me as a .pinlist file. If you can't open that page, tell me instead of guessing.
+Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and send it to me as a .pinlist file. If you can't open that page, tell me instead of guessing. When I open the file, the app lets me keep it as a new list or add its places to a list I already have, so don't ask me which.
 ```
 
 Stuck?
