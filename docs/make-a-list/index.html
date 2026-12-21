@@ -134,50 +134,19 @@
       <p>An AI chat can write a list for you.</p>
       <ol>
         <li>In Map Checklist, tap the plus beside Lists, then Copy Prompt.</li>
-        <li>Paste it into ChatGPT, Claude, or Gemini and send. Answer its questions.</li>
+        <li>Paste it into ChatGPT, Claude, or Gemini and send. Answer what it asks.</li>
         <li>Tap the file it sends. Share it to Map Checklist.</li>
         <li>Tap Save. Your list is on the map.</li>
       </ol>
       <details>
         <summary>See the prompt</summary>
-        <pre class="prompt" tabindex="0" role="region" aria-label="The prompt"><code>Help me make a list of places for the Map Checklist app. I'll open the file in Map Checklist, then save its places as a new list or add them to a list I already have.
+        <pre class="prompt" tabindex="0" role="region" aria-label="The prompt"><code>Help me make a list of places for the Map Checklist app.
 
-Before you make the file, ask me what you need to know. Ask one or two questions at a time, wait for my answers, and skip any my answers already cover. Ask about:
+First, ask me one question: what list do I want, and what should you look for? I might name places, or give a kind of place, where, and what I like or want to skip. Offer ideas like "New Orleans in 3 days", "Coffee shops near my new place", or "Saturday hikes near home". Wait for my answer.
 
-1. Which list: a new list, or one I already have. For one I have, ask its name and what's on it, so you don't repeat those places.
-2. What kind of places, and where. Offer ideas like "Lisbon in 3 days", "Coffee shops near my new place", or "Saturday hikes near home", or I can say my own.
-3. What it's for: a trip, a new neighborhood, or my own town, how much time I have, who's coming, and what I like or want to skip.
-4. How many places I want.
+Then pick the places yourself. Ask me something else only if you can't tell where.
 
-When you know enough, make the file. For a list I already have, name it after that list. Otherwise, name it from my answers, like "Lisbon in 3 days".
-
-Follow these rules. They come from https://mapchecklist.app/docs/make-a-list/
-
-1. Give me one downloadable file with the name above, ending in .pinlist, so I can tap it and open it in Map Checklist. Make it a file, not only text in the chat.
-2. The file is one UTF-8 JSON object with "format": "map-checklist-pin-list", "version": 1, "name" (the name above), and "places" (an array).
-3. Each place has "name", "latitude", and "longitude". Coordinates are numbers, not strings: latitude from -90 to 90, longitude from -180 to 180.
-4. Use real places that exist now, at their own coordinates, not the center of the town. If you are not sure of a spot, leave that place out and tell me which.
-5. List each place once. Places in one building or plaza can share coordinates.
-6. The list name and each place name are at most 200 characters. At most 2000 places.
-7. "notes" is optional: a short reminder for the visit, one or two sentences, such as which lot, the tide, or what to order. Leave it out when there is nothing to remember. A description, history, or address is not a note.
-8. Leave out "status". Every place starts as to do. "hidden" is false unless that place should stay off the map.
-
-Example:
-
-{
-  "format": "map-checklist-pin-list",
-  "version": 1,
-  "name": "Coastal walks",
-  "places": [
-    {
-      "name": "Rialto Beach",
-      "latitude": 47.9212,
-      "longitude": -124.638,
-      "notes": "Check the tide.",
-      "hidden": false
-    }
-  ]
-}</code></pre>
+Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and send it to me as a .pinlist file. If you can't open that page, tell me instead of guessing.</code></pre>
       </details>
 
       <h3 id="stuck">Stuck?</h3>
@@ -297,8 +266,7 @@ Example:
 
       <h2 id="coordinates">Coordinates</h2>
       <p>
-        Use a real place and its real coordinates. If you are not sure of the spot, say so and
-        leave that place out.
+        Use a real place that exists now, at its own coordinates, not the center of the town. If you are not sure of the spot, say so and leave that place out.
       </p>
 
       <h2 id="not-in-the-file">Not in the file</h2>
@@ -360,11 +328,13 @@ Example:
 
       <h2 id="write-the-file">Write the file</h2>
       <p>Output one JSON object that follows every rule on this page.</p>
-      <p>Use real coordinates. Leave a place out when you are not sure of the spot.</p>
+      <p>Name the list for what is on it, like "New Orleans in 3 days". A file of one place takes that place's name.</p>
+      <p>Use real coordinates. Leave a place out when you are not sure of the spot, and say which one.</p>
+      <p>List each place once.</p>
       <p>Notes follow the notes rule above.</p>
       <p>Omit <code>status</code>. Every place starts as to do.</p>
       <p>Omit <code>hidden</code> unless that place should stay off the map.</p>
-      <p>Hand over one <code>.pinlist</code> file.</p>
+      <p>Hand over one <code>.pinlist</code> file, not only text in the chat.</p>
       <div class="install">
         <p>Open that file in Map Checklist.</p>
         <a

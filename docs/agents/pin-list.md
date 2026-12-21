@@ -9,7 +9,7 @@ Keep these identical:
 - The example on Make a list and `pin-list/coastal-walks.pinlist`.
 - Field rules: format `map-checklist-pin-list`, version `1`, extension `.pinlist`, MIME type `application/vnd.map-checklist.pin-list+json`, UTI `com.erickson.map-checklist.pin-list`, name and place limits, and hidden. The file does not hold status. Every place starts as to do. A status in the file is ignored.
 - The sentences the app shows when it refuses a file. Those sentences are quoted, not paraphrased.
-- The prompt under Make a list with an AI chat and the text Copy Prompt copies in the app (`src/data/pin-list-prompt.ts`), word for word. The app builds its numbers and example from the file rules, so change the app first, then paste its text here.
+- The prompt under Make a list with an AI chat and the text Copy Prompt copies in the app (`src/data/pin-list-prompt.ts`), word for word. The prompt links this page for the file rules and does not repeat them, so the rules change here only. Change the prompt in the app first, then paste its text here. Write the file is the checklist a model follows from that link, so it carries every rule the prompt leaves out, such as how to name the list.
 - The steps under Make a list with an AI chat and the numbered steps on New List in the app. Same order, same words, same control names. The page adds the first step (opening New List) and the last (Save). The app's Step-by-step help opens `#ai-chat`, so that `id` stays.
 
 The file stays locale-free: UTF-8, numbers as JSON numbers with a period, and names and notes in any language. Examples on Make a list may use places anywhere. See `language-and-region.md`.

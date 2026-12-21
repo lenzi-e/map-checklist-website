@@ -57,51 +57,20 @@ Make a list with an AI chat:
 An AI chat can write a list for you.
 
 1. In Map Checklist, tap the plus beside Lists, then Copy Prompt.
-2. Paste it into ChatGPT, Claude, or Gemini and send. Answer its questions.
+2. Paste it into ChatGPT, Claude, or Gemini and send. Answer what it asks.
 3. Tap the file it sends. Share it to Map Checklist.
 4. Tap Save. Your list is on the map.
 
 The prompt:
 
 ```text
-Help me make a list of places for the Map Checklist app. I'll open the file in Map Checklist, then save its places as a new list or add them to a list I already have.
+Help me make a list of places for the Map Checklist app.
 
-Before you make the file, ask me what you need to know. Ask one or two questions at a time, wait for my answers, and skip any my answers already cover. Ask about:
+First, ask me one question: what list do I want, and what should you look for? I might name places, or give a kind of place, where, and what I like or want to skip. Offer ideas like "New Orleans in 3 days", "Coffee shops near my new place", or "Saturday hikes near home". Wait for my answer.
 
-1. Which list: a new list, or one I already have. For one I have, ask its name and what's on it, so you don't repeat those places.
-2. What kind of places, and where. Offer ideas like "Lisbon in 3 days", "Coffee shops near my new place", or "Saturday hikes near home", or I can say my own.
-3. What it's for: a trip, a new neighborhood, or my own town, how much time I have, who's coming, and what I like or want to skip.
-4. How many places I want.
+Then pick the places yourself. Ask me something else only if you can't tell where.
 
-When you know enough, make the file. For a list I already have, name it after that list. Otherwise, name it from my answers, like "Lisbon in 3 days".
-
-Follow these rules. They come from https://mapchecklist.app/docs/make-a-list/
-
-1. Give me one downloadable file with the name above, ending in .pinlist, so I can tap it and open it in Map Checklist. Make it a file, not only text in the chat.
-2. The file is one UTF-8 JSON object with "format": "map-checklist-pin-list", "version": 1, "name" (the name above), and "places" (an array).
-3. Each place has "name", "latitude", and "longitude". Coordinates are numbers, not strings: latitude from -90 to 90, longitude from -180 to 180.
-4. Use real places that exist now, at their own coordinates, not the center of the town. If you are not sure of a spot, leave that place out and tell me which.
-5. List each place once. Places in one building or plaza can share coordinates.
-6. The list name and each place name are at most 200 characters. At most 2000 places.
-7. "notes" is optional: a short reminder for the visit, one or two sentences, such as which lot, the tide, or what to order. Leave it out when there is nothing to remember. A description, history, or address is not a note.
-8. Leave out "status". Every place starts as to do. "hidden" is false unless that place should stay off the map.
-
-Example:
-
-{
-  "format": "map-checklist-pin-list",
-  "version": 1,
-  "name": "Coastal walks",
-  "places": [
-    {
-      "name": "Rialto Beach",
-      "latitude": 47.9212,
-      "longitude": -124.638,
-      "notes": "Check the tide.",
-      "hidden": false
-    }
-  ]
-}
+Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and send it to me as a .pinlist file. If you can't open that page, tell me instead of guessing.
 ```
 
 Stuck?
@@ -160,7 +129,7 @@ Notes are a short reminder for the visit. They show on the place and on the pin 
 Write the fact you would want in front of you there: which lot, the tide, what to order. One or two sentences.
 Leave notes out when there is nothing to remember. A description of the place, its history, or its address is not a note.
 
-Use a real place and its real coordinates. If you are not sure of the spot, say so and leave that place out.
+Use a real place that exists now, at its own coordinates, not the center of the town. If you are not sure of the spot, say so and leave that place out.
 
 The file does not hold ids, the list color, where the list sits among other lists, or whether a place is to do or done. The device that keeps the copy chooses those. Omit status. Every place starts as to do. A status in the file is ignored.
 
@@ -182,11 +151,13 @@ When the app refuses the file, it says one of these:
 
 Write the file.
 Output one JSON object that follows every rule on this page.
-Use real coordinates. Leave a place out when you are not sure of the spot.
+Name the list for what is on it, like "New Orleans in 3 days". A file of one place takes that place's name.
+Use real coordinates. Leave a place out when you are not sure of the spot, and say which one.
+List each place once.
 Notes follow the notes rule above.
 Omit status. Every place starts as to do.
 Omit hidden unless that place should stay off the map.
-Hand over one .pinlist file.
+Hand over one .pinlist file, not only text in the chat.
 Open that file in Map Checklist.
 Join the beta.
 

@@ -23,7 +23,7 @@ Someone out exploring. They might be:
 - New to a town, finding their coffee shop, park, and grocery store.
 - Re-exploring their own town: the trail they never walked, the restaurant everyone mentions.
 
-Page copy, examples, list names, notes, alt text, the missing page, and ideas for the site start from one of these people. Lists sound like theirs ("Lisbon in 3 days", "New neighborhood", "Saturday hikes near home"), and notes sound like a tip from a friend ("Go at sunset.", "Cash only."). Leave out errands, work, and generic data ("Place 1", "Test list"). Vary the towns and cities around the world, not only one country.
+Page copy, examples, list names, notes, alt text, the missing page, and ideas for the site start from one of these people. Lists sound like theirs ("Lisbon in 3 days", "New neighborhood", "Saturday hikes near home"), and notes sound like a tip from a friend ("Go at sunset.", "Cash only."). Leave out errands, work, and generic data ("Place 1", "Test list"). Vary the towns and cities around the world, not only one country. The prompt and the list name example under Write the file are the exception: they use the app's ideas, which are places in the US for now.
 
 The example file, the prompt, and the four screens come from the app. A change to them starts there.
 
