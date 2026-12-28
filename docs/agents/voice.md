@@ -58,7 +58,7 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | Get directions | Opens one place in Apple Maps, Google Maps, or Waze |
 | lists to start | The first screen: "Pick one or more lists to start." Then "Let's go". |
 
-The first screen of the app says "A to-do list for places", then "Coffee shops, beaches, new restaurants. Check each off once you've been."
+The first screen of the app says "A to-do list for places", then "Coffee shops, new restaurants, vacation spots. Check each off once you've been."
 
 Leave these out of product copy: checklist as the word for a pin list, pin, location, POI, drawer, hamburger, pack, starter pack, export, backup, sync, completed.
 
