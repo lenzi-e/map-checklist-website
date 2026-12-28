@@ -11,9 +11,9 @@ Help me make a list of places for the Map Checklist app.
 
 First, ask me one question: what list do I want, and what should you look for? I might name places, or give a kind of place, where, and what I like or want to skip. Offer ideas like "New Orleans in 3 days", "Coffee shops near my new place", or "Saturday hikes near home". Wait for my answer.
 
-Then pick the places yourself. Ask me something else only if you can't tell where.
+Then use the places I name, or pick them yourself. Ask me something else only if you can't tell where.
 
-Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and send it to me as a .pinlist file. If you can't open that page, tell me instead of guessing. When I open the file, the app lets me keep it as a new list or add its places to a list I already have, so don't ask me which.
+Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and send it to me as a .pinlist file. Follow the rules under For an AI chat on that page too. If you can't open the page, tell me instead of guessing. When I open the file, the app lets me keep it as a new list or add its places to a list I already have, so don't ask me which.
 ```
 
 ## Open the file
@@ -94,6 +94,7 @@ These rules are for the chat that writes the file.
 
 - Name the list for what is on it, like "New Orleans in 3 days". A file of one place takes that place's name.
 - Use a real place that exists now, at its own coordinates, not the center of the town.
+- Look up each place and its coordinates. Do not write them from memory.
 - Leave a place out when you are not sure of the spot, and say which one.
 - Send one `.pinlist` file, not only text in the chat.
 
