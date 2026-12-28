@@ -14,14 +14,14 @@ Recurring checks (links, agent docs, findability, privacy, accessibility, and ye
 
 ### Before launch
 
-These have to be done before the January 25 submission.
+These have to be done before the app is submitted for review, 8 days before it publishes. The publish date is TBD.
 
-- **XS. Match the new icon.** Before the January 25 submission, after the app gets its human-designed icon, replace the favicon, the touch icon, and the header icon to match. Waits on the app's human-created icon item: `~/repos/map-checklist/TODO.md`.
+- **XS. Match the new icon.** Before the app is submitted for review, and after it gets its human-designed icon, replace the favicon, the touch icon, and the header icon to match. Waits on the app's human-created icon item: `~/repos/map-checklist/TODO.md`.
 - **XS. Submit the sitemap.** Add `https://mapchecklist.app/` in Google Search Console and Bing Webmaster Tools, and submit `https://mapchecklist.app/sitemap.xml` in each. A human does this, because it needs a sign-in and a DNS or file check.
 
 ### Launch day
 
-- **S. Website goes live.** On the morning of Tuesday, February 2, 2027 (US Pacific), once the App Store product page loads, swap every install link from TestFlight to the store. If the store page is late, wait. Plan: `docs/plans/website-goes-live.md`.
+- **S. Website goes live.** On the app's publish day (TBD), once the App Store product page loads, swap every install link from TestFlight to the store. If the store page is late, wait. Plan: `docs/plans/website-goes-live.md`.
 
 
 ### After launch ideas

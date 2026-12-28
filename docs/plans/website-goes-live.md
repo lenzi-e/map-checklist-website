@@ -8,7 +8,7 @@ The app launch morning is in `~/repos/map-checklist/docs/plans/app-store-launch.
 
 ### Wait for the store page
 
-The trigger is `https://apps.apple.com/app/id6821230244` loading the Map Checklist product page. The launch plan schedules that for the morning of February 2, 2027, US Pacific, after the approved build is released. If review slips, or the store is still catching up, wait. Public pages never name that date.
+The trigger is `https://apps.apple.com/app/id6821230244` loading the Map Checklist product page. That happens on the app's publish day, after the approved build is released. The date is TBD, and the page can take a few hours to load. If review slips, or the store is still catching up, wait. Public pages never name that date.
 
 ### One install path
 
