@@ -14,9 +14,9 @@ Recurring checks (links, agent docs, findability, privacy, accessibility, and ye
 
 ### Before launch
 
-These have to be done before the January 4 submission.
+These have to be done before the January 25 submission.
 
-- **XS. Match the new icon.** Before the January 4 submission, after the app gets its human-designed icon, replace the favicon, the touch icon, and the header icon to match. Waits on the app's human-created icon item: `~/repos/map-checklist/TODO.md`.
+- **XS. Match the new icon.** Before the January 25 submission, after the app gets its human-designed icon, replace the favicon, the touch icon, and the header icon to match. Waits on the app's human-created icon item: `~/repos/map-checklist/TODO.md`.
 - **XS. Submit the sitemap.** Add `https://mapchecklist.app/` in Google Search Console and Bing Webmaster Tools, and submit `https://mapchecklist.app/sitemap.xml` in each. A human does this, because it needs a sign-in and a DNS or file check.
 
 ### Launch day
