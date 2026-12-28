@@ -24,7 +24,7 @@ The file rules are on Make a list. Before changing fields, the example, notes, o
 
 ## Pages
 
-Before adding a page, a color, or a typeface, read `docs/agents/pages.md`.
+Before adding a page, a color, a typeface, or a rule in `styles.css`, read `docs/agents/pages.md`.
 
 ## Language and region
 

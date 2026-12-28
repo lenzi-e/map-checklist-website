@@ -54,3 +54,27 @@ Add a color by extending `styles.css`, matched to the app theme. Add a page by t
 Done when the new page uses this column, these tokens, and relative links, and the public pages still reach each other.
 
 The missing page is served at whatever address was not found, so its relative links would break on a nested path. `404.html` sets `<base href="/">` to keep the styles, images, and links working, because the site sits at the root of its domain.
+
+## CSS
+
+One hand-written stylesheet, `styles.css`, for every page. No preprocessor, no utility classes, no `<style>` block, and no `style` attribute.
+
+Rules sit in cascade layers, in this order. A later layer wins over an earlier one, however specific the selector.
+
+| Layer | Holds |
+| --- | --- |
+| `tokens` | Custom properties, light then dark |
+| `base` | Elements, with no class |
+| `layout` | The page frame: brand bar, header, column, footer, nav |
+| `components` | One block for each class |
+
+- **Every rule goes in a layer.** A rule outside them beats all of them.
+- **Style the element first.** Add a class only when one use differs from the rest. Name it in plain words for what it is (`facts`, `shots`), not how it looks. Remove a class's rules when its last use goes.
+- **Nest one level.** A component's parts, states, and narrow-screen rule go inside its block, after its own declarations. Start each nested selector with `&`. Older versions of Safari drop it without one.
+- **No ids and no `!important`** in a selector or a rule. The layers settle which rule wins.
+- **Tokens for color, space, radius, and shadow.** A color value appears only in `tokens`. The black in the `external` mark is a mask, not a color. A new color gets a light and a dark value. A size that belongs to one component, like a column width, can be a plain value there.
+- **Logical properties** for margin, padding, border, and position: `margin-block`, `padding-inline`, `inset-block-start` (`language-and-region.md`).
+- **One breakpoint, `36rem`,** where two columns become one. Prefer a layout that wraps on its own to a second breakpoint.
+- **The app's oldest iOS reads it.** The app runs on iOS 16.4 and later. Check a new CSS feature against that Safari before using it. `light-dark()` needs 17.5, so dark colors stay in their own `prefers-color-scheme` block. Nesting needs 16.5.
+
+Done when a new rule is in its layer, every class in the pages has a rule and every class in `styles.css` is used, and the pages look right in light and dark, at phone and desktop width.
