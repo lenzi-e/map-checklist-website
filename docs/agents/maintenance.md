@@ -2,7 +2,7 @@
 
 Recurring checks that keep the site, its accounts, and its docs current. They stay on the list. Nothing here gets checked off. This is the one place they live: `TODO.md` points here instead of repeating them.
 
-Staying in sync is not a check. A change in the app (voice, product words, the Privacy screen, the pin list file, the prompt, the New List steps, the icon, the screens) updates this site in the same change, by `voice.md`, `privacy.md`, `pin-list.md`, and `pages.md`. A change to public copy updates each `index.md`, `llms.txt`, `llms-full.txt`, and `sitemap.xml` in the same change, by `findability.md`. This file schedules what goes stale on its own.
+Staying in sync is not a check. A change in the app (voice, product words, the Privacy screen, the pin list file, the prompt, the icon, the screens) updates this site in the same change, by `voice.md`, `privacy.md`, `pin-list.md`, and `pages.md`. A change to public copy updates each `index.md`, `llms.txt`, `llms-full.txt`, and `sitemap.xml` in the same change, by `findability.md`. This file schedules what goes stale on its own.
 
 A check that finds work does that work in its own commit, then previews from the repo root with `python3 -m http.server` and walks the pages (`pages.md`). Work bigger than a check becomes a `TODO.md` item with a size. A check that finds nothing changes nothing. Wording a person reads, or a privacy claim, waits for the human's approval.
 
@@ -50,7 +50,7 @@ Done when the doc matches current practice and the search consoles show no unexp
 Compare the website part of `privacy.md` and the Privacy page with:
 
 - GitHub's privacy statement and GitHub Pages docs: what the host logs about a visit.
-- The site itself: no cookies, no script that runs, no form, no analytics, no account.
+- The site itself: no cookies, no script that runs except the prompt copy on Make a list (`pages.md`), no form, no analytics, no account.
 
 Done when each website claim on the page is still true.
 

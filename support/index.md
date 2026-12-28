@@ -2,20 +2,20 @@
 
 https://mapchecklist.app/support/
 
-Send a note, feedback, or a feature request for Map Checklist.
+Need help with Map Checklist, or have feedback? Send us a note.
 
 ## Send a note
 
-Something broke? Have feedback? Want a feature? Tell us.
+There's a human on the other end, so please be kind.
 
 For a problem, say what you tried and what happened. Add your iPhone or iPad model and iOS version.
 
-For an idea, say what you'd like to do.
+Include a place's name or address only if it helps explain the problem.
+
+Have an idea? Give us all the details, and tell us how you'd use it.
 
 [Email mapchecklistapp@gmail.com](mailto:mapchecklistapp@gmail.com?subject=Map%20Checklist%20note)
 
-Leave place names and addresses out. We don't need them.
+Thanks for helping us make Map Checklist better.
 
-Your mail app sends the note. This site does not receive it. We may not reply.
-
-Updated December 12, 2026.
+Updated December 27, 2026.

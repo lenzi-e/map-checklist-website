@@ -1,103 +1,83 @@
-# Privacy
+# Privacy policy
 
 https://mapchecklist.app/privacy/
 
-This page is about the Map Checklist app and this website.
+This policy explains what the Map Checklist app and this website do with your information.
 
-Map Checklist is a to-do list for places.
+- [The app](#the-app)
+- [This website](#this-website)
+
+Updated December 27, 2026.
 
 ## The app
 
-This part is what the app does with information.
+Map Checklist is a to-do list for places. Your places and lists stay on your device. We don't have a server that stores them, so we can't see them.
 
-### On this device
+The app has no accounts, ads, or analytics.
 
-Your places and lists stay on this device.
+### What the app saves
 
-Works without an account.
+The app saves these on your device:
 
-There is no sync.
+- Your lists and the places on them.
+- Each place's name, coordinates, and notes, whether it's to do or done, and whether it's hidden.
+- Your settings, such as appearance and which lists show on the map.
 
-A place has a name, coordinates, notes, a status, and whether it is hidden.
+The app doesn't sync. If you back up your device, the backup may include your places and lists. We can't see your backups.
 
-Appearance, and which lists you show on the map, stay on this device too.
+### Deleting your information
 
-Delete a place or a list in the app to erase it from this device.
-
-Deleting the app erases your places and lists.
+Delete a place or a list in the app to erase it from your device. Deleting the app erases all of your places and lists. A backup you made earlier may still have a copy.
 
 ### Location
 
-Location shows you on the map and how far each place is.
+If you allow it, the app uses your location to show you on the map and how far each place is. It does this only while you're using the app, and it doesn't save your location.
 
-The app asks while you are using it. That is the only use.
+The app doesn't send your location to anyone. But when you search, or choose a spot on the map for a place, the app sends that area or spot to look it up. If the map is centered on you, that can show where you are.
 
-Turn location off in the Settings app. The map still works.
+You can turn location off in the Settings app. The map still works.
 
 ### Maps and search
 
-The map uses the device's built-in maps. Map tiles stay with that map provider.
+On iPhone and iPad, the map and search come from Apple Maps. The app sends Apple Maps:
 
-While you type a name or address, Apple Maps may be asked for suggestions for the text so far, together with the map area on screen.
+- What you type in search, as you type, so it can suggest places.
+- The area of the map on your screen, so results are nearby.
+- The coordinates you search for or choose on the map for a place, so it can suggest a name.
 
-Choosing a suggestion asks Apple Maps once for that place.
+If Apple Maps finds nothing, the app may send your search or those coordinates to Geoapify, a search service that uses OpenStreetMap data. Geoapify also gets the map area for a search, your device's language, and your IP address. The app doesn't contact Geoapify while you type.
 
-Search asks Apple Maps for places near the map you are looking at.
-
-Before the map has an area, that search does not use your location.
-
-When the map is centered on you, that map area is a view of where you are.
-
-If Apple Maps finds nothing, and this copy of the app includes Geoapify search, the same search goes to Geoapify. Geoapify uses OpenStreetMap data.
-
-Geoapify is not asked while you type.
-
-Without a map area, that request asks Geoapify not to rank by country, so it does not place you by your IP address.
-
-Notes, pin lists, status, and saved places stay out of those requests. Your location is not sent on its own.
-
-Suggestions stay on screen while you are searching. The app does not store them.
-
-Go to on the Map uses that same search. It does not save a place.
+These requests don't include your notes, your lists, or which places you've done. The app doesn't save your searches.
 
 ### Directions
 
-Get directions opens one place in the maps app you choose: Apple Maps, Google Maps, or Waze.
+Get directions opens the maps app you choose. Apple Maps gets the place's name and coordinates. Google Maps and Waze get only the coordinates. The app doesn't send them your notes, your other places, or your location.
 
-Apple Maps is given the place name and coordinates. Google Maps and Waze are given the coordinates.
+### Sharing
 
-Notes, other places, and your location stay out of that open.
+When you share a list or a place, the app makes a file and you choose where to send it. The file has the list's name and each place's name, coordinates, notes, and whether it's hidden. It doesn't say which places you've done.
 
-### Share
+The app doesn't upload the file. The person you send it to has their own copy, so deleting yours doesn't delete theirs.
 
-Share sends one list you choose, or one place as its own list.
+### Other companies
 
-That file includes each place's notes and whether it is hidden. It leaves out to do or done.
+We don't sell your information. The companies named above handle what they receive under their own privacy policies:
 
-The app does not upload the file.
-
-Their copy stays on their device.
-
-### Who receives it
-
-Apple Maps, Geoapify, Google Maps, and Waze receive only what the sections above name, and only when you take that step.
-
-Their privacy policies cover what they do with it.
-
-The app does not sell this information.
+- [Apple](https://www.apple.com/legal/privacy/)
+- [Geoapify](https://www.geoapify.com/privacy-policy/)
+- [Google](https://policies.google.com/privacy)
+- [Waze](https://www.waze.com/legal/privacy)
 
 ## This website
 
-This part is what this website does with information.
+This part covers mapchecklist.app, the website you're reading now. It isn't connected to the app, so it can't see your places, lists, or location.
 
-This site does not ask for your places, lists, or location.
+The website has no accounts, forms, ads, or analytics, and it doesn't set cookies.
 
-It does not set cookies.
+GitHub Pages hosts the website. When you visit, GitHub logs your IP address for security. [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) explains how it handles that information.
 
-GitHub Pages hosts this site. [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) covers the host.
+## Questions and changes
 
-## Contact
+For questions about the app or the website, email [mapchecklistapp@gmail.com](mailto:mapchecklistapp@gmail.com). We'll see your email address and what you write.
 
-Questions: [mapchecklistapp@gmail.com](mailto:mapchecklistapp@gmail.com)
-
-Updated December 12, 2026.
+If this policy changes, we'll update this page and the date at the top.

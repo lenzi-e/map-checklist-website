@@ -2,18 +2,23 @@
 
 The privacy page is the public wording of what Map Checklist does with information: [Privacy](https://mapchecklist.app/privacy/). Sentences follow `voice.md`. The title and the description follow `findability.md`. The app repo (`map-checklist`, beside this one) owns the Privacy screen in `src/components/privacy-content.tsx`. Behavior lives in `docs/agents/privacy-and-security.md`. The app part stays in line with the Privacy screen. The screen states the short facts. This page carries the rest, from the list below. A change on the screen updates this page in the same breath.
 
-The page has two parts, in this order. The app, then this website. The opening lines name both, so a reader can tell which part they are in. The app part is an `h2`, and its sections are `h3`: On this device, Location, Maps and search, Directions, Share, and Who receives it. This website is its own `h2`. Contact stays a separate `h2`. The Privacy screen in the app states the short facts and links here. The page carries the rest.
+The page is one policy in two parts, in this order: The app, then This website. One page, because the app and App Store Connect link to this address. The line under the `h1` names both, then two links jump to the parts. Each part is an `h2` with a rule above it and says only what is true of that part, so a reader never has to work out which one a sentence is about. Say "the app" or "the website", never "it" across parts. The app part has `h3` sections: What the app saves, Deleting your information, Location, Maps and search, Directions, Sharing, and Other companies. Questions and changes is the last `h2` and covers both. Heading `id`s stay as they are when a heading's words change.
 
-The site is static. It does not receive a list, a place, or a location. It does not set cookies. The website part may say that this part is what this website does with information, that the site does not ask for places, lists, or location, that it does not set cookies, and that GitHub Pages hosts the site. Do not add analytics, a form, or an account.
+It reads like a good privacy policy, not a list of facts. Say who does what: "The app sends Apple Maps", "GitHub logs". Join related facts in a short paragraph, and use a list for things saved or sent. Do not explain how the page works. Say "your device", not "this device", because people read the page on a computer too. This page may say backup and sync, which other copy leaves out (`voice.md`).
+
+The site is static. It does not receive a list, a place, or a location. It does not set cookies. The website part may say that this part is what this website does with information, that the site does not ask for places, lists, or location, that it does not set cookies, that it has no accounts, forms, ads, or analytics, and that GitHub Pages hosts the site and GitHub logs a visitor's IP address for security. Do not add analytics, a form, or an account.
 
 ## Claims the page may make
 
 Only claims the app actually keeps. The Privacy screen's facts belong on this list. A new fact on that screen joins this list in the same change.
 
-- Places, lists, appearance, and which lists show on the map stay on the device. There is no account and no sync. Delete a place or a list in the app to erase it from this device. Deleting the app erases places and lists.
+- Places, lists, appearance, and which lists show on the map stay on the device. There is no account and no sync. Delete a place or a list in the app to erase it from this device. Deleting the app erases places and lists. A device backup the person makes may hold a copy, which we cannot see.
+- The app has no accounts, ads, or analytics, and no server that stores places or lists.
 - Location is while the app is in use, to show the person on the map and how far each place is. Turn location off in the Settings app. The map still works.
 - Map tiles stay with the map provider.
-- A search the person starts may ask Apple Maps, including suggestions while typing, and Go to on the Map, with the map area. Go to does not save a place. When the map is centered on the person, that map area is a view of where they are. Geoapify runs only when Apple finds nothing and that copy of the app includes Geoapify search. Geoapify is not asked while typing. Notes, pin lists, status, and saved places stay out of the request. The location fix is not its own field. Without a map area, Geoapify is asked not to rank by country.
+- A search the person starts may ask Apple Maps, including suggestions while typing, and Go to on the Map, with the map area. Go to does not save a place. When the map is centered on the person, that map area is a view of where they are. Geoapify runs only when Apple finds nothing and that copy of the app includes Geoapify search. Geoapify is not asked while typing. Notes, pin lists, status, and saved places stay out of the request. The location fix is not its own field. Without a map area, Geoapify is asked not to rank by country. The page leaves that detail out.
+- A coordinate the person searches for, or a spot they choose on the map for a place, goes to Apple Maps to suggest a name, then to Geoapify on the same terms as a search.
+- A Geoapify request also carries the device's two-letter language and, like any request, the IP address.
 - Get directions opens one place in Apple Maps, Google Maps, or Waze. Apple Maps gets the name and coordinates. Google Maps and Waze get the coordinates.
 - Share hands one list, or one place as its own list, to the share sheet. The file includes each place's notes and whether it is hidden. It leaves out to do or done. The app does not upload the file. The other person's copy stays on their device.
 - Apple Maps, Geoapify, Google Maps, and Waze receive only what those sections name, and only when the person takes that step. Their privacy policies cover what they do with it. The app does not sell this information. The page does not claim those parties keep data the way the app does.
@@ -22,4 +27,4 @@ Invent no guarantee the product does not keep. A wider location use, a new searc
 
 The contact address on the page is the app-only address, `mapchecklistapp@gmail.com`. Support shows the same one. Change it only when the human names a new address.
 
-Done when the page still names the app and the website as separate parts, the app part is still in line with the Privacy screen and the list above, and the website part still names GitHub Pages as the host.
+Done when a person can tell which part they are in from any sentence, the page still names the app and the website as separate parts, the app part is still in line with the Privacy screen and the list above, and the website part still names GitHub Pages as the host.

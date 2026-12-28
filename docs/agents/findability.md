@@ -14,9 +14,9 @@ Wording follows `voice.md`. A title, a description, and a heading use those prod
 - Open Graph: `og:site_name` Map Checklist, `og:type` website, `og:title`, `og:description`, `og:url` equal to the canonical, `og:locale` en_US. `og:image` is `https://mapchecklist.app/images/map.jpg`. `og:image:alt` is the map caption on the home page. `og:image:type` is `image/jpeg`. `og:image:width` is 800. `og:image:height` is 1739.
 - A Twitter card `summary` with that same title and description.
 - `link rel="alternate"` with `type="text/markdown"` to that page's `index.md`, as a relative link. `link rel="describedby"` to `llms.txt`, as a relative link. GitHub Pages does not set a `Link` header, so these elements are how a client finds the files.
-- JSON-LD in `script type="application/ld+json"`. It repeats visible facts. It invents no price, rating, review, or person name. This is the only script on the site. It does not run.
+- JSON-LD in `script type="application/ld+json"`. It repeats visible facts. It invents no price, rating, review, or person name. It does not run. The one script that runs is in `pages.md`.
 - The same header and footer as the other pages, with `aria-current` on the page you are on.
-- Visible breadcrumb on Make a list. The JSON-LD `BreadcrumbList` matches those links.
+- No breadcrumb on any page, and no `BreadcrumbList` in the JSON-LD. The site is one level deep, and the header links home.
 
 Links between pages stay relative, so a page reads the same from a local preview and from the domain. The missing page is the exception: it sets `<base href="/">`.
 

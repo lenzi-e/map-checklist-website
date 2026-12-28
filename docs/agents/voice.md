@@ -23,7 +23,7 @@ Someone out exploring. They might be:
 - New to a town, finding their coffee shop, park, and grocery store.
 - Re-exploring their own town: the trail they never walked, the restaurant everyone mentions.
 
-Page copy, examples, list names, notes, alt text, the missing page, and ideas for the site start from one of these people. Lists sound like theirs ("Lisbon in 3 days", "New neighborhood", "Saturday hikes near home"), and notes sound like a tip from a friend ("Go at sunset.", "Cash only."). Leave out errands, work, and generic data ("Place 1", "Test list"). Vary the towns and cities around the world, not only one country. The prompt and the list name example under Write the file are the exception: they use the app's ideas, which are places in the US for now.
+Page copy, examples, list names, notes, alt text, the missing page, and ideas for the site start from one of these people. Lists sound like theirs ("Lisbon in 3 days", "New neighborhood", "Saturday hikes near home"), and notes sound like a tip from a friend ("Go at sunset.", "Cash only."). Leave out errands, work, and generic data ("Place 1", "Test list"). Vary the towns and cities around the world, not only one country. The prompt and the list name example under For an AI chat are the exception: they use the app's ideas, which are places in the US for now.
 
 The example file, the prompt, and the four screens come from the app. A change to them starts there.
 
@@ -46,7 +46,7 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | place | One place on one pin list: a name, coordinates, notes, to do or done, and whether it is hidden |
 | to do, done | Status in the app. The pin list file does not hold it. Every place starts as to do. |
 | hidden | Off the map. Not a status, and not notes. |
-| notes | The sentences on Make a list. A short reminder for the visit, shown on the place and on the pin list. Not a description, a history, an address, or the list name again. |
+| notes | The sentences on Make a list. A short reminder for the visit, shown on the place and on the pin list. From an AI chat, it says why this place is worth the visit. Not an address, or the list name again. |
 | side menu | Where the lists are. The control is Open side menu. |
 | New List | Adds a pin list you name |
 | Add Place | On a pin list, opens New Place for that list |
@@ -97,10 +97,10 @@ Anything wider, including maps, search, and directions, is only on the privacy p
 | Moment | Write |
 | --- | --- |
 | Home | Headline, short why, one beta link, the action lines, four screens of the app (the map, a place, a pin list, the side menu), the three device facts, a second beta link, then Make a list. Home may name Get directions. It does not name Apple Maps, Google Maps, Waze, or search. |
-| Make a list | A reference page, read first by a model and second by a person making a list. The file rules come first, to the point: the file facts, Write the file, one example, fields, notes, and the lines the app shows when it refuses a file. A person may write the file by hand, often someone who codes, so the page reads as a reference for them too. One light line under the lede offers the AI chat steps and never pushes a chat. Make a list with an AI chat comes last, written to you and short enough to read at a glance: four steps, the prompt folded under See the prompt, and one line per snag under Stuck?. Then one closing beta link. |
+| Make a list | Read by a model sent there by the prompt and by a person making a list, often someone who codes. Three parts, in order. Sentences to read first: one light line that copies the prompt for an AI chat and never pushes a chat, Open the file, Notes, and one example. Then the reference: File, Fields, Not in the file, and For an AI chat, the only section written to a model. Notes is one short line for a person. The detailed rules for notes are under For an AI chat. Help at the end: the lines the app shows when it refuses a file, then Stuck?, one line per snag. Then one closing beta link. |
 | Missing page | "This page is missing." |
 | Refused file | The app's own sentence, quoted. |
-| Privacy | Verifiable fact. Short claims. The page names the app and the website as separate parts. |
+| Privacy | Verifiable fact, in plain sentences that read like a person wrote them. The app and the website are separate parts (`privacy.md`). |
 
 ## Done
 

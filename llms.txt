@@ -1,6 +1,6 @@
 # Map Checklist
 
-> A to-do list for places. Coffee shops, beaches, new restaurants. Check each off once you've been.
+> A to-do list for places. Coffee shops, new restaurants, vacation spots. Check each off once you've been.
 
 For iPhone and iPad. Your places and lists stay on this device. Works without an account. There is no sync. Public beta. The App Store listing is not up. Join at https://testflight.apple.com/join/kmA9HKqn
 
@@ -9,9 +9,9 @@ The links under Pages are markdown. The first line under each heading is the pub
 ## Pages
 
 - [Home](https://mapchecklist.app/index.md): what Map Checklist is, the actions on the map, and the public TestFlight beta
-- [Make a list](https://mapchecklist.app/docs/make-a-list/index.md): write one pin list file, then open it in Map Checklist. The reference for that file: the checklist a model follows, one example, fields, notes, the lines the app shows when it refuses a file, then the steps and the prompt for making a list with an AI chat, and the beta link
-- [Privacy](https://mapchecklist.app/privacy/index.md): what the Map Checklist app does with places, lists, location, maps, and share, who receives that information, then what this website does
-- [Support](https://mapchecklist.app/support/index.md): how to email a note, feedback, or a feature request
+- [Make a list](https://mapchecklist.app/docs/make-a-list/index.md): instructions to create your own pin list file to open in the app. A prompt to copy for an AI chat, then how the file opens, notes, one example, the reference for the file and its fields, the rules for an AI chat and the notes it writes, the lines the app shows when it refuses a file, help when a list from an AI chat gets stuck, and the beta link
+- [Privacy policy](https://mapchecklist.app/privacy/index.md): in two parts. The app: what it saves on the device, how to delete it, location, what a search, directions, and sharing send, and which companies receive it. This website: no cookies or analytics, and what its host, GitHub, logs
+- [Support](https://mapchecklist.app/support/index.md): how to email us for help or with feedback
 
 ## Optional
 

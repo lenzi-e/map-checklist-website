@@ -2,20 +2,20 @@
 
 https://mapchecklist.app/
 
-Coffee shops, beaches, new restaurants. Check each off once you've been.
+Coffee shops, new restaurants, vacation spots. Check each off once you've been.
 
 Join the beta. A public beta for iPhone and iPad. Opens TestFlight.
 
-See your places on the map, and check each off once you've been.
+See your places on the map, and check each off once you've been. Take notes along the way to remember your favorite places.
 
 ## On the map
 
-- Your places sit on the map.
+- All the places you want to see, on one map.
 - Mark a place to do or done, and see how much of the pin list is done.
-- A note is a short reminder for the visit.
-- Get directions for one place.
-- Share one list, or one place as its own list.
-- Pick lists to start, or add your own with New List and Add Place.
+- Add a note about the place to remember what you liked about it.
+- Get directions to your saved places.
+- Share your favorite curated list with your friends.
+- Pick lists to start, or add your own.
 
 The map, with beaches, a walk, and coffee.
 
@@ -33,7 +33,7 @@ There is no sync.
 
 Join the beta.
 
-A chat can write the file, and you open it in the app. [Make a list](https://mapchecklist.app/docs/make-a-list/index.md)
+Have your own places in mind? [Make a list](https://mapchecklist.app/docs/make-a-list/index.md), then import it into the app.
 
 [Privacy](https://mapchecklist.app/privacy/index.md)
 
