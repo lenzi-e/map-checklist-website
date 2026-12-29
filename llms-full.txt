@@ -161,7 +161,7 @@ https://mapchecklist.app/privacy/
 This policy explains what the Map Checklist app and this website do with your information.
 - The app
 - This website
-Updated December 27, 2026.
+Updated December 29, 2026.
 
 The app
 Map Checklist is a to-do list for places. Your places and lists stay on your device. We don't have a server that stores them, so we can't see them.
@@ -184,7 +184,7 @@ You can turn location off in the Settings app. The map still works.
 
 Maps and search
 On iPhone and iPad, the map comes from Apple Maps. Search comes from Geoapify, a service that uses OpenStreetMap data. The first time you search, the app asks before it sends Geoapify anything. You can change your answer at any time in the app's Settings, under Place search.
-When you search, the app sends Geoapify your search and the area of the map on your screen. When you search for coordinates or choose a spot on the map for a place, it sends those coordinates to suggest a name. Geoapify also gets your device's language and your IP address. It says it keeps this for up to 24 hours. The app doesn't contact Geoapify while you type.
+When you search, the app sends Geoapify your search and the area of the map on your screen. When you search for coordinates or choose a spot on the map for a place, it sends those coordinates to suggest a name. Geoapify also gets your device's language and your IP address. It says it generally keeps this for no more than 24 hours. The app doesn't contact Geoapify while you type.
 These requests don't include your notes, your lists, or which places you've done. The app doesn't save your searches.
 With Place search off, the app sends Geoapify nothing. You can still find your own places and search for coordinates.
 
@@ -192,7 +192,7 @@ Directions
 Get directions opens the maps app you choose. Apple Maps gets the place's name and coordinates. Google Maps and Waze get only the coordinates. The app doesn't send them your notes, your other places, or your location.
 
 Sharing
-When you share a list or a place, the app makes a file and you choose where to send it. The file has the list's name and each place's name, coordinates, notes, and whether it's hidden. It doesn't say which places you've done.
+When you share a list or a place, the app makes a file and you choose where to send it. The file has the list's name and each place's name, coordinates, notes, and whether it's hidden. Every file also has the same line crediting OpenStreetMap and Geoapify. It doesn't say which places you've done.
 The app doesn't upload the file. The person you send it to has their own copy, so deleting yours doesn't delete theirs.
 
 Other companies

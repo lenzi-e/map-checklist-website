@@ -41,7 +41,7 @@ You can turn location off in the Settings app. The map still works.
 
 On iPhone and iPad, the map comes from Apple Maps. Search comes from Geoapify, a service that uses OpenStreetMap data. The first time you search, the app asks before it sends Geoapify anything. You can change your answer at any time in the app's Settings, under Place search.
 
-When you search, the app sends Geoapify your search and the area of the map on your screen. When you search for coordinates or choose a spot on the map for a place, it sends those coordinates to suggest a name. Geoapify also gets your device's language and your IP address. It says it keeps this for up to 24 hours. The app doesn't contact Geoapify while you type.
+When you search, the app sends Geoapify your search and the area of the map on your screen. When you search for coordinates or choose a spot on the map for a place, it sends those coordinates to suggest a name. Geoapify also gets your device's language and your IP address. It says it generally keeps this for no more than 24 hours. The app doesn't contact Geoapify while you type.
 
 These requests don't include your notes, your lists, or which places you've done. The app doesn't save your searches.
 
@@ -53,7 +53,7 @@ Get directions opens the maps app you choose. Apple Maps gets the place's name a
 
 ### Sharing
 
-When you share a list or a place, the app makes a file and you choose where to send it. The file has the list's name and each place's name, coordinates, notes, and whether it's hidden. It doesn't say which places you've done.
+When you share a list or a place, the app makes a file and you choose where to send it. The file has the list's name and each place's name, coordinates, notes, and whether it's hidden. Every file also has the same line crediting OpenStreetMap and Geoapify. It doesn't say which places you've done.
 
 The app doesn't upload the file. The person you send it to has their own copy, so deleting yours doesn't delete theirs.
 
