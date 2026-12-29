@@ -4,6 +4,8 @@ Work still to build. A design that spans the app lives in the app repo.
 
 ## Bugs or pain points
 
+- 
+
 ## Check now and then
 
 Recurring checks live in one place: `docs/agents/maintenance.md`.
@@ -17,7 +19,6 @@ Mark each item with a t-shirt size for effort and size of change: XS, S, M, L, o
 Work to do now, or as soon as the app change it names is done. It does not wait for launch. An item marked _Launch blocker_ has to be done before the app is submitted to the App Store.
 
 - **XS. Submit the sitemap.** _Launch blocker._ Add `https://mapchecklist.app/` in Google Search Console and Bing Webmaster Tools, and submit `https://mapchecklist.app/sitemap.xml` in each. A human does this, because it needs a sign-in and a DNS or file check.
-- **XS. Line up Privacy with the open map search release.** _Launch blocker._ Privacy and the `credits` field on Make a list describe the app's latest changes, which are not in a release yet. The human chose that on December 29, 2026, for now. When the release reaches people, TestFlight testers included, check both pages against that build. If the wording changes, update the date on the privacy page (`privacy/index.html`, `privacy/index.md`), in `llms-full.txt`, and in `sitemap.xml`.
 
 ### Before Launch
 
