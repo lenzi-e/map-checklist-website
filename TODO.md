@@ -16,8 +16,8 @@ These have to be done before the app is submitted for review, 8 days before it p
 
 - **XS. Match the new icon.** Before the app is submitted for review, and after it gets its human-designed icon, replace the favicon, the touch icon, and the header icon to match. Waits on the app's human-created icon item: `~/repos/map-checklist/TODO.md`.
 - **XS. Submit the sitemap.** Add `https://mapchecklist.app/` in Google Search Console and Bing Webmaster Tools, and submit `https://mapchecklist.app/sitemap.xml` in each. A human does this, because it needs a sign-in and a DNS or file check.
+- **XS. Publish Privacy and Make a list for open map search.** The change is committed and not pushed, because it describes an app release that is not out yet. Push it when that release reaches people, and set that day as the date on the privacy page (`privacy/index.html`, `privacy/index.md`) and in `sitemap.xml`. Until then, a push of anything else sends it too.
 - **S. Replace the app screens.** The home page's map, place, pin list, and side menu screens show an older app. The side menu one names a starter list the app is dropping, and the map one is also the link preview. Replace all four from the new store screenshots, and update their alt text when what they show changes. Waits on the app's starter lists and store screenshots items: `~/repos/map-checklist/TODO.md`.
-- **S. Update Privacy for open map search.** The app is moving search from Apple Maps to Geoapify, so the Maps and search part of the page has to say who gets what, including while typing if the app keeps suggestions. Publish it with the app release that makes the change. The human approves the wording. Rules: `docs/agents/privacy.md`, whose list of claims changes too. Waits on the app's Search the open map item: `~/repos/map-checklist/TODO.md`.
 
 ### Launch day
 

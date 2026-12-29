@@ -7,7 +7,7 @@ This policy explains what the Map Checklist app and this website do with your in
 - [The app](#the-app)
 - [This website](#this-website)
 
-Updated December 27, 2026.
+Updated December 29, 2026.
 
 ## The app
 
@@ -39,15 +39,13 @@ You can turn location off in the Settings app. The map still works.
 
 ### Maps and search
 
-On iPhone and iPad, the map and search come from Apple Maps. The app sends Apple Maps:
+On iPhone and iPad, the map comes from Apple Maps. Search comes from Geoapify, a service that uses OpenStreetMap data. The first time you search, the app asks before it sends Geoapify anything. You can change your answer at any time in the app's Settings, under Place search.
 
-- What you type in search, as you type, so it can suggest places.
-- The area of the map on your screen, so results are nearby.
-- The coordinates you search for or choose on the map for a place, so it can suggest a name.
-
-If Apple Maps finds nothing, the app may send your search or those coordinates to Geoapify, a search service that uses OpenStreetMap data. Geoapify also gets the map area for a search, your device's language, and your IP address. The app doesn't contact Geoapify while you type.
+When you search, the app sends Geoapify your search and the area of the map on your screen. When you search for coordinates or choose a spot on the map for a place, it sends those coordinates to suggest a name. Geoapify also gets your device's language and your IP address. It says it keeps this for up to 24 hours. The app doesn't contact Geoapify while you type.
 
 These requests don't include your notes, your lists, or which places you've done. The app doesn't save your searches.
+
+With Place search off, the app sends Geoapify nothing. You can still find your own places and search for coordinates.
 
 ### Directions
 

@@ -7,7 +7,7 @@ The app repo owns the behavior in `docs/pin-list-file.md` and `src/data/pin-list
 Keep these identical:
 
 - The example on Make a list and `pin-list/coastal-walks.pinlist`.
-- Field rules: format `map-checklist-pin-list`, version `1`, extension `.pinlist`, MIME type `application/vnd.map-checklist.pin-list+json`, UTI `com.erickson.map-checklist.pin-list`, name, place, and size limits, and hidden. The file does not hold status. Every place starts as to do. A status in the file is ignored.
+- Field rules: format `map-checklist-pin-list`, version `1`, extension `.pinlist`, MIME type `application/vnd.map-checklist.pin-list+json`, UTI `com.erickson.map-checklist.pin-list`, name, credits, place, and size limits, and hidden. Credits is a line the app writes and never reads. The file does not hold status. Every place starts as to do. A status in the file is ignored.
 - The sentences the app shows when it refuses a file. Those sentences are quoted, not paraphrased.
 - The prompt Copy this prompt copies on Make a list and the text Copy Prompt copies in the app (`src/data/pin-list-prompt.ts`), word for word. The prompt links this page for the file rules and does not repeat them, so the rules change here only. Change the prompt in the app first, then paste its text here. A model follows the whole page from that link, so the page carries every rule the prompt leaves out. A rule only a chat needs, such as how to name the list or choose coordinates, goes under For an AI chat. The prompt names that section, so its heading stays, and a new heading changes the prompt too. More help under Copy Prompt in the app opens `#stuck`. Older builds open `#ai-chat`, on the line that copies the prompt. Both `id`s stay.
 

@@ -73,6 +73,7 @@ Notes are a short reminder for the visit, like "Go early. The small lot fills up
 | `format` | string | yes | The string `map-checklist-pin-list`. |
 | `version` | number | yes | The number `1`. A higher number is refused so an older app does not drop fields it does not know. |
 | `name` | string | yes | Text. Trimmed. Empty is refused. At most 200 characters. |
+| `credits` | string | no | Where places came from. The app writes this line when it shares a list, and ignores it when it opens one. |
 | `places` | array | yes | It may be empty. At most 2000 places. |
 | `places[].name` | string | yes | Text. Trimmed. Empty is refused. At most 200 characters. |
 | `places[].latitude` | number | yes | From -90 to 90, not a string. |
