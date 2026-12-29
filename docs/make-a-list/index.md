@@ -83,7 +83,7 @@ Notes are a short reminder for the visit, like "Go early. The small lot fills up
 
 ## Not in the file
 
-Every place starts as to do. The file can't mark a place done.
+Every place starts as to do. The file can't mark a place done. When a file adds two or more places, the app asks which ones you've already been to.
 
 The app picks the list color, and where the list goes among your other lists.
 

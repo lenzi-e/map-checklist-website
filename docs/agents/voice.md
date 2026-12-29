@@ -32,7 +32,7 @@ The example file, the prompt, and the four screens come from the app. A change t
 - Everyday words and contractions. Lead with the point. One idea per line when you can.
 - Address the person as you. Use we for the product team. The app is not "I". For a generic third person, prefer they, or name the role.
 - Active voice. Buttons name the action and take no period.
-- Sentence-style capitalization. Match titles already on screen: Map, Settings, Appearance, Privacy, New List, Add Place, New Place, Add List, Share, Duplicate, Done, Save, Cancel, Let's go.
+- Sentence-style capitalization for the site's own headings, buttons, and links. Write an app label the way the app shows it today: Map, Settings, Appearance, Privacy, New List, Add Place, New Place, Add List, Share, Duplicate, Done, Save, Cancel, Let's go. The app is moving its titles, buttons, and rows to Title Case ("Get Directions", "Let's Go"). The site follows once the app shows them (`TODO.md`).
 - No dashes as punctuation: no em dash, en dash, or hyphen between words or clauses. A hyphen inside a word stays (to-do, built-in). A period, a comma, or a colon can join a thought. A real name keeps its own punctuation.
 
 ## Product words
@@ -49,13 +49,14 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | notes | The sentences on Make a list. A short reminder for the visit, shown on the place and on the pin list. From an AI chat, it says why this place is worth the visit. Not an address, or the list name again. |
 | side menu | Where the lists are. The control is Open side menu. |
 | New List | Adds a pin list you name |
-| Add Place | On a pin list, opens New Place for that list |
+| Add Place | On a pin list, opens Search on the Map to find places for that list |
 | New Place | Adds a place. From the map, you choose a list. |
 | Add List | Opens a pin list file as a new list, or adds its places to a list you already have |
 | Copy Prompt | On New List and New Place, under Ask an AI chat. Copies the prompt for an AI chat. |
 | Share | Sends one list you choose, or one place as its own list |
 | Duplicate | Copies one pin list, including notes, status, and hidden |
 | Get directions | Opens one place in Apple Maps, Google Maps, or Waze |
+| Place search | The switch in the app's Settings that lets a search go to Geoapify. Only the privacy page names it. |
 | lists to start | The first screen: "Pick one or more lists to start." Then "Let's go". |
 
 The first screen of the app says "A to-do list for places", then "Coffee shops, new restaurants, vacation spots. Check each off once you've been."
