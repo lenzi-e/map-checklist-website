@@ -49,7 +49,7 @@ With Place search off, the app sends Geoapify nothing. You can still find your o
 
 ### Directions
 
-Get directions opens the maps app you choose. Apple Maps gets the place's name and coordinates. Google Maps and Waze get only the coordinates. The app doesn't send them your notes, your other places, or your location.
+Get Directions opens the maps app you choose. Apple Maps gets the place's name and coordinates. Google Maps and Waze get only the coordinates. The app doesn't send them your notes, your other places, or your location.
 
 ### Sharing
 

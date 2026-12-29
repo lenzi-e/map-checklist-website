@@ -18,7 +18,6 @@ Work to do now, or as soon as the app change it names is done. It does not wait 
 
 - **XS. Submit the sitemap.** _Launch blocker._ Add `https://mapchecklist.app/` in Google Search Console and Bing Webmaster Tools, and submit `https://mapchecklist.app/sitemap.xml` in each. A human does this, because it needs a sign-in and a DNS or file check.
 - **XS. Line up Privacy with the open map search release.** _Launch blocker._ Privacy and the `credits` field on Make a list describe the app's latest changes, which are not in a release yet. The human chose that on December 29, 2026, for now. When the release reaches people, TestFlight testers included, check both pages against that build. If the wording changes, update the date on the privacy page (`privacy/index.html`, `privacy/index.md`), in `llms-full.txt`, and in `sitemap.xml`.
-- **XS. Match the app's Title Case labels.** The app is moving its titles, buttons, and rows to Title Case. When it shows them, change "Change location" to "Change Location" on Make a list, and "Get directions" to "Get Directions" on Privacy where it names the button. Update each `index.md`, `llms-full.txt`, `sitemap.xml`, and the labels in `docs/agents/voice.md` and `docs/agents/privacy.md` in the same change. "Place search" is a switch, so it stays. "Get directions to your saved places." on the home page is a sentence, so it stays. Waits on the app's Make the words match item: `~/repos/map-checklist/TODO.md`.
 
 ### Before Launch
 

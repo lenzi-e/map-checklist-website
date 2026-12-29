@@ -149,7 +149,7 @@ Stuck?
 - Got text, not a file? Reply: Please send that as a .pinlist file.
 - No Map Checklist in Share? Tap More, or save it to Files and open it there.
 - The app refused it? Tell the chat what the app said.
-- A spot looks wrong? Tap the place on the pin list, then Change location.
+- A spot looks wrong? Tap the place on the pin list, then Change Location.
 - On a computer? AirDrop the file to your iPhone or iPad.
 
 Join the beta.
@@ -189,7 +189,7 @@ These requests don't include your notes, your lists, or which places you've done
 With Place search off, the app sends Geoapify nothing. You can still find your own places and search for coordinates.
 
 Directions
-Get directions opens the maps app you choose. Apple Maps gets the place's name and coordinates. Google Maps and Waze get only the coordinates. The app doesn't send them your notes, your other places, or your location.
+Get Directions opens the maps app you choose. Apple Maps gets the place's name and coordinates. Google Maps and Waze get only the coordinates. The app doesn't send them your notes, your other places, or your location.
 
 Sharing
 When you share a list or a place, the app makes a file and you choose where to send it. The file has the list's name and each place's name, coordinates, notes, and whether it's hidden. Every file also has the same line crediting OpenStreetMap and Geoapify. It doesn't say which places you've done.

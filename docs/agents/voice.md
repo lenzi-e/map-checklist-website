@@ -32,7 +32,7 @@ The example file, the prompt, and the four screens come from the app. A change t
 - Everyday words and contractions. Lead with the point. One idea per line when you can.
 - Address the person as you. Use we for the product team. The app is not "I". For a generic third person, prefer they, or name the role.
 - Active voice. Buttons name the action and take no period.
-- Sentence-style capitalization for the site's own headings, buttons, and links. Write an app label the way the app shows it today: Map, Settings, Appearance, Privacy, New List, Add Place, New Place, Add List, Share, Duplicate, Done, Save, Cancel, Let's go. The app is moving its titles, buttons, and rows to Title Case ("Get Directions", "Let's Go"). The site follows once the app shows them (`TODO.md`).
+- Sentence-style capitalization for the site's own headings, buttons, and links. Write an app label the way the app shows it today: Map, Settings, Appearance, Privacy, New List, Add Place, New Place, Add List, Share, Duplicate, Done, Save, Cancel, Get Directions, Change Location, Let's go. The app is moving its titles, buttons, and rows to Title Case. Get Directions and Change Location are already written that way here, ahead of the app. "Let's go" becomes "Let's Go" when the app shows it.
 - No dashes as punctuation: no em dash, en dash, or hyphen between words or clauses. A hyphen inside a word stays (to-do, built-in). A period, a comma, or a colon can join a thought. A real name keeps its own punctuation.
 
 ## Product words
@@ -55,7 +55,7 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | Copy Prompt | On New List and New Place, under Ask an AI chat. Copies the prompt for an AI chat. |
 | Share | Sends one list you choose, or one place as its own list |
 | Duplicate | Copies one pin list, including notes, status, and hidden |
-| Get directions | Opens one place in Apple Maps, Google Maps, or Waze |
+| Get Directions | Opens one place in Apple Maps, Google Maps, or Waze |
 | Place search | The switch in the app's Settings that lets a search go to Geoapify. Only the privacy page names it. |
 | lists to start | The first screen: "Pick one or more lists to start." Then "Let's go". |
 
@@ -97,7 +97,7 @@ Anything wider, including maps, search, and directions, is only on the privacy p
 
 | Moment | Write |
 | --- | --- |
-| Home | Headline, short why, one beta link, the action lines, four screens of the app (the map, a place, a pin list, the side menu), the three device facts, a second beta link, then Make a list. Home may name Get directions. It does not name Apple Maps, Google Maps, Waze, or search. |
+| Home | Headline, short why, one beta link, the action lines, four screens of the app (the map, a place, a pin list, the side menu), the three device facts, a second beta link, then Make a list. Home may name Get Directions. It does not name Apple Maps, Google Maps, Waze, or search. |
 | Make a list | Read by a model sent there by the prompt and by a person making a list, often someone who codes. Three parts, in order. Sentences to read first: one light line that copies the prompt for an AI chat and never pushes a chat, Open the file, Notes, and one example. Then the reference: File, Fields, Not in the file, and For an AI chat, the only section written to a model. Notes is one short line for a person. The detailed rules for notes are under For an AI chat. Help at the end: the lines the app shows when it refuses a file, then Stuck?, one line per snag. Then one closing beta link. |
 | Missing page | "This page is missing." |
 | Refused file | The app's own sentence, quoted. |

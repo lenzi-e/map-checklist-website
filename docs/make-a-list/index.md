@@ -127,7 +127,7 @@ One problem refuses the whole file, and nothing from it is saved.
 - **Got text, not a file?** Reply: Please send that as a .pinlist file.
 - **No Map Checklist in Share?** Tap More, or save it to Files and open it there.
 - **The app refused it?** Tell the chat what the app said.
-- **A spot looks wrong?** Tap the place on the pin list, then Change location.
+- **A spot looks wrong?** Tap the place on the pin list, then Change Location.
 - **On a computer?** AirDrop the file to your iPhone or iPad.
 
 Join the beta.
