@@ -28,7 +28,7 @@ Before adding a page, a color, a typeface, or a rule in `styles.css`, read `docs
 
 ## Language and region
 
-Copy is US English and the site is not translated yet. Pages stay plain, whole-sentence English, with logical CSS, so another language can come later. Before adding copy, a rule in `styles.css`, or a language: `docs/agents/language-and-region.md`.
+Copy is US English and the site is not translated yet. Before adding a rule in `styles.css` or a language, read `docs/agents/language-and-region.md`. The rules for copy are in `docs/agents/voice.md`.
 
 ## Maintenance
 

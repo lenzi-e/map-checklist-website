@@ -2,21 +2,17 @@
 
 The visible sentences of the public pages. The HTML wins if a line here drifts.
 
-Download: https://testflight.apple.com/join/kmA9HKqn
-
-## Home
+## A to-do list for places
 
 https://mapchecklist.app/
 
-A to-do list for places.
-
 Coffee shops, new restaurants, vacation spots. Check each off once you've been.
 
-Join the beta. A public beta for iPhone and iPad. Opens TestFlight.
+[Join the beta](https://testflight.apple.com/join/kmA9HKqn). A public beta for iPhone and iPad. Opens TestFlight.
 
 See your places on the map, and check each off once you've been. Take notes along the way to remember your favorite places.
 
-On the map:
+### On the map
 
 - All the places you want to see, on one map.
 - Mark a place to do or done, and see how much of the pin list is done.
@@ -26,19 +22,26 @@ On the map:
 - Pick lists to start, or add your own.
 
 The map, with beaches, a walk, and coffee.
+
 A beach marked done, with a note.
+
 A pin list, and how much of it is done.
+
 The side menu, with lists and how much of each is done.
 
 Your places and lists stay on this device.
+
 Works without an account.
+
 There is no sync.
 
-Join the beta.
+[Join the beta](https://testflight.apple.com/join/kmA9HKqn)
 
-Have your own places in mind? Make a list, then import it into the app: https://mapchecklist.app/docs/make-a-list/
-Privacy: https://mapchecklist.app/privacy/
-Support: https://mapchecklist.app/support/
+Have your own places in mind? [Make a list](https://mapchecklist.app/docs/make-a-list/index.md), then import it into the app.
+
+[Privacy](https://mapchecklist.app/privacy/index.md)
+
+[Support](https://mapchecklist.app/support/index.md)
 
 ## Make a list
 
@@ -58,14 +61,21 @@ Then use the places I name, or pick them yourself. Ask me something else only if
 Make the file by the rules at https://mapchecklist.app/docs/make-a-list/ and send it to me as a .pinlist file. Follow the rules under For an AI chat on that page too. If you can't open the page, tell me instead of guessing. When I open the file, the app lets me keep it as a new list or add its places to a list I already have, so don't ask me which.
 ```
 
+### Open the file
+
 Open the file in Map Checklist. Add List keeps it as a new list, or adds its places to a list you already have. Editing the file and opening it again makes another new list.
 
 The app does not upload the file. The list stays on the device that opens it.
 
+### Notes
+
 Notes are a short reminder for the visit, like "Go early. The small lot fills up by 9."
 
-Example: https://mapchecklist.app/pin-list/coastal-walks.pinlist
+### Example
 
+[Coastal walks.pinlist](https://mapchecklist.app/pin-list/coastal-walks.pinlist)
+
+```json
 {
   "format": "map-checklist-pin-list",
   "version": 1,
@@ -87,128 +97,166 @@ Example: https://mapchecklist.app/pin-list/coastal-walks.pinlist
     }
   ]
 }
+```
 
-File:
+### File
 
-- format: map-checklist-pin-list
-- version: 1
-- Encoding: UTF-8 JSON. A text editor can open it.
-- Size: At most 2 MiB
-- Extension: .pinlist
-- MIME type: application/vnd.map-checklist.pin-list+json
-- UTI: com.erickson.map-checklist.pin-list
+| Key | Value |
+| --- | --- |
+| format | `map-checklist-pin-list` |
+| version | `1` |
+| Encoding | UTF-8 JSON. A text editor can open it. |
+| Size | At most 2 MiB |
+| Extension | `.pinlist` |
+| MIME type | `application/vnd.map-checklist.pin-list+json` |
+| UTI | `com.erickson.map-checklist.pin-list` |
 
-Fields:
+### Fields
 
-- format (string, required). The string map-checklist-pin-list.
-- version (number, required). The number 1. A higher number is refused so an older app does not drop fields it does not know.
-- name (string, required). Text. Trimmed. Empty is refused. At most 200 characters.
-- credits (string, optional). Where places came from. The app writes this line when it shares a list, and ignores it when it opens one.
-- places (array, required). It may be empty. At most 2000 places.
-- places[].name (string, required). Text. Trimmed. Empty is refused. At most 200 characters.
-- places[].latitude (number, required). From -90 to 90, not a string.
-- places[].longitude (number, required). From -180 to 180, not a string.
-- places[].notes (string, optional). Omit it, or use "", for no notes.
-- places[].hidden (boolean, optional). true or false. Omit it for visible on the map.
+| Field | Type | Required | Rule |
+| --- | --- | --- | --- |
+| `format` | string | yes | The string `map-checklist-pin-list`. |
+| `version` | number | yes | The number `1`. A higher number is refused so an older app does not drop fields it does not know. |
+| `name` | string | yes | Text. Trimmed. Empty is refused. At most 200 characters. |
+| `credits` | string | no | Where places came from. The app writes this line when it shares a list, and ignores it when it opens one. |
+| `places` | array | yes | It may be empty. At most 2000 places. |
+| `places[].name` | string | yes | Text. Trimmed. Empty is refused. At most 200 characters. |
+| `places[].latitude` | number | yes | From -90 to 90, not a string. |
+| `places[].longitude` | number | yes | From -180 to 180, not a string. |
+| `places[].notes` | string | no | Omit it, or use `""`, for no notes. |
+| `places[].hidden` | boolean | no | `true` or `false`. Omit it for visible on the map. |
+
+### Not in the file
 
 Every place starts as to do. The file can't mark a place done. When a file adds two or more places, the app asks which ones you've already been to.
 
 The app picks the list color, and where the list goes among your other lists.
 
-The app ignores anything else you add, like a status or an id.
+The app ignores anything else you add, like a `status` or an id.
 
-For an AI chat. These rules are for the chat that writes the file.
+### For an AI chat
+
+These rules are for the chat that writes the file.
 
 - Name the list for what is on it, like "New Orleans in 3 days". A file of one place takes that place's name.
 - Use a real place that exists now, at its own coordinates, not the center of the town.
 - Look up each place and its coordinates. Do not write them from memory.
 - Leave a place out when you are not sure of the spot, and say which one.
-- Send one .pinlist file, not only text in the chat.
+- Send one `.pinlist` file, not only text in the chat.
 
-Notes from an AI chat:
+#### Notes from an AI chat
 
 - Say why this one is worth the visit, in one or two sentences, like a friend who has been there. Be specific: what to order, the view, when to go.
 - Leave out the list name, the place name, the kind of place, and the address, unless the person asks for them.
 - On "Lisbon in 3 days", "A must-see stop on your Lisbon trip." is not a note. "Go for the custard tarts, still warm at the counter. The line out front is for takeout." is.
 
-One problem refuses the whole file, and nothing from it is saved. The app says one of these:
+### When the app refuses the file
 
-- This file isn't a pin list. Not this format, not JSON, places is not an array, or version is not the number 1 and is not a higher number.
-- This list needs a newer Map Checklist. version is a number above 1.
-- This list needs a name. The list name is missing or blank.
-- This list's name is too long. The list name is longer than 200 characters.
-- This list has too many places. More than 2000 places.
-- A place needs a name and a spot on the map. A place is missing a name or a spot, or a field has the wrong type.
-- A place name is too long. A place name is longer than 200 characters.
-- This list has the same place twice. Two places have the same name at the same latitude and longitude. Capital letters, and spaces before or after a name, make no difference. Places in one building can share a spot when their names differ.
-- This file is too large to be a pin list. The file is over 2 MiB.
-- Couldn't open this list. The file could not be read.
+One problem refuses the whole file, and nothing from it is saved.
 
-Stuck?
+| The app says | Why |
+| --- | --- |
+| This file isn't a pin list. | Not this format, not JSON, places is not an array, or version is not the number 1 and is not a higher number. |
+| This list needs a newer Map Checklist. | `version` is a number above 1. |
+| This list needs a name. | The list name is missing or blank. |
+| This list's name is too long. | The list name is longer than 200 characters. |
+| This list has too many places. | More than 2000 places. |
+| A place needs a name and a spot on the map. | A place is missing a name or a spot, or a field has the wrong type. |
+| A place name is too long. | A place name is longer than 200 characters. |
+| This list has the same place twice. | Two places have the same name at the same latitude and longitude. Capital letters, and spaces before or after a name, make no difference. Places in one building can share a spot when their names differ. |
+| This file is too large to be a pin list. | The file is over 2 MiB. |
+| Couldn't open this list. | The file could not be read. |
 
-- Got text, not a file? Reply: Please send that as a .pinlist file.
-- No Map Checklist in Share? Tap More, or save it to Files and open it there.
-- The app refused it? Tell the chat what the app said.
-- A spot looks wrong? Tap the place on the pin list, then Change Location.
-- On a computer? AirDrop the file to your iPhone or iPad.
+### Stuck?
 
-Join the beta.
+- **Got text, not a file?** Reply: Please send that as a .pinlist file.
+- **No Map Checklist in Share?** Tap More, or save it to Files and open it there.
+- **The app refused it?** Tell the chat what the app said.
+- **A spot looks wrong?** Tap the place on the pin list, then Change Location.
+- **On a computer?** AirDrop the file to your iPhone or iPad.
+
+[Join the beta](https://testflight.apple.com/join/kmA9HKqn)
 
 ## Privacy policy
 
 https://mapchecklist.app/privacy/
 
 This policy explains what the Map Checklist app and this website do with your information.
-- The app
-- This website
+
+- [The app](#the-app)
+- [This website](#this-website)
+
 Updated December 29, 2026.
 
-The app
+### The app
+
 Map Checklist is a to-do list for places. Your places and lists stay on your device. We don't have a server that stores them, so we can't see them.
+
 The app has no accounts, ads, or analytics.
 
-What the app saves
+#### What the app saves
+
 The app saves these on your device:
+
 - Your lists and the places on them.
 - Each place's name, coordinates, and notes, whether it's to do or done, and whether it's hidden.
 - Your settings, such as appearance and which lists show on the map.
+
 The app doesn't sync. If you back up your device, the backup may include your places and lists. We can't see your backups.
 
-Deleting your information
+#### Deleting your information
+
 Delete a place or a list in the app to erase it from your device. Deleting the app erases all of your places and lists. A backup you made earlier may still have a copy.
 
-Location
+#### Location
+
 If you allow it, the app uses your location to show you on the map and how far each place is. It does this only while you're using the app, and it doesn't save your location.
+
 The app doesn't send your location to anyone. But when you search, or choose a spot on the map for a place, the app sends that area or spot to look it up. If the map is centered on you, that can show where you are.
+
 You can turn location off in the Settings app. The map still works.
 
-Maps and search
+#### Maps and search
+
 On iPhone and iPad, the map comes from Apple Maps. Search comes from Geoapify, a service that uses OpenStreetMap data. The first time you search, the app asks before it sends Geoapify anything. You can change your answer at any time in the app's Settings, under Place search.
+
 When you search, the app sends Geoapify your search and the area of the map on your screen. When you search for coordinates or choose a spot on the map for a place, it sends those coordinates to suggest a name. Geoapify also gets your device's language and your IP address. It says it generally keeps this for no more than 24 hours. The app doesn't contact Geoapify while you type.
+
 These requests don't include your notes, your lists, or which places you've done. The app doesn't save your searches.
+
 With Place search off, the app sends Geoapify nothing. You can still find your own places and search for coordinates.
 
-Directions
+#### Directions
+
 Get Directions opens the maps app you choose. Apple Maps gets the place's name and coordinates. Google Maps and Waze get only the coordinates. The app doesn't send them your notes, your other places, or your location.
 
-Sharing
+#### Sharing
+
 When you share a list or a place, the app makes a file and you choose where to send it. The file has the list's name and each place's name, coordinates, notes, and whether it's hidden. Every file also has the same line crediting OpenStreetMap and Geoapify. It doesn't say which places you've done.
+
 The app doesn't upload the file. The person you send it to has their own copy, so deleting yours doesn't delete theirs.
 
-Other companies
+#### Other companies
+
 We don't sell your information. The companies named above handle what they receive under their own privacy policies:
-- Apple
-- Geoapify
-- Google
-- Waze
 
-This website
+- [Apple](https://www.apple.com/legal/privacy/)
+- [Geoapify](https://www.geoapify.com/privacy-policy/)
+- [Google](https://policies.google.com/privacy)
+- [Waze](https://www.waze.com/legal/privacy)
+
+### This website
+
 This part covers mapchecklist.app, the website you're reading now. It isn't connected to the app, so it can't see your places, lists, or location.
-The website has no accounts, forms, ads, or analytics, and it doesn't set cookies.
-GitHub Pages hosts the website. When you visit, GitHub logs your IP address for security. GitHub's privacy statement explains how it handles that information.
 
-Questions and changes
-For questions about the app or the website, email mapchecklistapp@gmail.com. We'll see your email address and what you write.
+The website has no accounts, forms, ads, or analytics, and it doesn't set cookies.
+
+GitHub Pages hosts the website. When you visit, GitHub logs your IP address for security. [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) explains how it handles that information.
+
+### Questions and changes
+
+For questions about the app or the website, email [mapchecklistapp@gmail.com](mailto:mapchecklistapp@gmail.com). We'll see your email address and what you write.
+
 If this policy changes, we'll update this page and the date at the top.
 
 ## Support
@@ -217,11 +265,18 @@ https://mapchecklist.app/support/
 
 Need help with Map Checklist, or have feedback? Send us a note.
 
-Send a note
+### Send a note
+
 There's a human on the other end, so please be kind.
+
 For a problem, say what you tried and what happened. Add your iPhone or iPad model and iOS version.
+
 Include a place's name or address only if it helps explain the problem.
+
 Have an idea? Give us all the details, and tell us how you'd use it.
-Email mapchecklistapp@gmail.com
+
+[Email mapchecklistapp@gmail.com](mailto:mapchecklistapp@gmail.com?subject=Map%20Checklist%20note)
+
 Thanks for helping us make Map Checklist better.
+
 Updated December 27, 2026.

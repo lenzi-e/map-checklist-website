@@ -13,15 +13,10 @@ We are not translating yet. We do the cheap parts now, so a translation later is
 
 ## Do now, in every change
 
-- **Plain English.** Follow Writing for translation in `voice.md`. A second-language reader gets it on the first read, and a translator can carry it over.
-- **Whole sentences.** Each sentence on a page stands alone. Do not build a sentence from pieces in markup, so a translator can reorder the words.
-- **Dates** spell the month ("January 12"), never `1/12`. Dates in `sitemap.xml` stay ISO (`2026-12-12`).
-- **Units** are not baked into examples. When copy needs a distance, say it in a form that works for both ("a short walk") or name both units.
-- **Places around the world.** Examples, list names, and notes vary the towns and cities (`voice.md`). Coordinates always use a period as the decimal mark and are numbers, because the pin list file is JSON.
-- **Any script.** Examples may use names in other scripts. The page font is the system font stack, which covers them. Do not set a font that lacks other scripts.
+- **Copy** follows Writing for translation in `voice.md`, and examples vary places around the world (Who we picture, same file).
+- **Any script.** The page font is the system font stack, which covers names in other scripts. Do not set a font that lacks them.
 - **Start and end, not left and right.** `styles.css` uses logical properties (`inset-inline-start`, `padding-inline-start`, `margin-inline-start`), so a right-to-left page mirrors. A new rule does the same.
 - **Room to grow.** Text has no fixed width or height. Translated text runs longer, so headings and buttons wrap.
-- **Alt text and link labels** are real words in the page's language, not file names.
 
 ## Not yet
 
@@ -44,5 +39,4 @@ Write a plan in `docs/plans/` before any page. It covers:
 
 1. Every page has the right `lang`, `og:locale`, and `inLanguage` for its language.
 2. No new `left` or `right` rule in `styles.css`.
-3. Copy is plain, in whole sentences, with dates spelled out.
-4. Examples vary places around the world.
+3. Copy and examples follow `voice.md`.

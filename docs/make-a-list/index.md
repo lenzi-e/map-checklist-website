@@ -130,4 +130,4 @@ One problem refuses the whole file, and nothing from it is saved.
 - **A spot looks wrong?** Tap the place on the pin list, then Change Location.
 - **On a computer?** AirDrop the file to your iPhone or iPad.
 
-Join the beta.
+[Join the beta](https://testflight.apple.com/join/kmA9HKqn)

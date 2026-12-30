@@ -4,7 +4,7 @@ https://mapchecklist.app/
 
 Coffee shops, new restaurants, vacation spots. Check each off once you've been.
 
-Join the beta. A public beta for iPhone and iPad. Opens TestFlight.
+[Join the beta](https://testflight.apple.com/join/kmA9HKqn). A public beta for iPhone and iPad. Opens TestFlight.
 
 See your places on the map, and check each off once you've been. Take notes along the way to remember your favorite places.
 
@@ -31,7 +31,7 @@ Works without an account.
 
 There is no sync.
 
-Join the beta.
+[Join the beta](https://testflight.apple.com/join/kmA9HKqn)
 
 Have your own places in mind? [Make a list](https://mapchecklist.app/docs/make-a-list/index.md), then import it into the app.
 

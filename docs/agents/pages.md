@@ -6,30 +6,7 @@ Every public page has JSON-LD structured data in a `script`. It does not run. Th
 
 ## Files
 
-| Path | Page |
-| --- | --- |
-| `index.html` | Home |
-| `index.md` | Home, for models |
-| `docs/make-a-list/index.html` | Make a list |
-| `docs/make-a-list/index.md` | Make a list, for models |
-| `pin-list/coastal-walks.pinlist` | Example file |
-| `privacy/index.html` | Privacy |
-| `privacy/index.md` | Privacy, for models |
-| `support/index.html` | Support |
-| `support/index.md` | Support, for models |
-| `404.html` | Missing page |
-| `llms.txt` | Index for models |
-| `llms-full.txt` | Public pages in one file |
-| `sitemap.xml` | Indexable URLs |
-| `robots.txt` | Crawl rules |
-| `favicon.svg` | Pin mark, browser tab |
-| `images/icon-light.png` | App icon, light |
-| `images/icon-dark.png` | App icon, dark |
-| `images/apple-touch-icon.png` | Home screen icon |
-| `images/map.jpg` | The map |
-| `images/place.jpg` | A place |
-| `images/list.jpg` | A pin list |
-| `images/menu.jpg` | The side menu |
+Each public page is an `index.html` with an `index.md` beside it for models. `404.html` is the missing page. `pin-list/coastal-walks.pinlist` is the example file. `images/` holds the app icon and four screens from the app (Look, below). What `llms.txt`, `llms-full.txt`, `sitemap.xml`, and `robots.txt` do: `findability.md`.
 
 Header and footer destinations: Make a list, Privacy, Support, Beta. The app icon links home. Subpage footers also link Home. Beta is off-site, so it never gets `aria-current`. It uses the `external` class, opens in a new tab, and shows an open-in-new mark.
 
@@ -39,7 +16,14 @@ Links between pages are relative. The public root is the custom domain `https://
 
 The install link is `https://testflight.apple.com/join/kmA9HKqn`. That is the public TestFlight beta. Buttons say Join the beta and open in a new tab. The App Store record is `https://apps.apple.com/app/id6821230244`. It does not open a product page yet. Keep it off the public pages until the store page loads. The swap is `docs/plans/website-goes-live.md`.
 
-Make a list is the pin list file, in three parts: sentences to read, then the reference, then help. Its first reader is a model sent there by the prompt, and its second is a person making a list. That person may write the file by hand, often someone who codes, or want a chat to write it. The page serves both and does not push a chat. The first part is Open the file, Notes, and one example. There is no checklist that repeats the rules. The reference is File, Fields, Not in the file, and For an AI chat. A rule only a chat needs goes in For an AI chat, on this page because the prompt sends the chat to this address. Help is the lines the app shows when it refuses a file, then Stuck?, with one line for each snag. Each rule sits in one section, so a model or a link can cite it by its heading. One light line under the lede, `#ai-chat`, copies the prompt for an AI chat. The app's More help opens Stuck?, `#stuck`. There is no separate pin list file page. A format change updates that page in the same breath. See `voice.md` and `pin-list.md`.
+Make a list is the pin list file. Its first reader is a model sent there by the prompt. Its second is a person making a list, who may write the file by hand, often someone who codes, or want a chat to write it. The page serves both and does not push a chat. In order:
+
+1. Sentences to read: one light line under the lede that copies the prompt for an AI chat, then Open the file, Notes, and one example.
+2. The reference: File, Fields, Not in the file, and For an AI chat, the only section written to a model.
+3. Help: the lines the app shows when it refuses a file, then Stuck?, with one line for each snag.
+4. One closing beta link.
+
+Each rule sits in one section, so a model or a link can cite it by its heading. No checklist repeats the rules. The rules for the file, the prompt, and the `id`s the app opens: `pin-list.md`.
 
 ## Look
 

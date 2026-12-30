@@ -28,13 +28,21 @@ Language: `<html lang="en">`, `og:locale` `en_US`, and JSON-LD `inLanguage` `en`
 | --- | --- |
 | `index.md` beside each public page | The visible sentences of that page. The `h1` matches the page. The line under it is the public URL to cite. `llms.txt` links here. |
 | `llms.txt` | Index for models. The `h1` is Map Checklist. The blockquote is the home line. A line above the pages says the links are markdown and the public URL is the line to cite. Each page link points at that page's `index.md` and has a note a model can quote. `## Optional` is for the example file and the full text. |
-| `llms-full.txt` | The visible sentences of the public pages, in one file, each section headed by its URL. |
-| `sitemap.xml` | Every indexable URL. `lastmod` is the date that URL's public copy last changed. Not the example file, not the markdown files, and not working notes. |
+| `llms-full.txt` | The public pages in one file, built from each `index.md` by the command below. Never edited by hand, and no need to read it. |
+| `sitemap.xml` | Every indexable URL. `lastmod` is the date that URL's public copy last changed, as `2026-12-12`. Not the example file, not the markdown files, and not working notes. |
 | `robots.txt` | Points at the sitemap, and asks crawlers to skip `docs/agents/`, `docs/plans/`, `AGENTS.md`, `TODO.md`, and `README.md`. |
 
-A change to public copy updates that page's `index.md`, `llms.txt`, and `llms-full.txt` in the same change, and sets `lastmod` on the URLs whose copy changed. A new public page updates those, the page's `index.md`, `sitemap.xml`, the header, and the footer.
+A change to public copy updates that page's `index.md`, and `llms.txt` when its note no longer fits, rebuilds `llms-full.txt`, and sets `lastmod` on the URLs whose copy changed, all in the same change. A new public page also joins the command below, `llms.txt`, `sitemap.xml`, the header, and the footer.
 
-The HTML is what a person sees. `index.md` and `llms-full.txt` quote it. When they disagree, fix the file that drifted.
+Rebuild `llms-full.txt` from the repo root. Each heading moves down one level, under the file's own `h1`:
+
+```bash
+{ printf '# Map Checklist\n\nThe visible sentences of the public pages. The HTML wins if a line here drifts.\n'
+  for page in . docs/make-a-list privacy support; do echo; sed 's/^#/##/' "$page/index.md"; done
+} > llms-full.txt
+```
+
+The HTML is what a person sees. `index.md` quotes it. When they disagree, fix the one that drifted, then rebuild `llms-full.txt`.
 
 Search engines read `robots.txt` from the host root. The site sits at the root of `https://mapchecklist.app/`, so `https://mapchecklist.app/robots.txt` is this file, and its Disallow paths are written from that root. The old GitHub Pages address redirects to the domain.
 

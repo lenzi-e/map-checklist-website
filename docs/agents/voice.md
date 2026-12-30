@@ -7,7 +7,7 @@ Upstream, in the app repo:
 - Voice: `~/repos/map-checklist/docs/agents/voice-and-tone.md`
 - Product words: `~/repos/map-checklist/GLOSSARY.md`
 
-Read both before writing. When they change, update this file in the same breath. This file is the site's copy of the words a page may use. Privacy claims the site may publish live in `privacy.md`, and they stay factual to the app.
+This file is the site's copy of the words a page may use, so it is enough for most writing. Read the two above when an app change reaches the site, or when a word you need is not here. When they change, update this file in the same change. Privacy claims the site may publish live in `privacy.md`, and they stay factual to the app.
 
 ## Voice
 
@@ -32,7 +32,7 @@ The example file, the prompt, and the four screens come from the app. A change t
 - Everyday words and contractions. Lead with the point. One idea per line when you can.
 - Address the person as you. Use we for the product team. The app is not "I". For a generic third person, prefer they, or name the role.
 - Active voice. Buttons name the action and take no period.
-- Sentence-style capitalization for the site's own headings, buttons, and links. Write an app label the way the app shows it today: Map, Settings, Appearance, Privacy, New List, Add Place, New Place, Add List, Share, Duplicate, Done, Save, Cancel, Get Directions, Change Location, Let's go. The app is moving its titles, buttons, and rows to Title Case. Get Directions and Change Location are already written that way here, ahead of the app. "Let's go" becomes "Let's Go" when the app shows it.
+- Sentence-style capitalization for the site's own headings, buttons, and links. Write an app label the way the app shows it today: Map, Settings, Appearance, Privacy, New List, Add Place, New Place, Add List, Share, Duplicate, Done, Save, Cancel, Get Directions, Change Location, Copy Prompt, More Help, Let's Go. The app uses Title Case for its titles, buttons, and rows.
 - No dashes as punctuation: no em dash, en dash, or hyphen between words or clauses. A hyphen inside a word stays (to-do, built-in). A period, a comma, or a colon can join a thought. A real name keeps its own punctuation.
 
 ## Product words
@@ -47,17 +47,17 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | to do, done | Status in the app. The pin list file does not hold it. Every place starts as to do. |
 | hidden | Off the map. Not a status, and not notes. |
 | notes | The sentences on Make a list. A short reminder for the visit, shown on the place and on the pin list. From an AI chat, it says why this place is worth the visit. Not an address, or the list name again. |
-| side menu | Where the lists are. The control is Open side menu. |
+| side menu | Where the lists are. The control is Open Side Menu. |
 | New List | Adds a pin list you name |
 | Add Place | On a pin list, opens Search on the Map to find places for that list |
 | New Place | Adds a place. From the map, you choose a list. |
 | Add List | Opens a pin list file as a new list, or adds its places to a list you already have |
-| Copy Prompt | On New List and New Place, under Ask an AI chat. Copies the prompt for an AI chat. |
+| Copy Prompt | On New List and New Place, under Ask an AI Chat. Copies the prompt for an AI chat. |
 | Share | Sends one list you choose, or one place as its own list |
 | Duplicate | Copies one pin list, including notes, status, and hidden |
 | Get Directions | Opens one place in Apple Maps, Google Maps, or Waze |
 | Place search | The switch in the app's Settings that lets a search go to Geoapify. Only the privacy page names it. |
-| lists to start | The first screen: "Pick one or more lists to start." Then "Let's go". |
+| lists to start | The first screen: "Pick one or more lists to start." Then "Let's Go". |
 
 The first screen of the app says "A to-do list for places", then "Coffee shops, new restaurants, vacation spots. Check each off once you've been."
 
@@ -71,11 +71,13 @@ Copy is US English for now. Write it so a second-language reader gets it on the 
 
 - US spelling ("color", "favorite").
 - Plain words over idioms, sports metaphors, and puns that only work in English. A wink still works when it is plain.
-- One whole sentence per idea. Do not glue fragments together.
+- One whole sentence per idea. Do not glue fragments together, or build a sentence from pieces in markup, so a translator can reorder the words.
 - Spell the month in a date ("January 12"), never `1/12`.
-- Do not bake a unit into copy, because readers use miles or kilometers.
+- Do not bake a unit into copy, because readers use miles or kilometers. Say it in a form that works for both ("a short walk"), or name both units.
+- Names in an example may use any script.
+- Alt text and link labels are real words, not file names.
 
-The rest: `language-and-region.md`.
+Layout and what a second language needs: `language-and-region.md`.
 
 ## Privacy facts
 
@@ -98,7 +100,7 @@ Anything wider, including maps, search, and directions, is only on the privacy p
 | Moment | Write |
 | --- | --- |
 | Home | Headline, short why, one beta link, the action lines, four screens of the app (the map, a place, a pin list, the side menu), the three device facts, a second beta link, then Make a list. Home may name Get Directions. It does not name Apple Maps, Google Maps, Waze, or search. |
-| Make a list | Read by a model sent there by the prompt and by a person making a list, often someone who codes. Three parts, in order. Sentences to read first: one light line that copies the prompt for an AI chat and never pushes a chat, Open the file, Notes, and one example. Then the reference: File, Fields, Not in the file, and For an AI chat, the only section written to a model. Notes is one short line for a person. The detailed rules for notes are under For an AI chat. Help at the end: the lines the app shows when it refuses a file, then Stuck?, one line per snag. Then one closing beta link. |
+| Make a list | Plain and exact. A model reads it first, then a person making a list. It offers the prompt for an AI chat and never pushes a chat. The parts and their order: `pages.md`. |
 | Missing page | "This page is missing." |
 | Refused file | The app's own sentence, quoted. |
 | Privacy | Verifiable fact, in plain sentences that read like a person wrote them. The app and the website are separate parts (`privacy.md`). |
