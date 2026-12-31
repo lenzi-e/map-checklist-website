@@ -18,7 +18,7 @@ Mark each item with a t-shirt size for effort and size of change: XS, S, M, L, o
 
 Work to do now, or as soon as the app change it names is done. It does not wait for launch. An item marked _Launch blocker_ has to be done before the app is submitted to the App Store.
 
-- **XS. Submit the sitemap.** _Launch blocker._ Add `https://mapchecklist.app/` in Google Search Console and Bing Webmaster Tools, and submit `https://mapchecklist.app/sitemap.xml` in each. A human does this, because it needs a sign-in and a DNS or file check.
+- 
 
 ### Before Launch
 
