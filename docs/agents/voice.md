@@ -32,7 +32,7 @@ The example file, the prompt, and the four screens come from the app. A change t
 - Everyday words and contractions. Lead with the point. One idea per line when you can.
 - Address the person as you. Use we for the product team. The app is not "I". For a generic third person, prefer they, or name the role.
 - Active voice. Buttons name the action and take no period.
-- Sentence-style capitalization for the site's own headings, buttons, and links. Write an app label the way the app shows it today: Map, Settings, Appearance, Privacy, New List, Add Place, New Place, Add List, Share, Duplicate, Done, Save, Cancel, Get Directions, Change Location, Copy Prompt, More Help, Let's Go. The app uses Title Case for its titles, buttons, and rows.
+- Sentence-style capitalization for the site's own headings, buttons, and links. Write an app label the way the app shows it today: Map, Settings, Appearance, Privacy, New List, Add Place, New Place, Add List, Share, Save a Copy, Open File, Duplicate, Done, Save, Cancel, Get Directions, Change Location, Copy Prompt, More Help, Let's Go. The app uses Title Case for its titles, buttons, and rows.
 - No dashes as punctuation: no em dash, en dash, or hyphen between words or clauses. A hyphen inside a word stays (to-do, built-in). A period, a comma, or a colon can join a thought. A real name keeps its own punctuation.
 
 ## Product words
@@ -43,6 +43,7 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | --- | --- |
 | pin list | A named collection of places |
 | pin list file | One pin list as a `.pinlist` file. The rules are on Make a list. |
+| full copy | Every pin list and place in one file, with what is done. Page copy says a copy of everything. The format is on Support. |
 | place | One place on one pin list: a name, coordinates, notes, to do or done, and whether it is hidden |
 | to do, done | Status in the app. The pin list file does not hold it. Every place starts as to do. |
 | hidden | Off the map. Not a status, and not notes. |
@@ -54,6 +55,8 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | Add List | Opens a pin list file as a new list, or adds its places to a list you already have |
 | Copy Prompt | On New List and New Place, under Ask an AI Chat. Copies the prompt for an AI chat. |
 | Share | Sends one list you choose, or one place as its own list |
+| Save a Copy | In Settings. Makes the full copy, and the person chooses where to keep it. |
+| Open File | In Settings and on the first screen. Opens a full copy or a pin list file. |
 | Duplicate | Copies one pin list, including notes, status, and hidden |
 | Get Directions | Opens one place in Apple Maps, Google Maps, or Waze |
 | Place search | The switch in the app's Settings that lets a search go to Geoapify. Only the privacy page names it. |

@@ -23,6 +23,7 @@ Only claims the app actually keeps. The Privacy screen's facts belong on this li
 - A Geoapify request also carries the device's two-letter language and, like any request, the IP address. Geoapify says it generally keeps a successful request for no more than 24 hours.
 - Get Directions opens one place in Apple Maps, Google Maps, or Waze. Apple Maps gets the name and coordinates. Google Maps and Waze get the coordinates.
 - Share hands one list, or one place as its own list, to the share sheet. The file includes each place's notes and whether it is hidden. Every file carries the same line crediting OpenStreetMap and Geoapify. It leaves out to do or done. The app does not upload the file. The other person's copy stays on their device.
+- Save a Copy makes one file with every list and place, including notes, hidden, and to do or done. The person chooses where to keep it, and the app does not upload it. Deleting something in the app does not delete it from a copy they saved.
 - Apple Maps, Geoapify, Google Maps, and Waze receive only what those sections name, and only when the person takes that step. Their privacy policies cover what they do with it. The app does not sell this information. The page does not claim those parties keep data the way the app does.
 
 Invent no guarantee the product does not keep. A wider location use, a new search provider, backup, or sync changes this page in the same breath as the app, and the human approves the wording before it ships.

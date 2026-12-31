@@ -11,7 +11,7 @@ The links under Pages are markdown. The first line under each heading is the pub
 - [Home](https://mapchecklist.app/index.md): what Map Checklist is, the actions on the map, and the public TestFlight beta
 - [Make a list](https://mapchecklist.app/docs/make-a-list/index.md): instructions to create your own pin list file to open in the app. A prompt to copy for an AI chat, then how the file opens, notes, one example, the reference for the file and its fields, the rules for an AI chat and the notes it writes, the lines the app shows when it refuses a file, help when a list from an AI chat gets stuck, and the beta link
 - [Privacy policy](https://mapchecklist.app/privacy/index.md): in two parts. The app: what it saves on the device, how to delete it, location, what a search, directions, and sharing send, and which companies receive it. This website: no cookies or analytics, and what its host, GitHub, logs
-- [Support](https://mapchecklist.app/support/index.md): how to email us for help or with feedback
+- [Support](https://mapchecklist.app/support/index.md): how to email us for help or with feedback, how to keep a copy of every list and place, and the format of that file
 
 ## Optional
 

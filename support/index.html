@@ -54,7 +54,7 @@
         "description": "Need help with Map Checklist, or have feedback? Send us a note. Map Checklist is a to-do list for places.",
         "url": "https://mapchecklist.app/support/",
         "inLanguage": "en",
-        "dateModified": "2026-12-27",
+        "dateModified": "2026-12-30",
         "isPartOf": {
           "@type": "WebSite",
           "name": "Map Checklist",
@@ -105,7 +105,44 @@
         >
       </p>
       <p>Thanks for helping us make Map Checklist better.</p>
-      <p class="quiet">Updated <time datetime="2026-12-27">December 27, 2026</time>.</p>
+
+      <h2 id="full-copy">Keep a copy of everything</h2>
+      <p>
+        In the app's Settings, Save a Copy puts all of your lists and places in one file, with your
+        notes and what's done. Keep it anywhere you like.
+      </p>
+      <p>
+        To use it on any device with the app, choose Open File in Settings, or on the first screen of
+        a new install. You see what's in the file before anything is saved. If a list is already there
+        and differs, you choose: Keep mine, Use file, or Merge.
+      </p>
+
+      <h3 id="full-copy-format">What's in the file</h3>
+      <p>
+        You can read the file without the app. It's JSON text in UTF-8, and its name ends in
+        <code>.pinlist</code>. It isn't the same as a
+        <a href="../docs/make-a-list/">pin list file</a>, which holds one list and leaves out what's
+        done.
+      </p>
+      <ul>
+        <li><code>format</code>: the string <code>map-checklist-full-copy</code>.</li>
+        <li><code>version</code>: the number <code>1</code>.</li>
+        <li>
+          <code>credits</code>: where places came from. The app writes this line and ignores it when
+          it opens a file.
+        </li>
+        <li><code>lists</code>: your lists, in the order of the side menu.</li>
+        <li><code>lists[].name</code>: the list's name.</li>
+        <li><code>lists[].color</code>: a number from 0 to 7, for the list's color.</li>
+        <li>
+          <code>lists[].places</code>: the places on the list. Each has <code>name</code>,
+          <code>latitude</code>, <code>longitude</code>, <code>notes</code>, and
+          <code>hidden</code>, as in a pin list file, and <code>done</code>.
+        </li>
+        <li><code>done</code>: <code>true</code> or <code>false</code>.</li>
+      </ul>
+      <p>The file doesn't hold your settings or your location. It can be up to 20 MiB.</p>
+      <p class="quiet">Updated <time datetime="2026-12-30">December 30, 2026</time>.</p>
     </main>
     <footer class="site-footer">
       <nav aria-label="Footer">

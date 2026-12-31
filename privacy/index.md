@@ -7,7 +7,7 @@ This policy explains what the Map Checklist app and this website do with your in
 - [The app](#the-app)
 - [This website](#this-website)
 
-Updated December 29, 2026.
+Updated December 30, 2026.
 
 ## The app
 
@@ -56,6 +56,8 @@ Get Directions opens the maps app you choose. Apple Maps gets the place's name a
 When you share a list or a place, the app makes a file and you choose where to send it. The file has the list's name and each place's name, coordinates, notes, and whether it's hidden. Every file also has the same line crediting OpenStreetMap and Geoapify. It doesn't say which places you've done.
 
 The app doesn't upload the file. The person you send it to has their own copy, so deleting yours doesn't delete theirs.
+
+Save a Copy makes one file with all of your lists and places, including notes, what's hidden, and which places you've done. You choose where to keep it. The app doesn't upload it. Deleting something in the app doesn't delete it from a copy you saved.
 
 ### Other companies
 

@@ -4,6 +4,8 @@ The public rules are on Make a list (`docs/make-a-list/index.html`). There is no
 
 The app repo owns the behavior in `docs/pin-list-file.md` and `src/data/pin-list-file.ts`. A format change updates Make a list in the same breath as those files. Screens, plans, and agent notes stay in that repo.
 
+The full copy is a different format with the same extension. Its public rules are on Support (`#full-copy-format`), and the app repo owns them in `docs/full-copy-file.md`. Keep it off Make a list, because AI chats follow that page and would write the wrong file.
+
 Keep these identical:
 
 - The example on Make a list and `pin-list/coastal-walks.pinlist`.
