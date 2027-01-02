@@ -19,8 +19,8 @@ Mark each item with a t-shirt size for effort and size of change: XS, S, M, L, o
 Work to do now, or as soon as the app change it names is done. It does not wait for launch. An item marked _Launch blocker_ has to be done before the app is first submitted to a store.
 
 - **S. Add the Android beta.** When Android testers can join, and not before. Waits on the app's Ship on Android item: `~/repos/map-checklist/TODO.md`. Each page's `index.md`, `llms.txt`, and `llms-full.txt` change in the same edit.
-  - Home: the “iPhone and iPad” line, an Android install link beside the TestFlight one, and the JSON-LD, which names only iOS.
-  - Privacy: who provides the map on Android, and what an Android backup copies. The human approves the wording (`docs/agents/privacy.md`).
+  - Home: the “iPhone and iPad” line, an Android install link beside the TestFlight one, and the JSON-LD, which names only iOS. The first Android beta is a closed test that people join through a Google Group, so the page may need a join step as well as a link.
+  - Privacy: the map on Android comes from OpenFreeMap, and what an Android backup copies. Start from the draft in `~/repos/map-checklist/docs/plans/ship-on-android.md#privacy-wording`. The human approves the wording (`docs/agents/privacy.md`).
   - Support: ask for an Android phone or tablet model and version too.
   - Make a list: how to move the file from a computer to an Android device. Today it names only AirDrop.
 

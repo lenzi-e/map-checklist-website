@@ -48,7 +48,7 @@ A collection of places is a pin list. A map pin in product copy is a place. Say 
 | to do, done | Status in the app. The pin list file does not hold it. Every place starts as to do. |
 | hidden | Off the map. Not a status, and not notes. |
 | notes | The sentences on Make a list. A short reminder for the visit, shown on the place and on the pin list. From an AI chat, it says why this place is worth the visit. Not an address, or the list name again. |
-| side menu | Where the lists are. The control is Open Side Menu. |
+| side menu | Where the lists are. |
 | New List | Adds a pin list you name |
 | Add Place | On a pin list, opens Search on the Map to find places for that list |
 | New Place | Adds a place. From the map, you choose a list. |
